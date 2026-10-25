@@ -1,0 +1,138 @@
+{
+  "settings.sync.queue_title": {
+    "value": "Pending changes",
+    "description": "Heading of the queued-changes list on the web sync-status page (offline outbox items waiting to reach the server)."
+  },
+  "settings.sync.op_create": {
+    "value": "Naya record",
+    "description": "Operation label on a sync-queue row: the queued change creates a new record."
+  },
+  "settings.sync.op_update": {
+    "value": "Change",
+    "description": "Operation label on a sync-queue row: the queued change edits an existing record."
+  },
+  "settings.sync.op_delete": {
+    "value": "Deletion",
+    "description": "Operation label on a sync-queue row: the queued change deletes (tombstones) a record."
+  },
+  "settings.sync.status_queued": {
+    "value": "Sync ka wait",
+    "description": "Status chip on a sync-queue row that has not been tried yet or will be retried."
+  },
+  "settings.sync.status_error": {
+    "value": "Fail ho gaya",
+    "description": "Status chip on a sync-queue row whose upload was rejected by the server (e.g. missing permission)."
+  },
+  "settings.sync.status_conflict": {
+    "value": "Doosre device ke naye change ne override kar diya",
+    "description": "Explanation on a sync-queue row that was dropped because the server copy was updated more recently (last-write-wins)."
+  },
+  "settings.sync.discard": {
+    "value": "Discard karein",
+    "description": "Button on a failed sync-queue row: throw the queued change away instead of retrying it."
+  },
+  "settings.sync.discard_confirm_title": {
+    "value": "Yeh change discard karein?",
+    "description": "Confirmation dialog title before throwing away a failed/conflicting sync-queue item (web sync-status page). Confirm button reuses settings.sync.discard; cancel reuses common.action.cancel."
+  },
+  "settings.sync.discard_confirm_message": {
+    "value": "{entity} ka change is device se hat jaayega aur aapke account mein save nahi hoga.",
+    "description": "Confirmation dialog body before discarding a queued change. {entity} is the localized record label of the item (settings.sync.entity_* values, e.g. 'booking')."
+  },
+  "menu.members.edit_title": {
+    "value": "Member edit karein",
+    "description": "Dialog title when the owner edits an existing member's display name and permissions."
+  },
+  "menu.members.revoke_confirm_title": {
+    "value": "Access hatayein?",
+    "description": "Confirmation dialog title before revoking a member's access."
+  },
+  "menu.members.revoke_confirm_message": {
+    "value": "{name} ka is business ka access turant chala jaayega.",
+    "description": "Confirmation dialog body before revoking a member. {name} is the member's display name."
+  },
+  "menu.members.reactivate": {
+    "value": "Access wapas dein",
+    "description": "Action on a revoked member: make the membership active again."
+  },
+  "menu.members.saved": {
+    "value": "Member save ho gaya",
+    "description": "Snackbar shown after a member was added or updated successfully."
+  },
+  "menu.members.save_failed": {
+    "value": "Member save nahi ho saka",
+    "description": "Snackbar shown when adding or updating a member failed (e.g. network or duplicate email)."
+  },
+  "settings.business.save_failed": {
+    "value": "Changes save nahi ho sake",
+    "description": "Snackbar shown when saving the business profile failed."
+  },
+  "settings.business.logo_mobile_hint": {
+    "value": "Logo mobile app se badlein",
+    "description": "Hint next to the read-only business logo preview on the web business profile card - the web app has no logo upload path, so the logo can only be set/changed from the Android app (business-profile variant of the inventory.master.photo_mobile_hint pattern)."
+  },
+  "menu.about.licenses_body_web": {
+    "value": "Web app open-source software se bani hai, jismein shaamil hain: Next.js aur React (MIT), Material UI (MIT), Supabase JS (MIT), next-intl (MIT), pdf-lib (MIT), Dexie.js (Apache 2.0).",
+    "description": "Licenses note on the web About screen listing the open-source libraries the web app uses."
+  },
+  "reports.range.from_label": {
+    "value": "Se",
+    "description": "Label of the start-date field in the custom date-range picker on web report pages."
+  },
+  "reports.range.to_label": {
+    "value": "Tak",
+    "description": "Label of the end-date field in the custom date-range picker on web report pages."
+  },
+  "reports.export.download_csv": {
+    "value": "CSV download karein",
+    "description": "Button on web report pages that downloads the current report as a CSV file (web counterpart of the Android share action)."
+  },
+  "menu.search.placeholder": {
+    "value": "Menu search karein",
+    "description": "Placeholder (and accessible name) of the search field at the top of the Menu tab that filters every destination nested under it (settings rows, reports, About items, sign out)."
+  },
+  "menu.search.no_results": {
+    "value": "Koi matching menu item nahi",
+    "description": "Shown under the Menu-tab search field when the query matches no menu destination."
+  },
+  "menu.search.clear": {
+    "value": "Search clear karein",
+    "description": "Accessible label of the button that clears the Menu-tab search field and restores the normal menu."
+  },
+  "menu.identity.sign_in": {
+    "value": "Sign in karein",
+    "description": "Menu home (web): action at the right of the identity row in its not-signed-in state (guest mode / no session) — opens the sign-in page. The guest-mode counterpart of menu.identity.sign_out now that the title bar carries no sign-out icon; also the label of the matching menu-search entry."
+  },
+  "menu.help.subtitle": {
+    "value": "Har screen kaise use karein, step by step",
+    "description": "Menu home (web): subtitle under the Help row."
+  },
+  "menu.help.intro": {
+    "value": "Ek screen chunein, phir ek kaam. Har step mein button ka naam waisa hi hai jaisa app mein dikhta hai.",
+    "description": "Help page (web): one-line explanation under the title."
+  },
+  "menu.help.search_placeholder": {
+    "value": "Help mein search karein",
+    "description": "Help page (web): placeholder (and accessible name) of the search field that filters screens, tasks and steps."
+  },
+  "menu.help.no_results": {
+    "value": "Koi matching help topic nahi",
+    "description": "Help page (web): shown when the search matches nothing."
+  },
+  "menu.help.show_me": {
+    "value": "Mujhe dikhayein",
+    "description": "Help page (web): button on a task that navigates to the screen where the task starts (and opens its dialog when possible)."
+  },
+  "menu.help.for_this_screen": {
+    "value": "Is screen ki help",
+    "description": "Title bar (web): accessible name / tooltip of the ? icon that opens the Help page scrolled to the current screen's section."
+  },
+  "menu.help.open_online": {
+    "value": "Online guide kholein",
+    "description": "Help page (web): link on each screen section that opens the public web page of that section (GitHub Pages) in a new tab, for sharing."
+  },
+  "menu.help.step_count": {
+    "value": "{count, plural, one {# step} other {# steps}}",
+    "description": "Help page (web): number of steps shown next to a task title. ICU plural; count = steps applicable on the web."
+  }
+}

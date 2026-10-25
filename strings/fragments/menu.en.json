@@ -151,6 +151,10 @@
     "value": "हिन्दी",
     "description": "Language picker: Hindi shown in its own script - identical in every locale."
   },
+  "settings.language.name_hi_latn": {
+    "value": "Hinglish",
+    "description": "Language picker: Hinglish (Hindi in Latin script, tag hi-Latn) shown in its own script - identical in every locale."
+  },
   "settings.theme.title": {
     "value": "Theme",
     "description": "Settings: theme section title."

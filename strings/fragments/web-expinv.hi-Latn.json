@@ -1,0 +1,386 @@
+{
+  "expenses.home.search_placeholder": {
+    "value": "Parties search karein",
+    "description": "Placeholder of the search box above the party list on the expenses home."
+  },
+  "expenses.home.empty": {
+    "value": "Abhi koi party nahi - ledger shuru karne ke liye ek party add karein.",
+    "description": "Empty state of the expenses home when the business has no parties."
+  },
+  "expenses.home.no_results": {
+    "value": "Aapki search se koi party match nahi karti",
+    "description": "Shown when the party search filter returns nothing."
+  },
+  "expenses.home.no_entries": {
+    "value": "Abhi koi entry nahi",
+    "description": "Secondary line on a party row that has no ledger entries (instead of the last-entry relative time)."
+  },
+  "expenses.state.no_business": {
+    "value": "Is account ka koi business nahi mila",
+    "description": "Shown on the expenses section when the signed-in user has no business membership."
+  },
+  "expenses.error.load_failed": {
+    "value": "Data load nahi ho saka. Internet check karke phir try karein.",
+    "description": "Generic load-failure message on the expenses screens."
+  },
+  "expenses.error.save_failed": {
+    "value": "Save nahi ho saka. Phir try karein.",
+    "description": "Generic save-failure message on the expenses forms."
+  },
+  "expenses.person.name_label": {
+    "value": "Naam",
+    "description": "Label of the party name field in the add-person dialog."
+  },
+  "expenses.person.phone_label": {
+    "value": "Phone (optional)",
+    "description": "Label of the optional phone field in the add-person dialog."
+  },
+  "expenses.person.suggestions_title": {
+    "value": "Pehle se add hai?",
+    "description": "Heading above the fuzzy-matched existing-party suggestions in the add-person dialog (duplicate steering)."
+  },
+  "expenses.person.name_required": {
+    "value": "Naam likhein",
+    "description": "Validation error when the party name is empty."
+  },
+  "expenses.person.duplicate_exists": {
+    "value": "Is naam ki party pehle se hai",
+    "description": "Validation error when the typed party name exactly matches an existing party."
+  },
+  "expenses.ledger.balance_chip": {
+    "value": "Balance: {amount}",
+    "description": "Balance-after chip on each ledger row. {amount} is a formatted rupee amount."
+  },
+  "expenses.ledger.net_you_get": {
+    "value": "Aapko milenge",
+    "description": "Net-balance caption when the party owes you (net positive)."
+  },
+  "expenses.ledger.net_you_give": {
+    "value": "Aapko dene hain",
+    "description": "Net-balance caption when you owe the party (net negative)."
+  },
+  "expenses.ledger.settled": {
+    "value": "Settle ho gaya",
+    "description": "Net-balance caption when the party balance is zero."
+  },
+  "expenses.ledger.empty": {
+    "value": "Abhi koi entry nahi - diya ya mila record karein.",
+    "description": "Empty state of a person ledger with no entries."
+  },
+  "expenses.ledger.back": {
+    "value": "Kharche par wapas",
+    "description": "Accessible label of the back button from a person ledger to the expenses home."
+  },
+  "expenses.entry.edit_title": {
+    "value": "Entry edit karein",
+    "description": "Dialog title when editing an existing ledger entry."
+  },
+  "expenses.entry.attachments_label": {
+    "value": "Attachments",
+    "description": "Heading of the attachment list in the add/edit entry dialog."
+  },
+  "expenses.entry.attachments_mobile_hint": {
+    "value": "Bills mobile app se attach karein",
+    "description": "Hint shown in place of the disabled attachment picker on the web add/edit entry dialog - bill files are uploaded to Google Drive by the Android app and the web app has no Drive upload path, so attachments can only be added from the mobile app (same pattern as inventory.master.photo_mobile_hint)."
+  },
+  "expenses.entry.attach": {
+    "value": "Invoice attach karein",
+    "description": "Button that opens the file picker to attach an invoice (image/PDF) to an entry."
+  },
+  "expenses.entry.attachment_pending": {
+    "value": "Upload pending",
+    "description": "Badge on an attachment whose Google Drive upload has not completed yet."
+  },
+  "expenses.entry.attachment_open_drive": {
+    "value": "Google Drive mein khulega",
+    "description": "Tooltip on an uploaded attachment chip in the ledger/entry dialog: clicking opens the file in Google Drive in a new tab (works because the browser is signed into the owning Google account)."
+  },
+  "expenses.entry.attachment_not_uploaded": {
+    "value": "Abhi upload nahi hua",
+    "description": "Tooltip on a disabled attachment chip whose Google Drive upload is still pending - there is no file to open yet."
+  },
+  "expenses.entry.attachment_limit_hint": {
+    "value": "Zyada se zyada {max} attachments",
+    "description": "Hint under the attach button. {max} is the numeric attachment limit (4)."
+  },
+  "expenses.entry.amount_invalid": {
+    "value": "Sahi amount likhein",
+    "description": "Validation error for an empty/invalid/non-positive amount."
+  },
+  "expenses.entry.delete_title": {
+    "value": "Entry delete karein?",
+    "description": "Confirmation dialog title before tombstone-deleting a ledger entry."
+  },
+  "expenses.entry.delete_message": {
+    "value": "Entry ledger se hat jaayegi.",
+    "description": "Confirmation dialog body before tombstone-deleting a ledger entry."
+  },
+  "inventory.stock.title": {
+    "value": "Abhi ka stock",
+    "description": "Title of the inventory current-stock list screen; also the toggle label back from the master list."
+  },
+  "inventory.stock.search_placeholder": {
+    "value": "Items search karein",
+    "description": "Placeholder of the search box on the inventory screens."
+  },
+  "inventory.stock.value_label": {
+    "value": "Value",
+    "description": "Label prefix for the FIFO total value shown on a stock row."
+  },
+  "inventory.stock.updated": {
+    "value": "Update {time}",
+    "description": "Last-transaction caption on a stock row. {time} is a localized relative time like '2 days ago'."
+  },
+  "inventory.stock.empty": {
+    "value": "Abhi koi stock nahi - shuru karne ke liye ek transaction record karein.",
+    "description": "Empty state of the current-stock list when there are no items with stock."
+  },
+  "inventory.stock.no_results": {
+    "value": "Aapki search se koi item match nahi karta",
+    "description": "Shown when the item search filter returns nothing."
+  },
+  "inventory.stock.record_transaction": {
+    "value": "Transaction record karein",
+    "description": "FAB label and dialog title for recording an inventory add/remove transaction."
+  },
+  "inventory.stock.open_masterlist": {
+    "value": "Master list",
+    "description": "Top-bar toggle to the master-item management screen; also that screen's title."
+  },
+  "inventory.state.no_business": {
+    "value": "Is account ka koi business nahi mila",
+    "description": "Shown on the inventory section when the signed-in user has no business membership."
+  },
+  "inventory.error.load_failed": {
+    "value": "Data load nahi ho saka. Internet check karke phir try karein.",
+    "description": "Generic load-failure message on the inventory screens."
+  },
+  "inventory.error.save_failed": {
+    "value": "Save nahi ho saka. Phir try karein.",
+    "description": "Generic save-failure message on the inventory forms."
+  },
+  "inventory.txn.add": {
+    "value": "Add",
+    "description": "Transaction-type toggle: add stock."
+  },
+  "inventory.txn.remove": {
+    "value": "Nikaalein",
+    "description": "Transaction-type toggle: remove stock (consumes FIFO lots)."
+  },
+  "inventory.txn.no_matches": {
+    "value": "Koi matching item nahi",
+    "description": "Shown in the item type-ahead when nothing matches the typed text."
+  },
+  "inventory.txn.current_stock": {
+    "value": "Stock mein: {qty} {unit}",
+    "description": "Caption under the item picker showing the selected item's current stock. {qty} number, {unit} unit label."
+  },
+  "inventory.txn.insufficient_stock": {
+    "value": "Abhi ke stock ({qty} {unit}) se zyada nahi nikaal sakte",
+    "description": "Validation error when a remove quantity exceeds current stock."
+  },
+  "inventory.txn.item_required": {
+    "value": "Ek item chunein",
+    "description": "Validation error when no item is selected in the record-transaction dialog."
+  },
+  "inventory.txn.quantity_invalid": {
+    "value": "Sahi quantity likhein",
+    "description": "Validation error for an empty/invalid/non-positive quantity."
+  },
+  "inventory.txn.price_invalid": {
+    "value": "Sahi price likhein",
+    "description": "Validation error for an empty/invalid/negative unit price."
+  },
+  "inventory.master.add_item": {
+    "value": "Item add karein",
+    "description": "FAB label / dialog title for creating a master item."
+  },
+  "inventory.master.edit_item": {
+    "value": "Item edit karein",
+    "description": "Dialog title when editing a master item."
+  },
+  "inventory.master.name_label": {
+    "value": "Naam",
+    "description": "Label of the master-item name field."
+  },
+  "inventory.master.unit_label": {
+    "value": "Unit",
+    "description": "Label of the unit dropdown on the master-item form."
+  },
+  "inventory.master.unit_pieces": {
+    "value": "Pieces",
+    "description": "Built-in unit option: pieces."
+  },
+  "inventory.master.unit_quantity": {
+    "value": "Quantity",
+    "description": "Built-in unit option: generic quantity."
+  },
+  "inventory.master.unit_kg": {
+    "value": "Kg",
+    "description": "Built-in unit option: kilograms."
+  },
+  "inventory.master.unit_litre": {
+    "value": "Litre",
+    "description": "Built-in unit option: litres."
+  },
+  "inventory.master.unit_custom": {
+    "value": "Custom…",
+    "description": "Unit dropdown option that reveals a free-text custom unit field."
+  },
+  "inventory.master.custom_unit_label": {
+    "value": "Custom unit",
+    "description": "Label of the free-text field shown when the custom unit option is selected."
+  },
+  "inventory.master.photo_label": {
+    "value": "Photo",
+    "description": "Heading of the item photo section on the master-item form."
+  },
+  "inventory.master.choose_photo": {
+    "value": "Photo chunein",
+    "description": "Button that opens the image picker on the master-item form (compressed to ≤320px WebP)."
+  },
+  "inventory.master.remove_photo": {
+    "value": "Photo hatayein",
+    "description": "Button that clears the picked/existing photo on the master-item form."
+  },
+  "inventory.master.photo_mobile_hint": {
+    "value": "Photos mobile app se add karein",
+    "description": "Hint shown in place of the disabled photo picker on the web master-item form - item photos are stored in Google Drive and the web app has no Drive access, so photos can only be added/changed from the Android app."
+  },
+  "inventory.master.similar_title": {
+    "value": "Aise items pehle se hain:",
+    "description": "Heading above the fuzzy-duplicate suggestion chips on the master-item form (3+ chars, 40% similarity)."
+  },
+  "inventory.master.name_required": {
+    "value": "Naam likhein",
+    "description": "Validation error when the master-item name is empty."
+  },
+  "inventory.master.unit_required": {
+    "value": "Unit likhein",
+    "description": "Validation error when the custom unit text is empty."
+  },
+  "inventory.master.duplicate_exists": {
+    "value": "Is naam ka item pehle se hai",
+    "description": "Validation error when the typed item name exactly matches an existing master item."
+  },
+  "inventory.master.delete_title": {
+    "value": "Item delete karein?",
+    "description": "Confirmation dialog title before tombstone-deleting a master item."
+  },
+  "inventory.master.delete_message": {
+    "value": "Item master list se hat jaayega.",
+    "description": "Confirmation dialog body before tombstone-deleting a master item."
+  },
+  "inventory.master.delete_blocked": {
+    "value": "Delete nahi ho sakta - is item ki transactions hain",
+    "description": "Tooltip/message on a disabled delete button for a master item that has inventory transactions."
+  },
+  "inventory.master.empty": {
+    "value": "Abhi koi item nahi - apna pehla item add karein.",
+    "description": "Empty state of the master list."
+  },
+  "inventory.master.image_upload_failed": {
+    "value": "Photo upload nahi ho saki",
+    "description": "Error shown when compressing/uploading the item photo to storage fails."
+  },
+  "inventory.item.back": {
+    "value": "Abhi ke stock par wapas",
+    "description": "Accessible label of the back button from the item detail page to the current-stock list."
+  },
+  "inventory.item.not_found": {
+    "value": "Item nahi mila",
+    "description": "Shown on the item detail page when the item id does not exist for this business."
+  },
+  "inventory.item.history_title": {
+    "value": "Transaction history",
+    "description": "Heading above the transaction table on the item detail page."
+  },
+  "inventory.item.showing": {
+    "value": "{total} mein se {shown} transactions dikh rahi hain",
+    "description": "Pagination caption on the item detail page. {shown} is the number of rows currently visible, {total} the total transaction count."
+  },
+  "inventory.item.load_more": {
+    "value": "Aur dikhayein",
+    "description": "Button that reveals the next page of transactions on the item detail page."
+  },
+  "inventory.item.no_transactions": {
+    "value": "Is item ki abhi koi transaction nahi.",
+    "description": "Empty state of the transaction table on the item detail page."
+  },
+  "inventory.item.col_date": {
+    "value": "Date",
+    "description": "Transaction-table column header: transaction date and time."
+  },
+  "inventory.item.col_type": {
+    "value": "Type",
+    "description": "Transaction-table column header: add/remove type chip."
+  },
+  "inventory.item.col_quantity": {
+    "value": "Qty",
+    "description": "Transaction-table column header: transaction quantity."
+  },
+  "inventory.item.col_unit_price": {
+    "value": "Unit price",
+    "description": "Transaction-table column header: per-unit price (FIFO cost per unit for removes)."
+  },
+  "inventory.item.col_total_price": {
+    "value": "Total price",
+    "description": "Transaction-table column header: quantity x unit price."
+  },
+  "inventory.item.col_notes": {
+    "value": "Notes",
+    "description": "Transaction-table column header: free-text transaction notes."
+  },
+  "inventory.txn.total_price": {
+    "value": "Total price: {amount}",
+    "description": "Live total preview in the add-transaction form once quantity and unit price parse. {amount} is a formatted rupee amount."
+  },
+  "inventory.txn.add_success": {
+    "value": "{name} add ho gaya",
+    "description": "Success snackbar after recording an add transaction. {name} is the item name."
+  },
+  "inventory.txn.remove_success": {
+    "value": "{name} nikaal diya. Total cost: {amount}",
+    "description": "Success snackbar after recording a remove transaction. {name} is the item name, {amount} the formatted FIFO cost of the removed quantity."
+  },
+  "inventory.master.save_success": {
+    "value": "Item save ho gaya",
+    "description": "Success snackbar after creating or editing a master item."
+  },
+  "inventory.image.open_in_drive": {
+    "value": "Drive mein kholein",
+    "description": "Small secondary link inside the item-photo lightbox (and in its load-failure state) that opens the Google Drive file view page in a new tab for the full-resolution image or download. 'Drive' is the product name and stays untranslated."
+  },
+  "inventory.image.load_failed": {
+    "value": "Photo load nahi ho saki",
+    "description": "Error message shown inside the item-photo lightbox when the large image fails to load from both Drive endpoints (e.g. the file is not link-shared yet); the Open in Drive link is offered underneath as the fallback."
+  },
+  "inventory.item.txn_more": {
+    "value": "Transaction ke options",
+    "description": "Accessible label of the per-row three-dots menu button in the item detail transaction table (opens Edit/Delete)."
+  },
+  "inventory.item.txn_edit_title": {
+    "value": "Transaction edit karein",
+    "description": "Title of the dialog for editing an existing inventory transaction (quantity, unit price for adds, notes)."
+  },
+  "inventory.item.txn_delete_title": {
+    "value": "Transaction delete karein?",
+    "description": "Title of the confirmation dialog before deleting one inventory transaction."
+  },
+  "inventory.item.txn_delete_message": {
+    "value": "Transaction hat jaayegi aur is item ki stock history phir se calculate hogi.",
+    "description": "Body of the delete-transaction confirmation: the FIFO history is replayed after the delete."
+  },
+  "inventory.item.txn_history_negative": {
+    "value": "Save nahi ho sakta - is item ki history mein kisi point par stock zero se neeche chala jaayega.",
+    "description": "Error when an edit/delete is rejected because replaying the item's history would make stock negative at a past date. Nothing is saved."
+  },
+  "inventory.item.txn_update_success": {
+    "value": "Transaction update ho gayi.",
+    "description": "Snackbar confirmation after a transaction edit is saved and the stock history recalculated."
+  },
+  "inventory.item.txn_delete_success": {
+    "value": "Transaction delete ho gayi.",
+    "description": "Snackbar confirmation after a transaction is deleted and the stock history recalculated."
+  }
+}

@@ -1,0 +1,758 @@
+{
+  "menu.home.title": {
+    "value": "Menu",
+    "description": "Top bar title of the Menu tab home screen."
+  },
+  "menu.identity.signed_in_as": {
+    "value": "Sign in hain",
+    "description": "Menu home: label above the signed-in user's email in the identity row at the top."
+  },
+  "menu.identity.not_signed_in": {
+    "value": "Sign in nahi hai",
+    "description": "Menu home: identity row state when the app is in offline/no-account mode."
+  },
+  "menu.section.settings": {
+    "value": "Settings",
+    "description": "Menu home: settings section row title."
+  },
+  "menu.section.settings_subtitle": {
+    "value": "Bhasha, theme, reminders, backup",
+    "description": "Menu home: subtitle under the Settings row."
+  },
+  "menu.section.reports": {
+    "value": "Reports",
+    "description": "Menu home: reports section row title."
+  },
+  "menu.section.reports_subtitle": {
+    "value": "Charts aur summaries",
+    "description": "Menu home: subtitle under the Reports row."
+  },
+  "menu.section.members": {
+    "value": "Members",
+    "description": "Menu home: members section row title (owner only)."
+  },
+  "menu.section.members_subtitle": {
+    "value": "Staff ko invite karein aur permissions set karein",
+    "description": "Menu home: subtitle under the Members row."
+  },
+  "menu.section.about": {
+    "value": "About",
+    "description": "Menu home: about section row title."
+  },
+  "menu.section.about_subtitle": {
+    "value": "Version aur licenses",
+    "description": "Menu home: subtitle under the About row."
+  },
+  "menu.help.share_link": {
+    "value": "Help page share karein",
+    "description": "Help screen: long-press label of the share icon on a screen section; shares the public help page link for that screen."
+  },
+  "menu.help.step_number": {
+    "value": "{number}.",
+    "description": "Help screen: numbered-step prefix; {number} is the 1-based step index as a string."
+  },
+  "menu.members.title": {
+    "value": "Members",
+    "description": "Members screen top bar title."
+  },
+  "menu.members.add": {
+    "value": "Member add karein",
+    "description": "Members screen: button/dialog title for inviting a new member."
+  },
+  "menu.members.email_label": {
+    "value": "Email",
+    "description": "Add-member dialog: label of the invite email field."
+  },
+  "menu.members.name_label": {
+    "value": "Display name",
+    "description": "Add-member dialog: label of the member display-name field."
+  },
+  "menu.members.status_invited": {
+    "value": "Invited",
+    "description": "Members list: status chip for a member who has not accepted yet."
+  },
+  "menu.members.status_active": {
+    "value": "Active",
+    "description": "Members list: status chip for an active member."
+  },
+  "menu.members.status_revoked": {
+    "value": "Access hata diya",
+    "description": "Members list: status chip for a member whose access was revoked."
+  },
+  "menu.members.owner_badge": {
+    "value": "Owner",
+    "description": "Members list: badge marking the business owner row."
+  },
+  "menu.members.empty_title": {
+    "value": "Abhi koi member nahi",
+    "description": "Members screen empty state title."
+  },
+  "menu.members.empty_message": {
+    "value": "Kaam share karne ke liye apne staff ko email se invite karein.",
+    "description": "Members screen empty state message."
+  },
+  "menu.members.permissions_title": {
+    "value": "Permissions",
+    "description": "Member editor: heading above the permission matrix."
+  },
+  "menu.members.revoke": {
+    "value": "Access hatayein",
+    "description": "Member editor: action that sets the member's status to revoked."
+  },
+  "menu.members.owner_only": {
+    "value": "Sirf owner members manage kar sakta hai.",
+    "description": "Shown when a non-owner opens the members screen."
+  },
+  "menu.about.title": {
+    "value": "About",
+    "description": "About screen top bar title."
+  },
+  "menu.about.version": {
+    "value": "Version {version}",
+    "description": "About screen: app version line. {version} is the version name, e.g. 0.1.0."
+  },
+  "menu.about.source_code": {
+    "value": "GitHub par source code",
+    "description": "About screen: link row that opens the GitHub repository."
+  },
+  "menu.about.licenses": {
+    "value": "Open-source licenses",
+    "description": "About screen: row that shows the open-source license attributions."
+  },
+  "menu.about.licenses_body": {
+    "value": "Samaroh open-source software se bana hai, jismein shaamil hain: Kotlin, Jetpack Compose aur AndroidX (Apache 2.0), Material Components (Apache 2.0), Hilt aur Dagger (Apache 2.0), Room (Apache 2.0), WorkManager (Apache 2.0), kotlinx.serialization aur kotlinx.coroutines (Apache 2.0), Coil (Apache 2.0).",
+    "description": "About screen: license attribution text listing bundled open-source libraries. Library names are proper nouns and stay untranslated."
+  },
+  "menu.about.made_with_love": {
+    "value": "❤️ se banaya",
+    "description": "About screen footer."
+  },
+  "settings.title": {
+    "value": "Settings",
+    "description": "Settings screen top bar title."
+  },
+  "settings.language.title": {
+    "value": "Bhasha",
+    "description": "Settings: language row title."
+  },
+  "settings.language.picker_title": {
+    "value": "Bhasha chunein",
+    "description": "Full-screen language picker top bar title."
+  },
+  "settings.language.system": {
+    "value": "Device ki bhasha use karein",
+    "description": "Language picker: option that follows the phone's system language."
+  },
+  "settings.language.name_en": {
+    "value": "English",
+    "description": "Language picker: English shown in its own script - identical in every locale."
+  },
+  "settings.language.name_hi": {
+    "value": "हिन्दी",
+    "description": "Language picker: Hindi shown in its own script - identical in every locale."
+  },
+  "settings.language.name_hi_latn": {
+    "value": "Hinglish",
+    "description": "Language picker: Hinglish (Hindi in Latin script, tag hi-Latn) shown in its own script - identical in every locale."
+  },
+  "settings.theme.title": {
+    "value": "Theme",
+    "description": "Settings: theme section title."
+  },
+  "settings.theme.system": {
+    "value": "System",
+    "description": "Theme choice: follow the device light/dark setting."
+  },
+  "settings.theme.light": {
+    "value": "Light",
+    "description": "Theme choice: always light."
+  },
+  "settings.theme.dark": {
+    "value": "Dark",
+    "description": "Theme choice: always dark."
+  },
+  "settings.theme.dynamic_color": {
+    "value": "Wallpaper ke colors use karein",
+    "description": "Settings: toggle for Material You dynamic color (Android 12+)."
+  },
+  "settings.reminders.title": {
+    "value": "Booking reminders",
+    "description": "Settings: booking reminders row/screen title."
+  },
+  "settings.reminders.subtitle": {
+    "value": "Aane wale events ke baare mein kab aur kaise yaad dilayein",
+    "description": "Settings: subtitle under the booking reminders row."
+  },
+  "settings.reminders.lead_title": {
+    "value": "Event se pehle yaad dilayein",
+    "description": "Reminder settings: heading above the lead-time choices."
+  },
+  "settings.reminders.lead_option": {
+    "value": "{count, plural, one {# din pehle} other {# din pehle}}",
+    "description": "Reminder settings: one selectable lead-time chip. {count} is the number of days before the event."
+  },
+  "settings.reminders.custom": {
+    "value": "Custom…",
+    "description": "Reminder settings: chip that opens the custom lead-time input."
+  },
+  "settings.reminders.custom_days_label": {
+    "value": "Event se kitne din pehle",
+    "description": "Reminder settings: label of the custom lead-time number field."
+  },
+  "settings.reminders.style_title": {
+    "value": "Reminder ka style",
+    "description": "Reminder settings: heading above the notification/full-screen choice."
+  },
+  "settings.reminders.style_notification": {
+    "value": "Notification",
+    "description": "Reminder style option 1 of 3 (ADR-072): a normal banner notification only - never takes over the screen."
+  },
+  "settings.reminders.style_notification_desc": {
+    "value": "Screen ke upar ek banner",
+    "description": "Behaviour line under the 'Notification' style option."
+  },
+  "settings.reminders.style_fullscreen": {
+    "value": "Lock hone par full screen",
+    "description": "Reminder style option 2 of 3 (ADR-072): the alarm-style popup that takes over a locked/off screen and shows as a banner while the phone is in use - the pre-ADR-072 'Full-screen popup' renamed for what it actually does."
+  },
+  "settings.reminders.style_fullscreen_desc": {
+    "value": "Lock screen par poori screen le leta hai; phone use karte waqt banner. Aawaz tab tak bajti hai jab tak aap hatate nahi",
+    "description": "Behaviour line under the 'Full screen when locked' style option: the Android system behavior (screen in use = banner; locked/off = takeover) plus the repeat-until-acknowledged sound loop both full-screen styles share."
+  },
+  "settings.reminders.style_fullscreen_always": {
+    "value": "Hamesha full screen",
+    "description": "Reminder style option 3 of 3 (ADR-072): the popup takes over even while the phone is unlocked or another app is in use - needs the 'Display over other apps' special-access grant."
+  },
+  "settings.reminders.style_fullscreen_always_desc": {
+    "value": "Phone use karte waqt bhi poori screen le leta hai - 'Doosre apps ke upar dikhayein' permission chahiye. Aawaz tab tak bajti hai jab tak aap hatate nahi",
+    "description": "Behaviour line under the 'Always full screen' style option, naming the grant it depends on plus the repeat-until-acknowledged sound loop both full-screen styles share."
+  },
+  "settings.reminders.sound_title": {
+    "value": "Reminder ki aawaz",
+    "description": "Reminder settings: row that opens the system ringtone picker."
+  },
+  "settings.reminders.sound_default": {
+    "value": "System ki default aawaz",
+    "description": "Reminder settings: shown when no custom ringtone is selected - an unset preference means the system default notification sound, never silence."
+  },
+  "settings.reminders.permissions_title": {
+    "value": "Reminder permissions",
+    "description": "Reminder settings: title of the permission-status section listing the system grants reminders depend on (notifications, full-screen intent, exact alarms). Every permission is optional (§6) - the rows show state and offer a fix, never block the app."
+  },
+  "settings.reminders.permission_notifications": {
+    "value": "Notifications",
+    "description": "Permission-status row: the POST_NOTIFICATIONS runtime permission (Android 13+). Without it no reminder can appear outside the app."
+  },
+  "settings.reminders.permission_notifications_denied": {
+    "value": "Allow nahi hai - reminders app ke bahar nahi dikhenge",
+    "description": "Permission-status row state when notifications are denied. The in-app pending-confirmations card remains the reliable path."
+  },
+  "settings.reminders.permission_fullscreen": {
+    "value": "Full-screen reminders",
+    "description": "Permission-status row: the Android 14+ full-screen-intent grant needed by the alarm-style reminder. Shown only when the full-screen style is selected."
+  },
+  "settings.reminders.permission_fullscreen_denied": {
+    "value": "Allow nahi hai - reminder normal notification ki tarah dikhega",
+    "description": "Permission-status row state when the full-screen-intent grant is off: the system downgrades the alarm-style popup to a heads-up notification."
+  },
+  "settings.reminders.permission_exact_alarm": {
+    "value": "Exact time ke alarms",
+    "description": "Permission-status row: the SCHEDULE_EXACT_ALARM grant (Android 12+) used to fire the alarm-style reminder at the exact time. Shown only when the full-screen style is selected."
+  },
+  "settings.reminders.permission_exact_alarm_denied": {
+    "value": "Allow nahi hai - reminder thoda late aa sakta hai",
+    "description": "Permission-status row state when exact alarms are not permitted: scheduling falls back to an inexact alarm."
+  },
+  "settings.reminders.permission_overlay": {
+    "value": "Doosre apps ke upar dikhayein",
+    "description": "Permission-status row: the SYSTEM_ALERT_WINDOW special-access grant (ADR-072). Shown only while the 'Always full screen' style is selected - it exempts the app from background-activity-launch restrictions so the reminder popup can take over an unlocked, in-use device."
+  },
+  "settings.reminders.permission_overlay_denied": {
+    "value": "Allow nahi hai - reminder sirf lock screen par poori screen lega",
+    "description": "Permission-status row state when the display-over-other-apps grant is off: the 'Always full screen' style degrades to the 'when locked' behaviour (banner while the phone is in use)."
+  },
+  "settings.reminders.overlay_needed_title": {
+    "value": "Doosre apps ke upar dikhane ki permission dein",
+    "description": "Title of the dialog shown when the user picks the 'Always full screen' style (or taps Test with it selected) without the display-over-other-apps grant."
+  },
+  "settings.reminders.overlay_needed_body": {
+    "value": "Reminder ko screen par jo bhi chal raha ho uske upar dikhane ke liye - doosra app use karte waqt bhi - is app ke liye 'Doosre apps ke upar dikhayein' allow karein. System setting kholne ke liye Allow karein tap karein.",
+    "description": "Body of the contextual overlay-permission dialog (ADR-072); the Allow button deep-links to the system's display-over-other-apps screen. Without the grant the style degrades to the locked-screen-only takeover."
+  },
+  "settings.reminders.permission_granted": {
+    "value": "Allowed",
+    "description": "Permission-status row state when the grant is in place."
+  },
+  "settings.reminders.permission_fix": {
+    "value": "Allow karein",
+    "description": "Permission-status row action button: requests the permission (notifications) or deep-links to the matching system-settings screen (full-screen intent, exact alarms)."
+  },
+  "settings.google.title": {
+    "value": "Google account",
+    "description": "Settings: Google account section title."
+  },
+  "settings.google.link": {
+    "value": "Google account link karein",
+    "description": "Settings: button that starts the Google account linking flow."
+  },
+  "settings.google.unlink": {
+    "value": "Unlink karein",
+    "description": "Settings: button that removes the Google account link."
+  },
+  "settings.google.linked_as": {
+    "value": "{email} se connected",
+    "description": "Settings: shows which Google account is linked. {email} is the account email."
+  },
+  "settings.google.not_configured": {
+    "value": "Is build mein Google features set up nahi hain.",
+    "description": "Settings: shown instead of the link button when the Google client id is missing (see docs/google-setup.md)."
+  },
+  "settings.google.link_failed": {
+    "value": "Account link nahi ho saka. Phir try karein.",
+    "description": "Settings: error message when the Google link flow fails."
+  },
+  "settings.google.not_signed_in": {
+    "value": "Google link karne ke liye pehle sign in karein.",
+    "description": "Settings: error when linking is attempted without a signed-in user."
+  },
+  "settings.gcal.title": {
+    "value": "Google Calendar sync",
+    "description": "Settings: calendar sync toggle title."
+  },
+  "settings.gcal.subtitle": {
+    "value": "Bookings Google Calendar mein bhejein",
+    "description": "Settings: subtitle under the calendar sync toggle."
+  },
+  "settings.gcal.remove_events_title": {
+    "value": "Sync hue events hatayein?",
+    "description": "Dialog title shown when calendar sync is turned off."
+  },
+  "settings.gcal.remove_events_message": {
+    "value": "Sync ab off hai. Google Calendar mein pehle se gaye events rakhein, ya hatayein?",
+    "description": "Dialog message shown when calendar sync is turned off."
+  },
+  "settings.gcal.remove_events_keep": {
+    "value": "Events rakhein",
+    "description": "Disable-sync dialog: leaves the pushed events in Google Calendar."
+  },
+  "settings.gcal.remove_events_remove": {
+    "value": "Events hatayein",
+    "description": "Disable-sync dialog: deletes every event the app pushed."
+  },
+  "settings.gcal.tentative_suffix": {
+    "value": " (Tentative)",
+    "description": "Suffix appended to the Google Calendar event title of tentative bookings. Keep the leading space."
+  },
+  "settings.gcal.event_managed_by": {
+    "value": "Samaroh se manage",
+    "description": "Google Calendar event description footer line."
+  },
+  "settings.gcal.calendar_name": {
+    "value": "Samaroh",
+    "description": "Display name of the dedicated Google Calendar the app creates for bookings (ADR-046). Keep as the Latin brand name in every locale."
+  },
+  "settings.gcal.relink_hint": {
+    "value": "Events ko alag Samaroh calendar mein le jaane ke liye Google phir se link karein",
+    "description": "Hint button under the calendar-sync toggle when the linked account lacks the calendar.app.created scope; tapping re-runs the Google link flow."
+  },
+  "settings.gcal.description_line": {
+    "value": "{label}: {value}",
+    "description": "One line of the Google Calendar event description: a localized field label (reused booking.* keys) followed by its value. The description carries the booking's full picture, one field per line."
+  },
+  "settings.backup.title": {
+    "value": "Backup",
+    "description": "Settings: backup section title (owner only)."
+  },
+  "settings.backup.frequency_title": {
+    "value": "Backup kitni baar",
+    "description": "Backup settings: heading above the frequency choices."
+  },
+  "settings.backup.freq_daily": {
+    "value": "Roz",
+    "description": "Backup frequency option: every day."
+  },
+  "settings.backup.freq_weekly": {
+    "value": "Har hafte",
+    "description": "Backup frequency option: every week."
+  },
+  "settings.backup.freq_monthly": {
+    "value": "Har mahine",
+    "description": "Backup frequency option: every month."
+  },
+  "settings.backup.freq_manual": {
+    "value": "Sirf manual",
+    "description": "Backup frequency option: only when the user taps Back up now."
+  },
+  "settings.backup.backup_now": {
+    "value": "Abhi backup lein",
+    "description": "Backup settings: button that starts a backup immediately."
+  },
+  "settings.backup.last_backup": {
+    "value": "Last backup: {time}",
+    "description": "Backup settings: when the last backup finished. {time} is a localized date-time."
+  },
+  "settings.backup.never": {
+    "value": "Abhi koi backup nahi",
+    "description": "Backup settings: shown when no backup has completed."
+  },
+  "settings.backup.started": {
+    "value": "Backup shuru ho gaya",
+    "description": "Snackbar/confirmation after tapping Back up now."
+  },
+  "settings.sync.title": {
+    "value": "Sync status",
+    "description": "Settings: sync status row/screen title."
+  },
+  "settings.sync.pending": {
+    "value": "{count, plural, one {# change sync ka wait kar raha hai} other {# changes sync ka wait kar rahe hain}}",
+    "description": "Sync status: number of local changes still in the outbox."
+  },
+  "settings.sync.all_synced": {
+    "value": "Sab sync ho gaya",
+    "description": "Sync status: shown when the outbox is empty."
+  },
+  "settings.sync.last_sync": {
+    "value": "Last sync: {time}",
+    "description": "Sync status: time of the last successful sync. {time} is a localized date-time."
+  },
+  "settings.sync.not_synced_yet": {
+    "value": "Abhi sync nahi hua",
+    "description": "Sync status: shown when no successful sync has completed."
+  },
+  "settings.sync.sync_now": {
+    "value": "Abhi sync karein",
+    "description": "Sync status: button requesting an immediate sync."
+  },
+  "settings.sync.errors_title": {
+    "value": "Dhyan dene wale items",
+    "description": "Sync status: heading above the list of failed sync items."
+  },
+  "settings.sync.op_phrase": {
+    "value": "{noun} {verb}",
+    "description": "Sync status: composes one pending-change line from a localized operation verb and entity noun, e.g. 'Add booking'. Hindi reorders to noun-first."
+  },
+  "settings.sync.op_line": {
+    "value": "{operation} - {detail}",
+    "description": "Sync status: full pending-change line: the composed operation phrase plus a human identifier, e.g. 'Add booking - Sharma'."
+  },
+  "settings.sync.verb_add": {
+    "value": "add",
+    "description": "Sync status: operation verb for a newly created record waiting to sync."
+  },
+  "settings.sync.verb_update": {
+    "value": "update",
+    "description": "Sync status: operation verb for an edited record waiting to sync."
+  },
+  "settings.sync.verb_delete": {
+    "value": "delete",
+    "description": "Sync status: operation verb for a deleted record waiting to sync."
+  },
+  "settings.sync.entity_booking": {
+    "value": "booking",
+    "description": "Sync status: entity noun for a booking, composed into 'Add booking - Sharma'."
+  },
+  "settings.sync.entity_payment": {
+    "value": "payment",
+    "description": "Sync status: entity noun for a booking payment."
+  },
+  "settings.sync.entity_reminder": {
+    "value": "payment reminder",
+    "description": "Sync status: entity noun for a payment reminder."
+  },
+  "settings.sync.entity_date_block": {
+    "value": "date block",
+    "description": "Sync status: entity noun for a blocked date range."
+  },
+  "settings.sync.entity_party": {
+    "value": "party",
+    "description": "Sync status: entity noun for an expenses-ledger party (vendor/customer)."
+  },
+  "settings.sync.entity_expense": {
+    "value": "kharcha",
+    "description": "Sync status: entity noun for an expense entry."
+  },
+  "settings.sync.entity_attachment": {
+    "value": "attachment",
+    "description": "Sync status: entity noun for an expense attachment (receipt photo)."
+  },
+  "settings.sync.entity_inventory_item": {
+    "value": "inventory item",
+    "description": "Sync status: entity noun for a master-list inventory item."
+  },
+  "settings.sync.entity_stock_entry": {
+    "value": "stock entry",
+    "description": "Sync status: entity noun for an inventory stock transaction (add/remove)."
+  },
+  "settings.sync.entity_business": {
+    "value": "business",
+    "description": "Sync status: entity noun for the business profile."
+  },
+  "settings.sync.entity_member": {
+    "value": "member",
+    "description": "Sync status: entity noun for a business member."
+  },
+  "settings.sync.entity_business_settings": {
+    "value": "business settings",
+    "description": "Sync status: entity noun for the business settings row."
+  },
+  "settings.sync.entity_google_account": {
+    "value": "Google account",
+    "description": "Sync status: entity noun for the linked Google account."
+  },
+  "settings.sync.entity_record": {
+    "value": "record",
+    "description": "Sync status: fallback entity noun for an unrecognized record type."
+  },
+  "settings.sync.payment_detail": {
+    "value": "{name} ke liye {amount}",
+    "description": "Sync status: payment identifier - formatted amount plus the booking's customer name, e.g. '₹500 for Sharma'."
+  },
+  "settings.sync.technical_detail": {
+    "value": "{type} · {op} · {id}",
+    "description": "Sync status: technical detail line shown when a pending/error row is expanded - raw table name, operation and record id."
+  },
+  "settings.sync.queued_at": {
+    "value": "Queue mein: {time}",
+    "description": "Sync status: when the expanded pending change was queued locally. {time} is a localized date-time."
+  },
+  "settings.sync.error_entity": {
+    "value": "Item: {entity}",
+    "description": "Sync status error row: which record failed. {entity} is the technical record type."
+  },
+  "settings.business.title": {
+    "value": "Business profile",
+    "description": "Settings: business profile row/screen title."
+  },
+  "settings.business.name": {
+    "value": "Business ka naam",
+    "description": "Business profile: name field label."
+  },
+  "settings.business.type": {
+    "value": "Business ka type",
+    "description": "Business profile: type field label (e.g. marriage hall, guest house)."
+  },
+  "settings.business.address": {
+    "value": "Address",
+    "description": "Business profile: address field label."
+  },
+  "settings.business.owner_name": {
+    "value": "Owner ka naam",
+    "description": "Business profile: owner name field label (printed on invoices)."
+  },
+  "settings.business.invoice_prefix": {
+    "value": "Invoice prefix",
+    "description": "Business profile: prefix used in generated invoice numbers, e.g. INV."
+  },
+  "settings.business.change_logo": {
+    "value": "Logo badlein",
+    "description": "Business profile: button that opens the image picker for the business logo."
+  },
+  "settings.business.saved": {
+    "value": "Save ho gaya",
+    "description": "Snackbar/confirmation after saving the business profile."
+  },
+  "settings.booking_form.title": {
+    "value": "Booking form ke fields",
+    "description": "Settings section header for choosing which optional booking-form fields are visible."
+  },
+  "settings.booking_form.subtitle": {
+    "value": "Chunein ki booking form mein kaunse optional fields dikhein",
+    "description": "Supporting text under the booking-form-fields settings section header."
+  },
+  "settings.booking_form.show_deposit": {
+    "value": "Security deposit",
+    "description": "Toggle label: show the security-deposit field in the booking form (off by default)."
+  },
+  "settings.booking_form.show_source": {
+    "value": "Booking kahan se aayi",
+    "description": "Toggle label: show the booking-source chips in the booking form (on by default)."
+  },
+  "settings.booking_form.show_times": {
+    "value": "Event ka time",
+    "description": "Toggle label: show the start/end time fields in the booking form (on by default)."
+  },
+  "settings.booking_calendar.title": {
+    "value": "Booking calendar",
+    "description": "Settings section header for booking-calendar appearance options."
+  },
+  "settings.booking_calendar.icon_alpha_label": {
+    "value": "Date aur icon ka balance",
+    "description": "Slider label for the date ↔ icon crossfade on booked calendar days: left = full date with a faint icon, middle = the default watermark look, right = the date number fades until only the icon shows."
+  },
+  "settings.booking_calendar.icon_alpha_description": {
+    "value": "Booked dinon par event icons gehre karne ke liye right slide karein - beech ke baad date ka number halka ho jaata hai, aur sabse right par sirf icon dikhta hai",
+    "description": "Supporting text under the date-and-icon balance slider; the sample cell next to the slider previews the crossfade live. Unbooked days always show the full date."
+  },
+  "menu.about.donate_upi": {
+    "value": "UPI se donate karein",
+    "description": "About screen row that fires the UPI payment deep link to support development; the system shows its own app picker when several UPI apps are installed."
+  },
+  "menu.about.donate_upi_summary": {
+    "value": "Is app ke development ko support karein",
+    "description": "Supporting line under the Donate via UPI row on the About screen."
+  },
+  "menu.about.donate_no_upi_app": {
+    "value": "Is device par koi UPI app nahi mila",
+    "description": "Toast shown when the Donate via UPI row is tapped but no installed app can handle UPI payment links."
+  },
+  "settings.event_types.title": {
+    "value": "Event types",
+    "description": "Title of the manage event-type presets screen (Menu → Settings). Preset labels themselves are plain-text user data from the event_types table, NOT catalog keys."
+  },
+  "settings.event_types.empty": {
+    "value": "Abhi koi event type nahi - ek add karein, woh booking form mein dikhega",
+    "description": "Empty state of the manage event-type presets screen, shown when every preset has been deleted."
+  },
+  "settings.event_types.add_title": {
+    "value": "Naya event type",
+    "description": "Title of the dialog for adding an event-type preset."
+  },
+  "settings.event_types.edit_title": {
+    "value": "Event type edit karein",
+    "description": "Title of the dialog for editing an existing event-type preset."
+  },
+  "settings.event_types.name_label": {
+    "value": "Naam",
+    "description": "Label of the preset name input in the add/edit event-type dialog. The value entered is stored as plain text in event_types.label."
+  },
+  "settings.event_types.icon_label": {
+    "value": "Icon",
+    "description": "Label of the emoji input in the add/edit event-type dialog (event_types.icon)."
+  },
+  "settings.event_types.color_label": {
+    "value": "Colour",
+    "description": "Label of the default calendar-colour picker in the add/edit event-type dialog (event_types.color, a booking-colors.json key; empty = themed default)."
+  },
+  "settings.event_types.kind_label": {
+    "value": "Kiske liye",
+    "description": "Label of the kind selector in the add/edit event-type dialog (event_types.kind): a two-option pill row, same UX as the confirmed/tentative status pills on the booking form."
+  },
+  "settings.event_types.kind_booking": {
+    "value": "Bookings ke liye",
+    "description": "Kind selector pill: event_types.kind = 'booking' - a real customer booking with payments; counted in reports. The default."
+  },
+  "settings.event_types.kind_marker": {
+    "value": "Sirf marker",
+    "description": "Kind selector pill: event_types.kind = 'marker' - an auspicious-day self-indicator (Lagan/Tilak style) that only highlights the day on the calendar."
+  },
+  "settings.event_types.kind_marker_hint": {
+    "value": "Markers calendar par sirf din highlight karte hain - koi customer nahi, koi payment nahi, aur reports mein nahi gine jaate.",
+    "description": "Helper text under the kind selector when 'Just a marker' is selected, explaining what a marker event type does (and doesn't do)."
+  },
+  "settings.event_types.delete_title": {
+    "value": "Event type delete karein?",
+    "description": "Title of the delete-preset confirmation dialog."
+  },
+  "settings.event_types.delete_message": {
+    "value": "“{label}” delete karein? Purani bookings apna record kiya event type aur icon rakhengi.",
+    "description": "Body of the delete-preset confirmation dialog. {label} is the preset's name. Must reassure that bookings are untouched: bookings store the type/icon as recorded free text, not a reference to the preset."
+  },
+  "settings.event_types.duplicate_name": {
+    "value": "Is naam ka event type pehle se hai",
+    "description": "Inline error in the add/edit dialog when the entered name matches another live preset of this business (backed by the partial unique index on event_types)."
+  },
+  "settings.event_types.move_up": {
+    "value": "Upar le jaayein",
+    "description": "Accessible name of the reorder-up button on an event-type preset row (decreases event_types.sort_order)."
+  },
+  "settings.event_types.move_down": {
+    "value": "Neeche le jaayein",
+    "description": "Accessible name of the reorder-down button on an event-type preset row (increases event_types.sort_order)."
+  },
+  "menu.identity.sign_out": {
+    "value": "Sign out karein",
+    "description": "Menu home: explanation/content description of the sign-out icon at the right of the signed-in identity row (long-press toast)."
+  },
+  "menu.sign_out.confirm_title": {
+    "value": "Sign out karein?",
+    "description": "Title of the sign-out confirmation dialog opened from the Menu identity row."
+  },
+  "menu.sign_out.confirm_message": {
+    "value": "Aapka data aapke account mein safe rahega aur is device par agli baar sign in karne par phir se download ho jaayega.",
+    "description": "Body of the sign-out confirmation dialog when everything is synced (no pending outbox items). Local data on the device is removed on sign-out."
+  },
+  "menu.sign_out.confirm_message_pending": {
+    "value": "{count, plural, one {# change abhi sync nahi hua, woh kho jaayega. Phir bhi sign out karein?} other {# changes abhi sync nahi hue, woh kho jaayenge. Phir bhi sign out karein?}}",
+    "description": "Body of the sign-out confirmation dialog when the outbox still has unsynced items. ICU plural; count is the number of pending (queued, unpushed) changes that will be discarded."
+  },
+  "menu.sign_out.confirm_action": {
+    "value": "Sign out karein",
+    "description": "Confirm button of the sign-out dialog; performs the sign-out and removes local data."
+  },
+  "settings.reminders.test_button": {
+    "value": "Test",
+    "description": "Reminder settings: button next to the style selector that immediately fires a sample booking reminder through the real reminder pipeline, using the currently selected style and sound."
+  },
+  "settings.reminders.style_hint": {
+    "value": "Screen on aur unlock ho to Android har reminder upar banner ki tarah dikhata hai. Full-screen popup sirf tab aata hai jab screen off ya lock ho.",
+    "description": "Reminder settings: helper text under the style options explaining the Android system behavior - a full-screen-intent notification is deliberately shown as a heads-up banner while the device is in use, and only takes over the whole screen when it is off or locked."
+  },
+  "settings.reminders.test_fullscreen_blocked_title": {
+    "value": "Pehle full-screen reminders allow karein",
+    "description": "Title of the dialog shown when the user taps Test with the full-screen style selected but the Android 14+ full-screen-intent grant is off."
+  },
+  "settings.reminders.test_fullscreen_blocked_body": {
+    "value": "Is app ke liye full-screen reminders allow nahi hain, isliye popup normal notification ki tarah dikhega. System setting kholne ke liye Allow karein tap karein.",
+    "description": "Body of the dialog shown when Test is tapped with the full-screen style selected but the full-screen-intent grant is off; instead of silently demoting, it deep-links to the system screen."
+  },
+  "settings.image_quality.title": {
+    "value": "Image quality",
+    "description": "Settings section header: per-use-case image compression quality."
+  },
+  "settings.image_quality.subtitle": {
+    "value": "Save karne se pehle photos kitni compress hon. Zyada quality matlab badi files.",
+    "description": "Explains the image-quality section: how strongly photos are compressed before saving/syncing."
+  },
+  "settings.image_quality.bills_label": {
+    "value": "Bill ki photos",
+    "description": "Label of the bill/invoice photo quality control (expense attachments)."
+  },
+  "settings.image_quality.inventory_label": {
+    "value": "Item ki photos",
+    "description": "Label of the inventory item photo quality control."
+  },
+  "settings.image_quality.level_high": {
+    "value": "High quality",
+    "description": "Quality choice chip: highest quality (largest files)."
+  },
+  "settings.image_quality.level_balanced": {
+    "value": "Balanced",
+    "description": "Quality choice chip: balanced quality/size."
+  },
+  "settings.image_quality.level_low": {
+    "value": "Space bachayein",
+    "description": "Quality choice chip: strongest compression (smallest files)."
+  },
+  "settings.image_quality.hint_high": {
+    "value": "Sabse saaf photos, badi files",
+    "description": "Approx-size hint shown when the High quality level is selected."
+  },
+  "settings.image_quality.hint_balanced": {
+    "value": "Achhi quality, chhoti files",
+    "description": "Approx-size hint shown when the Balanced level is selected."
+  },
+  "settings.image_quality.hint_low": {
+    "value": "Sabse chhoti files, kam detail",
+    "description": "Approx-size hint shown when the Space saver level is selected."
+  },
+  "settings.sync.all_synced_message": {
+    "value": "Aapke saare changes save hain. Naye changes online hote hi apne aap sync ho jaate hain.",
+    "description": "Reassuring guidance on the Sync status screen when there are no pending changes, conflicts or errors."
+  },
+  "menu.search.about_version": {
+    "value": "App version",
+    "description": "Menu home search: index title of the About screen's version row (the row itself composes 'Version {version}', which cannot serve as a static search label)."
+  },
+  "settings.business.read_only_hint": {
+    "value": "Sirf owner ya business-management permission wala member yeh details badal sakta hai.",
+    "description": "Hint shown at the top of the read-only Business profile view for members without the settings.manage_business permission."
+  },
+  "settings.sync.discard_action": {
+    "value": "Change discard karein",
+    "description": "Button on a failed sync item (Settings -> Sync status -> Items needing attention) that removes the queued change from this device."
+  },
+  "settings.sync.discarded": {
+    "value": "Change discard ho gaya",
+    "description": "Snackbar confirmation after a failed sync item was discarded from the Sync status screen."
+  }
+}

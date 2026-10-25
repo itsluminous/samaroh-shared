@@ -8,8 +8,9 @@ Android app and the web app comes from these files - **no string literals in app
 | File | Purpose |
 |---|---|
 | `catalog.en.json` | Canonical catalog (English). The source of truth for keys, placeholders and descriptions. |
-| `catalog.hi.json` | Hindi translation. Must have **exact key parity** with `catalog.en.json`. |
-| `fragments/<namespace>.{en,hi}.json` | Per-feature **fragment catalogs** (see below). Merged with the base catalog by codegen and the validator. |
+| `catalog.hi.json` | Hindi translation (Devanagari). Must have **exact key parity** with `catalog.en.json`. |
+| `catalog.hi-Latn.json` | **Hinglish** - Hindi grammar in Roman script with everyday English nouns (tag `hi-Latn`, see `../docs/hinglish.md`). Same parity rules as `hi`; must contain no Devanagari. |
+| `fragments/<namespace>.{en,hi,hi-Latn}.json` | Per-feature **fragment catalogs** (see below). Merged with the base catalog by codegen and the validator. |
 
 Each entry maps a key to an object:
 
@@ -43,7 +44,7 @@ links. Localizing them would break them. Mark those entries `"translatable": fal
 Rules:
 
 - The entry lives **only in the canonical `en` catalog/fragment**. It is exempt from key
-  parity; adding a matching entry to `hi` (or any other locale) is a **hard error** - a
+  parity; adding a matching entry to `hi` / `hi-Latn` (or any other locale) is a **hard error** - a
   silently-ignored translation would drift from the canonical value, so the validator
   refuses it outright.
 - The value must not be an ICU plural (nothing locale-varying to pluralize).
@@ -76,8 +77,22 @@ Module namespaces and their owners:
 | `onboarding.*`, `auth.*`, `sync.*`, `invoice.*`, `menu.*`, `settings.*`, `reports.*` | the respective feature/core module |
 | `guest.*` | web guest mode (lives in `fragments/web-auth`) |
 
-New keys are added **only in this repo**, always to **both** locale files, in the feature's
-own namespace. CI enforces key parity and shape (`scripts/validate-catalogs.mjs`).
+New keys are added **only in this repo**, always to **all three** locale files (`en`, `hi`,
+`hi-Latn`), in the feature's own namespace. CI enforces key parity and shape
+(`scripts/validate-catalogs.mjs`).
+
+### Locales
+
+| Tag | Script | Android resources | Web messages | Notes |
+|---|---|---|---|---|
+| `en` | Latin | `values/strings.xml` | `en.json` | canonical |
+| `hi` | Devanagari | `values-hi/strings.xml` | `hi.json` | everyday Hindi, not Sanskritised |
+| `hi-Latn` | Latin | `values-b+hi+Latn/strings.xml` | `hi-Latn.json` | Hinglish - style guide + terminology table in `../docs/hinglish.md` |
+
+Locale-invariant own-script language names (`settings.language.name_en` = English,
+`name_hi` = हिन्दी, `name_hi_latn` = Hinglish; likewise `common.language.*`) carry the **same
+value in every locale** - that is the one case where a `hi-Latn` value may contain Devanagari
+(the validator allows Devanagari in a `-Latn` locale only when the value equals the `en` one).
 
 ## Fragment catalogs (`fragments/`) - parallel-agent workflow
 
@@ -85,6 +100,7 @@ To let Wave-1 agents add keys **without merge conflicts** in the base catalog, e
 owns exactly **one fragment namespace file pair** under `strings/fragments/`:
 
 ```
+# every pair below also has a third file, <namespace>.hi-Latn.json (Hinglish)
 fragments/booking.en.json       fragments/booking.hi.json      # bookings (incl. calendar a11y)
 fragments/designsystem.en.json  fragments/designsystem.hi.json # shared UI components (viewer, cropper)
 fragments/expenses.en.json      fragments/expenses.hi.json     # expenses
@@ -108,15 +124,17 @@ web-only keys don't pollute its unused-key signal.
 
 Rules:
 
-- File name shape: `<namespace>.<locale>.json` (namespace: lowercase `[a-z0-9_-]`). Entry
-  shape is identical to the base catalog (`key → {value, description}`).
+- File name shape: `<namespace>.<locale>.json` (namespace: lowercase `[a-z0-9_-]`; locale a
+  BCP-47 tag `xx` or `xx-Subtag`, e.g. `hi-Latn`). Entry shape is identical to the base
+  catalog (`key → {value, description}`).
 - Codegen (`gen-android.mjs`, `gen-web.mjs`) and the validator **merge** the base catalog
   with all fragments per locale. Generated output is indistinguishable from keys living in
   the base catalog.
 - A key defined in **more than one file** (base or fragment, same locale) is a **hard
   error** - namespaces are exclusively owned; never redefine another module's key.
 - **Key parity is enforced across the merged set**: every key must exist in every locale.
-  Adding a key to `booking.en.json` without `booking.hi.json` fails validation and codegen.
+  Adding a key to `booking.en.json` without `booking.hi.json` **and** `booking.hi-Latn.json`
+  fails validation and codegen.
 - A fragment file for a locale that has no base `catalog.<locale>.json` is an error (it
   would otherwise be silently ignored).
 - Do not create/edit another agent's fragment files. The integrator folds fragments into
@@ -131,7 +149,7 @@ Use **named ICU arguments** in braces:
 ```
 
 - Placeholder **names must be identical across locales** for a given key (order may differ -
-  Hindi word order is free to move them).
+  Hindi and Hinglish word order is free to move them).
 - Codegen converts named arguments to each platform's native form:
   - **Android** (`gen-android.mjs`): named args become positional `%1$s`, `%2$s`, …
     Positions are assigned from the argument's first-appearance order **in the English
@@ -165,6 +183,7 @@ Use ICU plural syntax; `#` stands for the count:
 ## Consuming the catalog
 
 - Android: the `generateStrings` Gradle task runs `codegen/gen-android.mjs`, emitting
-  `res/values/strings.xml` and `res/values-hi/strings.xml`. Generated files are git-ignored.
+  `res/values/strings.xml`, `res/values-hi/strings.xml` and `res/values-b+hi+Latn/strings.xml`
+  (BCP-47 `b+` qualifier for the script subtag, API 24+). Generated files are git-ignored.
 - Web: the `gen:i18n` npm script runs `codegen/gen-web.mjs`, emitting
-  `messages/en.json` and `messages/hi.json`. Generated files are git-ignored.
+  `messages/en.json`, `messages/hi.json` and `messages/hi-Latn.json`. Generated files are git-ignored.

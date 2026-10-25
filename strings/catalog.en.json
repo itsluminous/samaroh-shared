@@ -135,6 +135,10 @@
     "value": "हिन्दी",
     "description": "Display name of the Hindi locale, always shown in its own script regardless of current locale."
   },
+  "common.language.hi_latn": {
+    "value": "Hinglish",
+    "description": "Language switcher: Hinglish (hi-Latn) shown in its own script - identical in every locale."
+  },
   "auth.sign_in.title": {
     "value": "Sign in",
     "description": "Heading of the sign-in screen."

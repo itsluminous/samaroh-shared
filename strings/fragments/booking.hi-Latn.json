@@ -1,0 +1,662 @@
+{
+  "booking.summary.this_month": {
+    "value": "Is mahine",
+    "description": "Title of the month summary card on top of the Booking calendar."
+  },
+  "booking.calendar.prev_month": {
+    "value": "Pichhla mahina",
+    "description": "Accessible label / long-press explanation for the calendar's previous-month arrow."
+  },
+  "booking.calendar.next_month": {
+    "value": "Agla mahina",
+    "description": "Accessible label / long-press explanation for the calendar's next-month arrow."
+  },
+  "booking.calendar.pick_month": {
+    "value": "Mahina chunein",
+    "description": "Title of the year/month picker dialog opened from the calendar header."
+  },
+  "booking.calendar.today": {
+    "value": "Aaj",
+    "description": "Label for the today outline in the calendar and the jump-to-today action."
+  },
+  "booking.calendar.agenda_title": {
+    "value": "Is mahine ki bookings",
+    "description": "Heading of the agenda list under the calendar grid."
+  },
+  "booking.calendar.agenda_empty": {
+    "value": "Is mahine koi booking nahi",
+    "description": "Empty state of the agenda list when the displayed month has no bookings."
+  },
+  "booking.calendar.blocked": {
+    "value": "Blocked",
+    "description": "Label shown on grey-striped blocked (maintenance/closure) dates and in the block details sheet."
+  },
+  "booking.calendar.add": {
+    "value": "Booking add karein",
+    "description": "Add-booking FAB description and the add-booking form title."
+  },
+  "booking.calendar.block_dates": {
+    "value": "Dates block karein",
+    "description": "Overflow menu entry and dialog title for blocking dates for maintenance/closure."
+  },
+  "booking.calendar.more_options": {
+    "value": "Aur options",
+    "description": "Accessible label for the calendar screen's overflow (three-dot) menu button."
+  },
+  "booking.status.confirmed": {
+    "value": "Confirm",
+    "description": "Booking status chip/label: confirmed booking (filled purple pill on the calendar)."
+  },
+  "booking.status.tentative": {
+    "value": "Tentative",
+    "description": "Booking status chip/label: tentative booking (outlined amber pill on the calendar)."
+  },
+  "booking.status.completed": {
+    "value": "Ho gaya",
+    "description": "Booking status chip/label: event finished."
+  },
+  "booking.status.cancelled": {
+    "value": "Cancel",
+    "description": "Booking status chip/label: cancelled booking (hidden on the calendar, struck through in lists)."
+  },
+  "booking.marker.badge": {
+    "value": "Marker",
+    "description": "Badge on a calendar/list entry whose event type has kind = 'marker' (auspicious-day self-indicator like Lagan or Tilak): highlights the day only - no customer, no payments, excluded from reports."
+  },
+  "booking.event_type.marker_badge": {
+    "value": "Marker",
+    "description": "Short badge shown next to a marker-kind event type (ADR-041/044: Lagan/Tilak-style date markers) wherever event types are listed for choice - booking form picker, event-type management list. Tells the user this type marks a date only and is not a real booking."
+  },
+  "booking.event_type.marker_hint": {
+    "value": "Sirf date mark karta hai - koi amount ya availability conflict nahi",
+    "description": "One-line helper shown under the event-type picker in the booking form when a marker-kind type is selected; explains why the amount fields are hidden."
+  },
+  "booking.card.phone_call": {
+    "value": "Call karein",
+    "description": "Tap-to-call icon explanation on the booking card; opens the dialer with the customer's number."
+  },
+  "booking.card.dates_label": {
+    "value": "Dates",
+    "description": "Label above the event date range on the booking card."
+  },
+  "booking.card.total_label": {
+    "value": "Total",
+    "description": "Label for the booking's total amount on the card and invoice sheet."
+  },
+  "booking.card.deposit_label": {
+    "value": "Security deposit",
+    "description": "Label for the refundable security deposit amount, tracked separately from the advance."
+  },
+  "booking.card.paid_label": {
+    "value": "Mila",
+    "description": "Label for the sum of recorded payments on the booking card."
+  },
+  "booking.card.due_label": {
+    "value": "Baaki",
+    "description": "Label above the auto-calculated outstanding amount (total − paid); rendered bold red when positive."
+  },
+  "booking.card.payments_title": {
+    "value": "Payment history",
+    "description": "Heading of the payment list on the booking card."
+  },
+  "booking.card.no_payments": {
+    "value": "Abhi koi payment record nahi hui",
+    "description": "Empty state of the payment history list on the booking card."
+  },
+  "booking.card.audit_added": {
+    "value": "{name} ne {date} ko add kiya",
+    "description": "Audit line at the bottom of the booking card. {name} is the creator's display name, {date} a localized date."
+  },
+  "booking.card.action_record_payment": {
+    "value": "Payment record karein",
+    "description": "Booking card action button: opens the record-payment sheet. Also the sheet's title."
+  },
+  "booking.card.action_invoice": {
+    "value": "Invoice",
+    "description": "Booking card action button: generates/shares the invoice."
+  },
+  "booking.card.action_whatsapp": {
+    "value": "WhatsApp",
+    "description": "Booking card action button: opens WhatsApp with a prefilled payment-reminder message."
+  },
+  "booking.card.action_cancel_booking": {
+    "value": "Booking cancel karein",
+    "description": "Booking card action: marks the booking cancelled and releases the date."
+  },
+  "booking.card.cancel_confirm_title": {
+    "value": "Yeh booking cancel karein?",
+    "description": "Title of the confirmation dialog before cancelling a booking."
+  },
+  "booking.card.cancel_confirm_message": {
+    "value": "Booking cancel mark ho jaayegi aur date khali ho jaayegi.",
+    "description": "Body of the cancel-booking confirmation dialog."
+  },
+  "booking.card.action_restore_booking": {
+    "value": "Booking restore karein",
+    "description": "Booking card action on a CANCELLED booking: returns it to Confirmed status and re-adds it to the calendar."
+  },
+  "booking.card.restore_conflict_confirm": {
+    "value": "Phir bhi restore karein",
+    "description": "Confirm button of the non-blocking double-booking warning shown when restoring a cancelled booking whose dates now have other bookings."
+  },
+  "booking.card.action_delete_booking": {
+    "value": "Hamesha ke liye delete karein",
+    "description": "Booking card action on a CANCELLED booking: permanently removes the booking (tombstone) from every device."
+  },
+  "booking.card.delete_confirm_title": {
+    "value": "Yeh booking delete karein?",
+    "description": "Title of the confirmation dialog before permanently deleting a cancelled booking."
+  },
+  "booking.card.delete_confirm_message": {
+    "value": "Booking har device se hamesha ke liye hat jaayegi.",
+    "description": "Body of the permanent-delete confirmation dialog for a cancelled booking."
+  },
+  "booking.card.invoice_pdf": {
+    "value": "PDF share karein",
+    "description": "Invoice output option: generate the PDF invoice and open the share sheet."
+  },
+  "booking.card.invoice_text": {
+    "value": "Text mein share karein",
+    "description": "Invoice output option: share a plain-text receipt summary via any messaging app."
+  },
+  "booking.card.invoice_failed": {
+    "value": "Invoice nahi ban saka",
+    "description": "Error toast when invoice generation fails (e.g. booking missing or storage failure)."
+  },
+  "booking.block.reason_label": {
+    "value": "Reason",
+    "description": "Label for the optional reason field when blocking dates, and on the block details sheet."
+  },
+  "booking.block.no_reason": {
+    "value": "Koi reason nahi diya",
+    "description": "Shown on a block's details when no reason was entered."
+  },
+  "booking.block.remove": {
+    "value": "Block hatayein",
+    "description": "Action on a blocked date's details sheet: deletes the date block, freeing the dates."
+  },
+  "booking.form.title_edit": {
+    "value": "Booking edit karein",
+    "description": "Title of the booking form when editing an existing booking."
+  },
+  "booking.form.event_type": {
+    "value": "Event ka type",
+    "description": "Label of the event-type dropdown on the booking form."
+  },
+  "booking.form.custom_label": {
+    "value": "Event ka naam",
+    "description": "Label for the free-text event name input shown when the Custom event type is selected."
+  },
+  "booking.form.custom_emoji": {
+    "value": "Icon",
+    "description": "Label for the emoji input shown when the Custom event type is selected."
+  },
+  "booking.form.customer_name": {
+    "value": "Customer ka naam",
+    "description": "Label of the required customer name field on the booking form."
+  },
+  "booking.form.customer_phone": {
+    "value": "Phone number",
+    "description": "Label of the optional customer phone field on the booking form."
+  },
+  "booking.form.pick_contact": {
+    "value": "Contacts se chunein",
+    "description": "Explanation of the contact-picker icon next to the phone field."
+  },
+  "booking.form.start_date": {
+    "value": "Shuru hone ki date",
+    "description": "Label of the booking start date field."
+  },
+  "booking.form.end_date": {
+    "value": "Khatam hone ki date",
+    "description": "Label of the booking end date field (same as start date for single-day events)."
+  },
+  "booking.form.start_time": {
+    "value": "Shuru hone ka time",
+    "description": "Label of the optional event start time field."
+  },
+  "booking.form.end_time": {
+    "value": "Khatam hone ka time",
+    "description": "Label of the optional event end time field."
+  },
+  "booking.form.total_amount": {
+    "value": "Total amount",
+    "description": "Label of the booking's total amount field (rupees)."
+  },
+  "booking.form.security_deposit": {
+    "value": "Security deposit",
+    "description": "Label of the optional refundable security deposit field (rupees)."
+  },
+  "booking.form.advance": {
+    "value": "Advance mila",
+    "description": "Label of the advance field on the add form; a non-zero advance becomes the first payment row dated today."
+  },
+  "booking.form.due_auto": {
+    "value": "Baaki (apne aap calculate)",
+    "description": "Label of the read-only, live-updating due amount on the booking form."
+  },
+  "booking.form.source": {
+    "value": "Booking kahan se aayi",
+    "description": "Label of the optional booking-source chip row (how the customer found the business)."
+  },
+  "booking.source.walk_in": {
+    "value": "Walk-in",
+    "description": "Booking source chip: customer walked in."
+  },
+  "booking.source.phone": {
+    "value": "Phone",
+    "description": "Booking source chip: customer called."
+  },
+  "booking.source.referral": {
+    "value": "Referral",
+    "description": "Booking source chip: referred by someone."
+  },
+  "booking.source.repeat": {
+    "value": "Repeat customer",
+    "description": "Booking source chip: returning customer."
+  },
+  "booking.source.other": {
+    "value": "Other",
+    "description": "Booking source chip: any other channel."
+  },
+  "booking.form.notes": {
+    "value": "Notes",
+    "description": "Label of the free-text notes field on booking, payment and block forms."
+  },
+  "booking.form.status": {
+    "value": "Status",
+    "description": "Label of the Confirmed/Tentative status selector on the booking form."
+  },
+  "booking.form.name_required": {
+    "value": "Customer ka naam likhein",
+    "description": "Validation error when the required customer name is empty."
+  },
+  "booking.form.end_before_start": {
+    "value": "Khatam hone ki date shuru hone ki date se pehle nahi ho sakti",
+    "description": "Validation error when the chosen end date precedes the start date."
+  },
+  "booking.form.conflict_title": {
+    "value": "Is date par pehle se bookings hain",
+    "description": "Title of the non-blocking double-booking warning popup."
+  },
+  "booking.form.conflict_message": {
+    "value": "{count, plural, one {Is date par pehle se # booking hai.} other {Is date par pehle se # bookings hain.}}",
+    "description": "Body of the double-booking warning. ICU plural; count is the number of existing bookings overlapping the chosen dates."
+  },
+  "booking.form.conflict_save_anyway": {
+    "value": "Phir bhi save karein",
+    "description": "Confirm button of the double-booking warning - halls can host multiple events, so saving is allowed."
+  },
+  "booking.form.conflict_go_back": {
+    "value": "Wapas jaayein",
+    "description": "Dismiss button of the double-booking warning; returns to the form to change dates."
+  },
+  "booking.form.blocked_title": {
+    "value": "Dates blocked hain",
+    "description": "Title of the popup shown when the chosen dates fall on a maintenance/closure block."
+  },
+  "booking.form.blocked_message": {
+    "value": "Chuni hui dates bookings ke liye blocked hain.",
+    "description": "Body of the blocked-dates popup. Blocked dates block booking, unlike the double-booking warning."
+  },
+  "booking.form.blocked_override": {
+    "value": "Phir bhi book karein",
+    "description": "Owner-only override button on the blocked-dates popup."
+  },
+  "booking.payment.amount": {
+    "value": "Amount",
+    "description": "Label of the amount field on the record-payment sheet (pre-filled with the current due)."
+  },
+  "booking.payment.date": {
+    "value": "Date",
+    "description": "Label of the payment date field on the record-payment sheet (defaults to today)."
+  },
+  "booking.payment.method": {
+    "value": "Method",
+    "description": "Label of the payment method chip row on the record-payment sheet."
+  },
+  "booking.payment.method_cash": {
+    "value": "Cash",
+    "description": "Payment method chip: cash."
+  },
+  "booking.payment.method_upi": {
+    "value": "UPI",
+    "description": "Payment method chip: UPI transfer."
+  },
+  "booking.payment.method_bank_transfer": {
+    "value": "Bank transfer",
+    "description": "Payment method chip: bank transfer (NEFT/IMPS/RTGS)."
+  },
+  "booking.payment.method_cheque": {
+    "value": "Cheque",
+    "description": "Payment method chip: cheque."
+  },
+  "booking.payment.method_other": {
+    "value": "Other",
+    "description": "Payment method chip: any other method."
+  },
+  "booking.payment.invalid_amount": {
+    "value": "Sahi amount likhein",
+    "description": "Validation error when the payment amount is empty, zero or not a number."
+  },
+  "booking.payment.recorded": {
+    "value": "Payment record ho gayi",
+    "description": "Confirmation toast after a payment is saved (also from the notification's Yes-full action)."
+  },
+  "booking.payment.delete": {
+    "value": "Payment delete karein",
+    "description": "Action on a payment row in the booking's payment history: remove this payment."
+  },
+  "booking.payment.delete_confirm_title": {
+    "value": "Yeh payment delete karein?",
+    "description": "Title of the confirmation dialog before a payment is deleted."
+  },
+  "booking.payment.delete_confirm_body": {
+    "value": "{date} ki {amount} hat jaayegi aur baaki phir se calculate hoga. Yeh wapas nahi ho sakta.",
+    "description": "Body of the delete-payment confirmation dialog. {amount} is a pre-formatted rupee amount, {date} the localized payment date."
+  },
+  "booking.payment.deleted": {
+    "value": "Payment delete ho gayi",
+    "description": "Confirmation toast after a payment is deleted and the booking's due is recalculated."
+  },
+  "booking.reminder.channel_payment": {
+    "value": "Payment confirmations",
+    "description": "Notification channel name for day-after-event payment confirmation reminders."
+  },
+  "booking.reminder.channel_payment_desc": {
+    "value": "Event ke baad poochta hai ki baaki payment mili ya nahi",
+    "description": "Notification channel description for payment confirmation reminders."
+  },
+  "booking.reminder.channel_upcoming": {
+    "value": "Aane wale events",
+    "description": "Notification channel name for reminders before a booked event starts."
+  },
+  "booking.reminder.channel_upcoming_desc": {
+    "value": "Booked event shuru hone se pehle yaad dilata hai",
+    "description": "Notification channel description for upcoming-event reminders."
+  },
+  "booking.reminder.payment_title": {
+    "value": "Payment baaki hai",
+    "description": "Title of the payment confirmation notification."
+  },
+  "booking.reminder.payment_question": {
+    "value": "Kya {customer} ne {event} ke {due} de diye?",
+    "description": "Body of the payment confirmation notification and in-app card row. {due} is a pre-formatted rupee amount; {event} the localized event type."
+  },
+  "booking.reminder.action_yes_full": {
+    "value": "Haan, poore",
+    "description": "Notification/card action: records a payment of the full due amount."
+  },
+  "booking.reminder.action_partial": {
+    "value": "Kuch mile…",
+    "description": "Notification/card action: opens the record-payment sheet to enter a partial amount."
+  },
+  "booking.reminder.action_not_yet": {
+    "value": "Abhi nahi",
+    "description": "Notification/card action: snoozes the reminder; it re-reminds after 7 days."
+  },
+  "booking.reminder.pending_card_title": {
+    "value": "Pending confirmations",
+    "description": "Title of the in-app card at the top of the Booking tab listing payment reminders awaiting an answer."
+  },
+  "booking.reminder.upcoming_days": {
+    "value": "{count, plural, one {# din mein} other {# din mein}}",
+    "description": "How far away an upcoming event is, shown under the event title in reminders. ICU plural on the day count."
+  },
+  "booking.reminder.dismiss": {
+    "value": "Hatayein",
+    "description": "Dismiss action on the full-screen upcoming-event reminder."
+  },
+  "booking.reminder.view": {
+    "value": "Dekhein",
+    "description": "View action on upcoming-event reminders; opens the booking in the app."
+  },
+  "booking.whatsapp.reminder_text": {
+    "value": "Namaste {name}, {date} ke {event} ke liye {due} baaki hai - {business}.",
+    "description": "Prefilled WhatsApp payment-reminder message. {due} is a pre-formatted rupee amount, {event} the localized event type, {date} a localized date, {business} the business name."
+  },
+  "booking.whatsapp.not_installed": {
+    "value": "Is phone mein WhatsApp install nahi hai",
+    "description": "Error toast when the WhatsApp share button is used but no app can handle the intent."
+  },
+  "booking.empty.no_business_title": {
+    "value": "Abhi koi business nahi",
+    "description": "Empty-state title on the Booking tab when no business has been set up on this device."
+  },
+  "booking.empty.no_business_message": {
+    "value": "Bookings lena shuru karne ke liye setup poora karein.",
+    "description": "Empty-state body on the Booking tab when no business exists locally; setup happens in onboarding."
+  },
+  "booking.summary.received": {
+    "value": "Mila {amount}",
+    "description": "Month summary card: total payments received this month. {amount} is a pre-formatted rupee amount. Rendered green (moneyIn)."
+  },
+  "booking.summary.pending": {
+    "value": "Baaki {amount}",
+    "description": "Month summary card: total outstanding dues this month. {amount} is a pre-formatted rupee amount. Rendered red (moneyOut)."
+  },
+  "booking.calendar.icon_overflow": {
+    "value": "+{count}",
+    "description": "Overflow badge in a calendar day cell when more bookings exist than icons shown. {count} is the number of hidden bookings."
+  },
+  "booking.form.invoice_number": {
+    "value": "Invoice number",
+    "description": "Label of the manual invoice-number field on the booking form."
+  },
+  "booking.form.invoice_number_hint": {
+    "value": "Optional - khali chhodein to apne aap banega",
+    "description": "Supporting text under the invoice-number field while it is still editable (no number assigned yet)."
+  },
+  "booking.form.invoice_number_duplicate": {
+    "value": "Yeh invoice number pehle se use ho chuka hai",
+    "description": "Blocking validation message when the manually entered invoice number already exists for another booking of the business."
+  },
+  "booking.form.follow_up_label": {
+    "value": "Follow up kab karein",
+    "description": "Label above the follow-up-days chips shown when the booking status is Tentative."
+  },
+  "booking.form.follow_up_days_chip": {
+    "value": "{count, plural, one {# din} other {# din}}",
+    "description": "Chip label for the tentative follow-up selector (1/3/7 days). {count} is the number of days."
+  },
+  "booking.form.follow_up_custom": {
+    "value": "Custom",
+    "description": "Chip label for entering a custom follow-up day count on the booking form."
+  },
+  "booking.form.follow_up_custom_days": {
+    "value": "Din",
+    "description": "Label of the numeric field for a custom follow-up day count."
+  },
+  "booking.form.clear_time": {
+    "value": "Time hatayein",
+    "description": "Accessible label / long-press explanation of the icon that clears an optional time field."
+  },
+  "booking.reminder.follow_up_title": {
+    "value": "Booking follow-up",
+    "description": "Notification title for a tentative-booking follow-up reminder."
+  },
+  "booking.reminder.follow_up_question": {
+    "value": "{customer} se {event} ke baare mein follow up karein",
+    "description": "Follow-up reminder body (notification and in-app pending card). {customer} is the customer name, {event} is the localized event-type label."
+  },
+  "booking.reminder.action_confirm_booking": {
+    "value": "Booking confirm karein",
+    "description": "Follow-up card action that flips the tentative booking to confirmed."
+  },
+  "booking.reminder.action_snooze": {
+    "value": "Snooze",
+    "description": "Follow-up card action that re-reminds after a week."
+  },
+  "booking.calendar.events_view": {
+    "value": "Events view",
+    "description": "Overflow menu entry that switches the Booking calendar from the month grid to the full agenda (events) list."
+  },
+  "booking.calendar.month_view": {
+    "value": "Month view",
+    "description": "Overflow menu entry that switches the Booking calendar from the agenda (events) list back to the month grid."
+  },
+  "booking.calendar.events_title": {
+    "value": "Saari bookings",
+    "description": "Heading of the full agenda (events) list that replaces the month grid in events view."
+  },
+  "booking.calendar.events_empty": {
+    "value": "Abhi koi booking nahi",
+    "description": "Empty state of the full agenda (events) list when the business has no bookings at all."
+  },
+  "booking.form.color": {
+    "value": "Colour",
+    "description": "Label of the calendar-color picker field on the booking add/edit form."
+  },
+  "booking.color.default": {
+    "value": "Default",
+    "description": "First option in the booking color picker: no explicit color chosen, the booking keeps the standard themed (purple) look."
+  },
+  "booking.color.follows_type": {
+    "value": "Default - event type ke hisaab se",
+    "description": "Accessibility/annotation on the color swatch that is the current event type's default color while no explicit color is chosen: the booking follows the type's default (picking the swatch stores an explicit color; Default stores none)."
+  },
+  "booking.color.tomato": {
+    "value": "Tomato",
+    "description": "Name of the \"tomato\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.flamingo": {
+    "value": "Flamingo",
+    "description": "Name of the \"flamingo\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.tangerine": {
+    "value": "Tangerine",
+    "description": "Name of the \"tangerine\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.banana": {
+    "value": "Banana",
+    "description": "Name of the \"banana\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.sage": {
+    "value": "Sage",
+    "description": "Name of the \"sage\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.basil": {
+    "value": "Basil",
+    "description": "Name of the \"basil\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.olive": {
+    "value": "Olive",
+    "description": "Name of the \"olive\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.peacock": {
+    "value": "Peacock",
+    "description": "Name of the \"peacock\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.sky": {
+    "value": "Sky",
+    "description": "Name of the \"sky\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.blueberry": {
+    "value": "Blueberry",
+    "description": "Name of the \"blueberry\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.midnight": {
+    "value": "Midnight",
+    "description": "Name of the \"midnight\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.lavender": {
+    "value": "Lavender",
+    "description": "Name of the \"lavender\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.grape": {
+    "value": "Grape",
+    "description": "Name of the \"grape\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.fuchsia": {
+    "value": "Fuchsia",
+    "description": "Name of the \"fuchsia\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.cocoa": {
+    "value": "Cocoa",
+    "description": "Name of the \"cocoa\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.color.graphite": {
+    "value": "Graphite",
+    "description": "Name of the \"graphite\" swatch in the booking color picker (see booking-colors.json)."
+  },
+  "booking.calendar.add_new_event": {
+    "value": "Naya event add karein",
+    "description": "Final row of the day bottom sheet (shown when a tapped date has bookings): opens the add-booking form prefilled with that date."
+  },
+  "booking.card.audit_added_unknown_member": {
+    "value": "ek member",
+    "description": "Fallback for the {name} placeholder of booking.card.audit_added when the booking creator's user id has no matching business member locally (e.g. the member was removed or not yet synced)."
+  },
+  "booking.reminder.test_sample_title": {
+    "value": "Aapka booking reminder aisa dikhega",
+    "description": "Title of the SAMPLE reminder fired by the Test button in Settings → Booking reminders. Goes through the real reminder pipeline with the selected style and sound."
+  },
+  "booking.calendar.a11y_today": {
+    "value": "Aaj",
+    "description": "Screen-reader announcement fragment for the current date's calendar cell."
+  },
+  "booking.calendar.a11y_blocked_day": {
+    "value": "Maintenance ya chhutti ke liye blocked",
+    "description": "Screen-reader announcement fragment for a calendar cell inside a date block."
+  },
+  "booking.calendar.a11y_no_bookings": {
+    "value": "Koi booking nahi",
+    "description": "Screen-reader announcement fragment for a calendar cell without any bookings."
+  },
+  "booking.calendar.a11y_bookings_on_day": {
+    "value": "{count, plural, one {# booking: {summaries}} other {# bookings: {summaries}}}",
+    "description": "Screen-reader booking summary for a calendar cell. ICU plural; count is the number of bookings on the date, summaries is a comma-separated list of customer first names (icons render only in the day cell)."
+  },
+  "booking.calendar.agenda_empty_hint": {
+    "value": "Booking add karne ke liye upar calendar mein koi khali date tap karein.",
+    "description": "Guidance under the agenda empty-state title telling the user how to create their first booking of the month."
+  },
+  "booking.reminder.snooze": {
+    "value": "Snooze",
+    "description": "Action on upcoming/follow-up reminder notifications and the full-screen reminder popup: opens the snooze preset chooser (ADR-094)."
+  },
+  "booking.reminder.snooze_title": {
+    "value": "Phir se yaad dilayein…",
+    "description": "Title of the snooze preset chooser dialog."
+  },
+  "booking.reminder.snooze_10m": {
+    "value": "10 minute",
+    "description": "Snooze preset: ring again in 10 minutes."
+  },
+  "booking.reminder.snooze_30m": {
+    "value": "30 minute",
+    "description": "Snooze preset: ring again in 30 minutes."
+  },
+  "booking.reminder.snooze_1h": {
+    "value": "1 ghanta",
+    "description": "Snooze preset: ring again in 1 hour."
+  },
+  "booking.reminder.snooze_3h": {
+    "value": "3 ghante",
+    "description": "Snooze preset: ring again in 3 hours."
+  },
+  "booking.reminder.snooze_tomorrow": {
+    "value": "Kal {time} par",
+    "description": "Snooze preset: ring again the next morning. {time} is the locale-formatted local time (e.g. 9:00 AM)."
+  },
+  "booking.reminder.snoozed_until": {
+    "value": "{time} tak snooze",
+    "description": "Confirmation shown after picking a snooze preset. {time} is a locale-formatted time (or date and time when it is not today)."
+  },
+  "booking.reminder.upcoming_today": {
+    "value": "Aaj",
+    "description": "Replaces the 'in N days' line on an upcoming-event reminder that re-fires (after a snooze) on the event day itself."
+  },
+  "booking.card.action_record_expense": {
+    "value": "Kharcha record karein",
+    "description": "Booking card/detail action (next to Record payment / Invoice): opens the add-expense form pre-filled for this booking (party = the customer, direction = You gave, notes = event + dates). Shown only with expenses.create; see docs/expense-against-event.md."
+  },
+  "booking.card.expenses_history": {
+    "value": "Kharche ki history",
+    "description": "Heading of the \"Expenses history\" section on the booking card, placed below \"Payment history\" and styled like it: live expenses with expenses.booking_id = this booking, newest first (date · amount · notes). The whole section is hidden when there are none; shown only with expenses.view; amounts masked per expenses.view_amounts. See docs/expense-against-event.md §3b."
+  },
+  "booking.card.expenses_total": {
+    "value": "Total kharcha",
+    "description": "Footer line of the \"Expenses history\" section on the booking card: sum of the listed linked expenses (paid − received). Informational only — never subtracted from the booking Due. Masked per expenses.view_amounts."
+  }
+}

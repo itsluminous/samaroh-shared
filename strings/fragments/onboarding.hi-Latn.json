@@ -1,0 +1,314 @@
+{
+  "onboarding.language.title": {
+    "value": "Apni bhasha chunein",
+    "description": "Heading of the very first onboarding screen: the language picker."
+  },
+  "onboarding.language.subtitle": {
+    "value": "Ise aap kabhi bhi Settings mein badal sakte hain.",
+    "description": "Reassurance line under the language picker heading."
+  },
+  "onboarding.action.continue": {
+    "value": "Aage badhein",
+    "description": "Primary forward-navigation button used across onboarding screens."
+  },
+  "onboarding.welcome.skip": {
+    "value": "Skip",
+    "description": "Skips the welcome carousel and jumps straight to sign-in."
+  },
+  "onboarding.welcome.next": {
+    "value": "Agla",
+    "description": "Advances the welcome carousel to the next slide."
+  },
+  "onboarding.welcome.get_started": {
+    "value": "Shuru karein",
+    "description": "Final button on the last welcome-carousel slide; proceeds to sign-in."
+  },
+  "onboarding.welcome.slide1.title": {
+    "value": "Aapki saari bookings ek calendar par",
+    "description": "Title of welcome carousel slide 1 (booking calendar pitch)."
+  },
+  "onboarding.welcome.slide1.body": {
+    "value": "Har event ek nazar mein dekhein aur koi payment na chhootein - WhatsApp jitna aasaan.",
+    "description": "Body of welcome carousel slide 1. WhatsApp is a permitted integration name."
+  },
+  "onboarding.welcome.slide2.title": {
+    "value": "Har party ke liye ek simple ledger",
+    "description": "Title of welcome carousel slide 2 (expenses ledger pitch)."
+  },
+  "onboarding.welcome.slide2.body": {
+    "value": "Diya aur mila paisa party-wise track karein, receipts ke saath.",
+    "description": "Body of welcome carousel slide 2."
+  },
+  "onboarding.welcome.slide3.title": {
+    "value": "Bina internet bhi chalta hai",
+    "description": "Title of welcome carousel slide 3 (offline-first pitch)."
+  },
+  "onboarding.welcome.slide3.body": {
+    "value": "Sab kuch aapke phone mein save rehta hai aur online aate hi apne aap sync ho jaata hai.",
+    "description": "Body of welcome carousel slide 3."
+  },
+  "onboarding.signin.subtitle": {
+    "value": "Apna data har device par safe rakhne ke liye sign in karein.",
+    "description": "Reassurance line under the sign-in heading during onboarding."
+  },
+  "onboarding.fork.title": {
+    "value": "Aap kaise shuru karna chahte hain?",
+    "description": "Heading of the create-vs-join fork screen after sign-in."
+  },
+  "onboarding.fork.create": {
+    "value": "Business banayein",
+    "description": "Fork option: start a brand-new business (owner path)."
+  },
+  "onboarding.fork.create_body": {
+    "value": "Apna hall ya venue shuru se set up karein.",
+    "description": "Supporting line under the create-a-business fork option."
+  },
+  "onboarding.fork.join": {
+    "value": "Business join karein",
+    "description": "Fork option: join an existing business via an invitation (employee path)."
+  },
+  "onboarding.fork.join_body": {
+    "value": "Jis business mein aapko invite kiya gaya hai, usmein kaam karein.",
+    "description": "Supporting line under the join-a-business fork option."
+  },
+  "onboarding.fork.invite_badge": {
+    "value": "{count, plural, one {# invitation wait kar raha hai} other {# invitations wait kar rahe hain}}",
+    "description": "Badge on the join option when pending invitations were auto-detected. ICU plural; count = number of invitations."
+  },
+  "onboarding.join.title": {
+    "value": "Aapke invitations",
+    "description": "Heading of the invitation-acceptance screen."
+  },
+  "onboarding.join.invited_as": {
+    "value": "{name} ke roop mein invite",
+    "description": "Subtitle on an invitation row; {name} is the display name the owner assigned to this member."
+  },
+  "onboarding.join.accept": {
+    "value": "Accept karke join karein",
+    "description": "Button on an invitation row that accepts the invite and enters that business."
+  },
+  "onboarding.join.accept_failed": {
+    "value": "Invitation accept nahi ho saka. Internet check karke phir try karein.",
+    "description": "Error shown on the invitation screen when accepting an invitation fails (offline, or the server refused the activation)."
+  },
+  "onboarding.join.empty": {
+    "value": "Aapke email ke liye abhi koi invitation nahi mila. Owner se invite karwayein, phir try karein.",
+    "description": "Empty state on the invitation screen when no pending invitation exists for the signed-in email."
+  },
+  "onboarding.join.refresh": {
+    "value": "Phir se check karein",
+    "description": "Button that re-fetches memberships/invitations from the server."
+  },
+  "onboarding.create.title": {
+    "value": "Apne business ke baare mein batayein",
+    "description": "Heading of the create-business form."
+  },
+  "onboarding.create.name_label": {
+    "value": "Business ka naam",
+    "description": "Label of the required business-name field on the create-business form."
+  },
+  "onboarding.create.name_required": {
+    "value": "Business ka naam zaroori hai.",
+    "description": "Validation error when the business name is left empty."
+  },
+  "onboarding.create.type_label": {
+    "value": "Business ka type",
+    "description": "Label of the business-type dropdown (suggestions + free text)."
+  },
+  "onboarding.create.address_label": {
+    "value": "Address",
+    "description": "Label of the optional address field on the create-business form."
+  },
+  "onboarding.create.owner_label": {
+    "value": "Owner ka naam",
+    "description": "Label of the required owner-name field on the create-business form."
+  },
+  "onboarding.create.owner_required": {
+    "value": "Owner ka naam zaroori hai.",
+    "description": "Validation error when the owner name is left empty."
+  },
+  "onboarding.create.logo_label": {
+    "value": "Logo",
+    "description": "Label of the optional logo section on the create-business form."
+  },
+  "onboarding.create.logo_camera": {
+    "value": "Photo lein",
+    "description": "Button that opens the camera to capture a business logo."
+  },
+  "onboarding.create.logo_gallery": {
+    "value": "Gallery se chunein",
+    "description": "Button that opens the photo picker to select a business logo."
+  },
+  "onboarding.create.logo_preview": {
+    "value": "Business ka logo",
+    "description": "Accessibility description of the cropped logo preview image."
+  },
+  "onboarding.create.submit": {
+    "value": "Business banayein",
+    "description": "Submit button of the create-business form."
+  },
+  "onboarding.create.error": {
+    "value": "Aapka business save nahi ho saka. Phir try karein.",
+    "description": "Generic error when persisting the new business fails."
+  },
+  "onboarding.business_type.marriage_hall": {
+    "value": "Marriage Hall",
+    "description": "Business-type suggestion in the create-business dropdown."
+  },
+  "onboarding.business_type.banquet_hall": {
+    "value": "Banquet Hall",
+    "description": "Business-type suggestion in the create-business dropdown."
+  },
+  "onboarding.business_type.community_hall": {
+    "value": "Community Hall",
+    "description": "Business-type suggestion in the create-business dropdown."
+  },
+  "onboarding.business_type.guest_house": {
+    "value": "Guest House",
+    "description": "Business-type suggestion in the create-business dropdown."
+  },
+  "onboarding.business_type.other": {
+    "value": "Other",
+    "description": "Business-type suggestion for a custom, free-text type."
+  },
+  "onboarding.link_google.title": {
+    "value": "Google connect karein",
+    "description": "Heading of the optional Google-linking onboarding step."
+  },
+  "onboarding.link_google.body": {
+    "value": "Calendar sync aur Drive backup ke liye Google connect karein. Yeh aap kabhi bhi Settings se kar sakte hain.",
+    "description": "Explanation on the Google-linking step; linking is optional and relinkable from Settings."
+  },
+  "onboarding.link_google.connect": {
+    "value": "Google connect karein",
+    "description": "Button that starts Google account linking (Calendar/Drive scopes)."
+  },
+  "onboarding.link_google.later": {
+    "value": "Baad mein karein",
+    "description": "Prominent secondary action that skips Google linking and finishes onboarding."
+  },
+  "auth.sign_up.title": {
+    "value": "Account banayein",
+    "description": "Heading of the email sign-up form (toggled from the sign-in screen)."
+  },
+  "auth.sign_up.submit": {
+    "value": "Account banayein",
+    "description": "Submit button of the email sign-up form."
+  },
+  "auth.sign_up.error": {
+    "value": "Account nahi ban saka. Koi aur email ya lamba password try karein.",
+    "description": "Generic error shown when email+password sign-up is rejected."
+  },
+  "auth.mode.to_sign_up": {
+    "value": "Naye hain? Account banayein",
+    "description": "Link that switches the auth form from sign-in to sign-up mode."
+  },
+  "auth.mode.to_sign_in": {
+    "value": "Account pehle se hai? Sign in karein",
+    "description": "Link that switches the auth form from sign-up back to sign-in mode."
+  },
+  "auth.google.not_configured": {
+    "value": "Google sign-in abhi set up nahi hai",
+    "description": "Disabled-state label on the Google button when no Google client ID is configured in this build."
+  },
+  "auth.error.network": {
+    "value": "Connect nahi ho saka. Internet check karke phir try karein.",
+    "description": "Error shown when an auth call fails due to network problems."
+  },
+  "auth.permissions.presets_label": {
+    "value": "Quick presets",
+    "description": "Label above the Viewer/Staff/Manager preset chips on the permission matrix editor."
+  },
+  "auth.permissions.preset_viewer": {
+    "value": "Viewer",
+    "description": "Permission preset chip: every view permission, nothing else."
+  },
+  "auth.permissions.preset_staff": {
+    "value": "Staff",
+    "description": "Permission preset chip: view + create permissions."
+  },
+  "auth.permissions.preset_manager": {
+    "value": "Manager",
+    "description": "Permission preset chip: everything except settings/members."
+  },
+  "auth.permissions.group_booking": {
+    "value": "Booking",
+    "description": "Permission matrix group header for booking capabilities."
+  },
+  "auth.permissions.group_expenses": {
+    "value": "Kharche",
+    "description": "Permission matrix group header for expenses capabilities."
+  },
+  "auth.permissions.group_inventory": {
+    "value": "Inventory",
+    "description": "Permission matrix group header for inventory capabilities."
+  },
+  "auth.permissions.group_reports": {
+    "value": "Reports",
+    "description": "Permission matrix group header for reports capabilities."
+  },
+  "auth.permissions.group_settings": {
+    "value": "Settings",
+    "description": "Permission matrix group header for settings capabilities."
+  },
+  "auth.permissions.action_view": {
+    "value": "Dekhein",
+    "description": "Permission toggle: see this tab's content."
+  },
+  "auth.permissions.action_create": {
+    "value": "Naya add karein",
+    "description": "Permission toggle: create new records in this tab."
+  },
+  "auth.permissions.action_edit": {
+    "value": "Edit karein",
+    "description": "Permission toggle: edit existing records in this tab."
+  },
+  "auth.permissions.action_delete": {
+    "value": "Delete karein",
+    "description": "Permission toggle: delete (tombstone) records in this tab."
+  },
+  "auth.permissions.action_record_payment": {
+    "value": "Payments record karein",
+    "description": "Permission toggle: record payments against bookings and act on payment reminders."
+  },
+  "auth.permissions.action_generate_invoice": {
+    "value": "Invoices banayein",
+    "description": "Permission toggle: generate and share booking invoices."
+  },
+  "auth.permissions.action_manage_parties": {
+    "value": "Parties manage karein",
+    "description": "Permission toggle: add and edit ledger parties."
+  },
+  "auth.permissions.action_manage_master_items": {
+    "value": "Item list manage karein",
+    "description": "Permission toggle: add, edit and delete inventory master items."
+  },
+  "auth.permissions.action_manage_business": {
+    "value": "Business profile edit karein",
+    "description": "Permission toggle: edit business profile, logo, invoice prefix and business settings."
+  },
+  "auth.permissions.action_manage_members": {
+    "value": "Members manage karein",
+    "description": "Permission toggle: invite, edit and revoke members."
+  },
+  "auth.permissions.action_gcal_sync": {
+    "value": "Google Calendar sync",
+    "description": "Permission toggle: enable and manage Google Calendar sync."
+  },
+  "auth.permissions.action_view_amounts": {
+    "value": "Amounts dekhein",
+    "description": "Permission toggle (row appears under Booking, Expenses, Inventory and Reports): see financial amounts in this tab. ON by default - an absent key means amounts stay visible; the owner switches it OFF explicitly to hide them, and the app then masks every figure as ₹•••."
+  },
+  "auth.permissions.amount_hidden_a11y": {
+    "value": "Amount chhupa hai",
+    "description": "Accessibility label (screen readers only, never rendered visually) announced wherever a masked amount is shown as ₹••• because the member's view_amounts permission is off."
+  },
+  "onboarding.sign_in.continue_offline": {
+    "value": "Bina account ke aage badhein",
+    "description": "Sign-in screen escape hatch (offline-first): proceeds to business setup in device-local owner mode; data syncs once the user signs in later."
+  },
+  "onboarding.sign_in.signed_out_notice": {
+    "value": "Aap is device se sign out ho gaye the. Same account se sign in karein — aapke pending changes apne aap sync ho jaayenge.",
+    "description": "Sign-in screen notice shown when the user re-enters sign-in after the device lost its session (ADR-089), so the visit is explained and the user knows queued changes are safe."
+  }
+}

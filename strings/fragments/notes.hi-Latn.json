@@ -1,0 +1,238 @@
+{
+  "notes.nav.tab": {
+    "value": "Notes",
+    "description": "Navigation tab label for the Notes module (notes & checklists)."
+  },
+  "notes.home.create_note": {
+    "value": "Naya note",
+    "description": "Create button/FAB action: start a new plain-text note."
+  },
+  "notes.home.create_checklist": {
+    "value": "Nayi checklist",
+    "description": "Create button/FAB action: start a new checklist note (items with checkboxes)."
+  },
+  "notes.home.search_placeholder": {
+    "value": "Notes search karein",
+    "description": "Placeholder inside the notes search field; matches note titles, content and checklist items."
+  },
+  "notes.drawer.notes": {
+    "value": "Notes",
+    "description": "Drawer entry: the main list of active notes and checklists."
+  },
+  "notes.drawer.completed": {
+    "value": "Complete",
+    "description": "Drawer entry: notes/checklists marked complete (status=completed)."
+  },
+  "notes.drawer.trash": {
+    "value": "Trash",
+    "description": "Drawer entry: trashed notes (status=trashed), purged after 30 days."
+  },
+  "notes.drawer.tags_header": {
+    "value": "Tags",
+    "description": "Drawer section header above the per-business tag list used to filter notes."
+  },
+  "notes.action.edit": {
+    "value": "Edit karein",
+    "description": "Note popup/long-press action: open the note or checklist for editing."
+  },
+  "notes.action.share": {
+    "value": "Share karein",
+    "description": "Note popup action: share the note's text via the system share sheet."
+  },
+  "notes.action.delete": {
+    "value": "Delete karein",
+    "description": "Note popup action: move the note to Trash (from Trash it means delete forever; needs the notes.delete permission there)."
+  },
+  "notes.action.complete": {
+    "value": "Complete mark karein",
+    "description": "Note popup action: move the note to the Completed list (status=completed)."
+  },
+  "notes.action.restore": {
+    "value": "Restore karein",
+    "description": "Note popup action in Completed/Trash: move the note back to the active Notes list."
+  },
+  "notes.action.pin": {
+    "value": "Pin karein",
+    "description": "Note popup action: pin the note to the top of the list."
+  },
+  "notes.action.unpin": {
+    "value": "Unpin karein",
+    "description": "Note popup action: remove the pin so the note sorts normally again."
+  },
+  "notes.action.uncomplete": {
+    "value": "Complete se hatayein",
+    "description": "Note popup action on a completed note: move it back to the active Notes list (status completed -> active)."
+  },
+  "notes.action.delete_forever": {
+    "value": "Hamesha ke liye delete karein",
+    "description": "Trash-only note popup action: permanently remove the note (tombstone purge). Requires the notes.delete permission."
+  },
+  "notes.action.share_copied": {
+    "value": "Note clipboard mein copy ho gaya",
+    "description": "Snackbar shown when Share falls back to copying the note text to the clipboard (system share sheet unavailable)."
+  },
+  "notes.editor.title_placeholder": {
+    "value": "Title",
+    "description": "Placeholder/label of the note title field in the note editor popup."
+  },
+  "notes.editor.content_placeholder": {
+    "value": "Note",
+    "description": "Placeholder/label of the plain-text body field in the note editor popup (kind=note)."
+  },
+  "notes.editor.checklist_add": {
+    "value": "Item add karein",
+    "description": "Placeholder/label of the add-checklist-item field in the checklist editor (kind=checklist)."
+  },
+  "notes.editor.checklist_remove": {
+    "value": "Item hatayein",
+    "description": "Accessible name of the per-item remove (x) button in the checklist editor."
+  },
+  "notes.picker.color_title": {
+    "value": "Color",
+    "description": "Title of the note color picker (swatches from booking-colors.json)."
+  },
+  "notes.picker.color_default": {
+    "value": "Default",
+    "description": "First swatch in the note color picker: no color key stored, themed default surface."
+  },
+  "notes.picker.tags_title": {
+    "value": "Tags",
+    "description": "Title of the tag picker sheet where tags are assigned to a note."
+  },
+  "notes.picker.tags_new": {
+    "value": "Naya tag",
+    "description": "Action in the tag picker: create a new tag for this business."
+  },
+  "notes.picker.tags_name_placeholder": {
+    "value": "Tag ka naam",
+    "description": "Placeholder in the new-tag name input inside the tag picker."
+  },
+  "notes.trash.notice": {
+    "value": "Trash ke items 30 din baad hat jaate hain",
+    "description": "Banner at the top of the Trash list explaining the 30-day auto-purge."
+  },
+  "notes.home.empty_title": {
+    "value": "Abhi koi note nahi",
+    "description": "Empty-state title on the Notes list when the business has no active notes."
+  },
+  "notes.home.empty_message": {
+    "value": "Apna pehla note ya checklist banayein.",
+    "description": "Empty-state message under notes.home.empty_title, pointing at the create actions."
+  },
+  "notes.completed.empty": {
+    "value": "Koi complete note nahi",
+    "description": "Empty-state text on the Completed list when nothing has been marked complete."
+  },
+  "notes.trash.empty": {
+    "value": "Trash khali hai",
+    "description": "Empty-state text on the Trash list when no notes are trashed."
+  },
+  "notes.search.empty": {
+    "value": "Koi matching note nahi",
+    "description": "Empty-state text when a notes search returns no results."
+  },
+  "notes.permission.group": {
+    "value": "Notes",
+    "description": "Permission matrix group header for the notes module (rendered like auth.permissions.group_booking)."
+  },
+  "notes.permission.action_view": {
+    "value": "Notes dekhein",
+    "description": "Permission toggle for notes.view: see notes (kind=note), tags, Completed and Trash. Checklist visibility has its own toggle (notes.permission.action_view_checklists) which inherits this one when unset."
+  },
+  "notes.permission.action_view_checklists": {
+    "value": "Checklists dekhein",
+    "description": "Permission toggle for notes.view_checklists: see checklists. UNSET = follows View notes (back-compat inheritance, coalesce(view_checklists, view)) — the matrix shows it inheriting until the owner toggles it explicitly."
+  },
+  "notes.permission.action_create": {
+    "value": "Banayein",
+    "description": "Permission toggle for notes.create: add notes/checklists (and tags while creating)."
+  },
+  "notes.permission.action_edit": {
+    "value": "Edit karein",
+    "description": "Permission toggle for notes.edit: edit, pin, complete/restore, trash/restore, manage tags. Implies ticking checklist items (see notes.permission.action_toggle_checklist)."
+  },
+  "notes.permission.action_toggle_checklist": {
+    "value": "Checklist items tick karein",
+    "description": "Permission toggle for notes.toggle_checklist: check/uncheck checklist items only — item texts and order stay locked without Edit. UNSET = follows Edit (back-compat inheritance, coalesce(toggle_checklist, edit))."
+  },
+  "notes.permission.action_delete": {
+    "value": "Hamesha ke liye delete karein",
+    "description": "Permission toggle for notes.delete: purge notes from Trash permanently."
+  },
+  "notes.editor.title_hint": {
+    "value": "Title",
+    "description": "Placeholder of the note title field in the note editor dialog."
+  },
+  "notes.editor.content_hint": {
+    "value": "Note",
+    "description": "Placeholder of the plain-text body field in the note editor dialog."
+  },
+  "notes.editor.add_item": {
+    "value": "Item add karein",
+    "description": "Button in the checklist editor: append a new empty checklist item."
+  },
+  "notes.editor.remove_item": {
+    "value": "Item hatayein",
+    "description": "Icon action on a checklist editor row: delete that item."
+  },
+  "notes.editor.move_up": {
+    "value": "Upar le jaayein",
+    "description": "Icon action on a checklist editor row: move the item one position up (simple reorder)."
+  },
+  "notes.drawer.open": {
+    "value": "Notes menu kholein",
+    "description": "Content description / long-press explanation of the notes screen's hamburger button that opens the drawer."
+  },
+  "notes.trash.delete_forever_title": {
+    "value": "Hamesha ke liye delete karein?",
+    "description": "Title of the confirmation dialog before permanently deleting a note from Trash."
+  },
+  "notes.trash.delete_forever_message": {
+    "value": "Yeh note hamesha ke liye delete ho jaayega.",
+    "description": "Body of the delete-forever confirmation dialog in Trash."
+  },
+  "notes.home.pinned_header": {
+    "value": "Pinned",
+    "description": "Section header above pinned notes on the notes grid."
+  },
+  "notes.home.others_header": {
+    "value": "Baaki",
+    "description": "Section header above unpinned notes when a pinned section is shown."
+  },
+  "notes.picker.tags_create": {
+    "value": "\"{name}\" banayein",
+    "description": "Type-ahead suggestion that creates a brand-new tag named {name} (the typed text) and assigns it to the note."
+  },
+  "notes.picker.tags_remove": {
+    "value": "{name} hatayein",
+    "description": "Accessible name of the remove (x) affordance on a selected tag chip in the note editor. {name} is the tag's name."
+  },
+  "notes.tags.manage_open": {
+    "value": "Tags manage karein",
+    "description": "Explanation/accessible name of the edit icon next to the drawer's Tags header that opens the manage-tags dialog."
+  },
+  "notes.tags.manage_title": {
+    "value": "Tags manage karein",
+    "description": "Title of the manage-tags dialog (rename or delete the business's note tags)."
+  },
+  "notes.tags.rename": {
+    "value": "Tag ka naam badlein",
+    "description": "Icon action on a manage-tags row: start renaming that tag inline."
+  },
+  "notes.tags.rename_duplicate": {
+    "value": "Is naam ka tag pehle se hai",
+    "description": "Inline validation error in the manage-tags rename field when another live tag already has the entered name (case-insensitive)."
+  },
+  "notes.tags.delete": {
+    "value": "Tag delete karein",
+    "description": "Icon action on a manage-tags row: open the delete confirmation for that tag."
+  },
+  "notes.tags.delete_title": {
+    "value": "{name} delete karein?",
+    "description": "Title of the tag delete confirmation dialog. {name} is the tag's name."
+  },
+  "notes.tags.delete_message": {
+    "value": "Yeh tag {count} notes se juda hai — links hat jaayenge. Notes jaise hain waise rahenge.",
+    "description": "Body of the tag delete confirmation dialog. {count} is the number of notes currently linked to the tag; deleting removes the tag and its links only."
+  }
+}

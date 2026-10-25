@@ -1,0 +1,14 @@
+{
+  "booking.card.restored": {
+    "value": "Booking restore ho gayi",
+    "description": "Snackbar shown after a cancelled booking is restored and its dates are free."
+  },
+  "booking.card.restore_conflict_warning": {
+    "value": "{count, plural, one {Booking restore ho gayi - # aur booking in dates par overlap karti hai.} other {Booking restore ho gayi - # aur bookings in dates par overlap karti hain.}}",
+    "description": "Non-blocking snackbar after restoring a cancelled booking whose dates now overlap other active bookings. ICU plural; count is the number of overlapping bookings. The restore still succeeds - halls can host multiple events."
+  },
+  "booking.card.deleted": {
+    "value": "Booking delete ho gayi",
+    "description": "Snackbar shown after a cancelled booking is permanently deleted."
+  }
+}

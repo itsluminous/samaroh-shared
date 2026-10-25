@@ -1,0 +1,302 @@
+{
+  "expenses.home.you_gave": {
+    "value": "Aapne diya",
+    "description": "Header totals card label for money the business paid out (rendered red). Also the title of the add-entry screen in the 'gave' direction."
+  },
+  "expenses.home.you_got": {
+    "value": "Aapko mila",
+    "description": "Header totals card label for money the business received (rendered green). Also the title of the add-entry screen in the 'got' direction."
+  },
+  "expenses.home.search_hint": {
+    "value": "Naam se search karein",
+    "description": "Placeholder/label of the search box above the party list on the Expenses home screen."
+  },
+  "expenses.home.add_person": {
+    "value": "Party add karein",
+    "description": "Label of the FAB on the Expenses home screen and the title of the add-party screen. (Renamed from 'Add person' - key name kept for compatibility.)"
+  },
+  "expenses.home.empty_title": {
+    "value": "Abhi koi party nahi",
+    "description": "Empty-state title on the Expenses home screen when no parties exist."
+  },
+  "expenses.home.empty_message": {
+    "value": "Diya aur mila record karna shuru karne ke liye ek party add karein.",
+    "description": "Empty-state message on the Expenses home screen when no parties exist."
+  },
+  "expenses.add_person.name_label": {
+    "value": "Naam",
+    "description": "Label of the required name field on the add-person screen."
+  },
+  "expenses.add_person.phone_label": {
+    "value": "Phone (optional)",
+    "description": "Label of the optional phone field on the add-person screen."
+  },
+  "expenses.add_person.pick_contact": {
+    "value": "Contacts se chunein",
+    "description": "Explanation/content description of the contact-picker icon button next to the phone field."
+  },
+  "expenses.add_person.contact_error": {
+    "value": "Contacts se number nahi mil saka",
+    "description": "Snackbar shown when the system contact picker returns nothing usable or is unavailable."
+  },
+  "expenses.add_person.name_required": {
+    "value": "Naam likhein",
+    "description": "Validation error under the name field when saving with an empty name."
+  },
+  "expenses.add_person.exists_notice": {
+    "value": "{name} pehle se hai - unka page khol rahe hain",
+    "description": "Toast shown when saving a person whose name already exists; the app steers to the existing party's ledger instead of creating a duplicate. {name} is the existing party's name."
+  },
+  "expenses.add_person.business_question": {
+    "value": "{business} se juda hua hai?",
+    "description": "Title of the yes/no pill selector on the add-party screen asking whether the party is business-related. {business} is the business name. Yes = business-related (default, counted in financial reports); No = personal. Options reuse common.action.yes / common.action.no."
+  },
+  "expenses.party.personal_tag": {
+    "value": "Personal",
+    "description": "Badge shown on party list rows and the ledger header for parties marked personal (not associated with the business). Personal parties are excluded from financial reports and appear only in the personal-expenses report."
+  },
+  "expenses.party.menu": {
+    "value": "Party ke options",
+    "description": "Long-press explanation and content description of the party-level overflow (edit/delete) icon in the ledger header / party row."
+  },
+  "expenses.party.edit_title": {
+    "value": "Party edit karein",
+    "description": "Title of the edit-party dialog/screen (name, phone, business flag - same fields as add-party). Buttons reuse common.action.save / common.action.cancel."
+  },
+  "expenses.party.delete_action": {
+    "value": "Party delete karein",
+    "description": "Menu action that starts deleting a party (opens the confirmation dialog)."
+  },
+  "expenses.party.delete_confirm_title": {
+    "value": "{name} ko delete karein?",
+    "description": "Title of the confirmation dialog before deleting a party. {name} is the party's name."
+  },
+  "expenses.party.delete_confirm_message": {
+    "value": "Is party ki saari entries aur lage hue bills bhi delete ho jaayenge. Yeh wapas nahi ho sakta.",
+    "description": "Body of the party delete confirmation dialog, warning that every ledger transaction and its attached bill files are deleted along with the party. Confirm/dismiss buttons reuse common.action.delete / common.action.cancel."
+  },
+  "expenses.party.deleted_notice": {
+    "value": "{name} delete ho gaya",
+    "description": "Snackbar/toast confirmation after a party (with all their entries and attachments) was deleted. {name} is the deleted party's name."
+  },
+  "expenses.ledger.you_gave_button": {
+    "value": "Aapne diya ₹",
+    "description": "Big red bottom button on the person ledger that starts a new 'paid' entry."
+  },
+  "expenses.ledger.you_got_button": {
+    "value": "Aapko mila ₹",
+    "description": "Big green bottom button on the person ledger that starts a new 'received' entry."
+  },
+  "expenses.ledger.balance_after": {
+    "value": "Balance {amount}",
+    "description": "Chip on each ledger row showing the running balance after that entry. {amount} is a formatted rupee amount."
+  },
+  "expenses.ledger.net_balance_label": {
+    "value": "Net balance",
+    "description": "Label above the party's overall net balance in the ledger header."
+  },
+  "expenses.ledger.empty_title": {
+    "value": "Abhi koi entry nahi",
+    "description": "Empty-state title on a person's ledger with no entries."
+  },
+  "expenses.ledger.empty_message": {
+    "value": "Diya ya mila record karne ke liye neeche ke buttons use karein.",
+    "description": "Empty-state message on a person's ledger with no entries."
+  },
+  "expenses.ledger.pending_upload": {
+    "value": "Google Drive par upload hone ka wait",
+    "description": "Long-press explanation and content description of the pending-upload badge on an attachment that has not reached Google Drive yet."
+  },
+  "expenses.ledger.delete_title": {
+    "value": "Yeh entry delete karein?",
+    "description": "Title of the confirmation dialog before deleting a ledger entry."
+  },
+  "expenses.ledger.delete_message": {
+    "value": "Entry ledger se hat jaayegi.",
+    "description": "Body of the confirmation dialog before deleting a ledger entry."
+  },
+  "expenses.ledger.entry_menu": {
+    "value": "Entry ke options",
+    "description": "Long-press explanation and content description of the per-entry overflow (edit/delete) icon on a ledger row."
+  },
+  "expenses.ledger.attachment_thumbnail": {
+    "value": "Laga hua invoice",
+    "description": "Content description of an attachment thumbnail on a ledger row."
+  },
+  "expenses.entry.amount_label": {
+    "value": "Amount (₹)",
+    "description": "Label of the plain numeric amount field on the add-entry screen."
+  },
+  "expenses.entry.amount_error": {
+    "value": "Sahi amount likhein",
+    "description": "Validation error under the amount field when the input is not a positive rupee amount."
+  },
+  "expenses.entry.date_label": {
+    "value": "Date",
+    "description": "Label of the entry-date field on the add-entry screen (defaults to today)."
+  },
+  "expenses.entry.notes_label": {
+    "value": "Notes",
+    "description": "Label of the optional notes field on the add-entry screen."
+  },
+  "expenses.entry.attach_title": {
+    "value": "Invoice attach karein",
+    "description": "Section heading above the attachment buttons on the add-entry screen."
+  },
+  "expenses.entry.attach_camera": {
+    "value": "Camera",
+    "description": "Button that captures an invoice photo with the camera."
+  },
+  "expenses.entry.attach_gallery": {
+    "value": "Gallery",
+    "description": "Button that picks an invoice image from the gallery/photo picker."
+  },
+  "expenses.entry.attach_pdf": {
+    "value": "PDF",
+    "description": "Button that picks an invoice PDF from the document picker."
+  },
+  "expenses.entry.attach_limit": {
+    "value": "Aap zyada se zyada {count} files attach kar sakte hain",
+    "description": "Snackbar shown when the user tries to attach more than the maximum number of files. {count} is that maximum."
+  },
+  "expenses.entry.attach_failed": {
+    "value": "Woh file add nahi ho saki",
+    "description": "Snackbar shown when a picked or captured file could not be read or compressed."
+  },
+  "expenses.entry.remove_attachment": {
+    "value": "Attachment hatayein",
+    "description": "Long-press explanation and content description of the remove (X) button on a pending attachment chip."
+  },
+  "expenses.google_prompt.title": {
+    "value": "Invoices ka backup Google Drive mein lein?",
+    "description": "Title of the prompt shown after saving an entry with attachments while no Google account is linked."
+  },
+  "expenses.google_prompt.message": {
+    "value": "Lage hue invoices apni Drive mein safe rakhne ke liye Google connect karein. Tab tak files isi phone par rukengi.",
+    "description": "Body of the link-Google prompt; explains that attachments stay local (pending) until Google is connected."
+  },
+  "expenses.google_prompt.connect": {
+    "value": "Google connect karein",
+    "description": "Positive button of the link-Google prompt (linking flow arrives with Settings)."
+  },
+  "expenses.google_prompt.later": {
+    "value": "Baad mein",
+    "description": "Dismiss button of the link-Google prompt; the user can link later from Settings."
+  },
+  "expenses.a11y.back": {
+    "value": "Wapas",
+    "description": "Content description of the back navigation arrow on Expenses screens."
+  },
+  "expenses.ledger.pending_upload_unlinked": {
+    "value": "Isi phone par ruka hai - Drive mein save karne ke liye Settings mein Google account link karein",
+    "description": "Long-press explanation and content description of the pending-upload badge on an attachment when NO Google account is linked; points the user at the Settings link flow. Replaces expenses.ledger.pending_upload in that state."
+  },
+  "expenses.google_prompt.link_failed": {
+    "value": "Google connect nahi ho saka. Settings se phir try kar sakte hain.",
+    "description": "Snackbar shown when the link-Google flow launched from the attachment prompt fails; attachments stay safely pending on the phone."
+  },
+  "expenses.entry.attach_too_large": {
+    "value": "Yeh file attach karne ke liye bahut badi hai",
+    "description": "Snackbar shown when a picked document exceeds the attachment size limit; distinct from the generic attach-failed message so the user knows picking a smaller file will work."
+  },
+  "expenses.ledger.attachment_expanded": {
+    "value": "Bill ki badi image",
+    "description": "Content description of the full-screen expanded image shown after tapping an attachment thumbnail on a ledger row; tapping it closes the viewer."
+  },
+  "expenses.ledger.attachment_opening": {
+    "value": "Attachment khul raha hai",
+    "description": "Content description of the progress spinner overlaid on an attachment thumbnail while its file is being fetched (e.g. downloading from Google Drive)."
+  },
+  "expenses.attachment_view.link_title": {
+    "value": "Yeh bill dekhne ke liye Google link karein",
+    "description": "Title of the dialog shown when the user taps an attachment whose file is only in Google Drive and no Google account is linked on this phone."
+  },
+  "expenses.attachment_view.link_message": {
+    "value": "Yeh bill Google Drive mein save hai. Dekhne ke liye apna Google account link karein.",
+    "description": "Body of the link-Google-to-view dialog; explains the file lives in Drive and linking will let this phone download it."
+  },
+  "expenses.attachment_view.not_available": {
+    "value": "Yeh bill abhi is device par nahi hai. Jis phone se add hua tha, uska backup hone par dikhega.",
+    "description": "Snackbar shown when a tapped attachment has neither a local file nor a Google Drive copy yet (it was added on another device and its upload is still pending)."
+  },
+  "expenses.attachment_view.download_failed": {
+    "value": "Bill download nahi ho saka. Internet check karke phir try karein.",
+    "description": "Snackbar shown when downloading a tapped attachment from Google Drive fails (typically offline); tapping the thumbnail again retries."
+  },
+  "expenses.attachment_view.no_viewer_app": {
+    "value": "Is phone mein koi app yeh file nahi khol sakta",
+    "description": "Snackbar shown when the phone has no app able to display a tapped attachment (e.g. no PDF viewer installed)."
+  },
+  "expenses.attachment_view.delete_title": {
+    "value": "Yeh bill delete karein?",
+    "description": "Confirmation dialog title when deleting a bill image from the full-screen viewer."
+  },
+  "expenses.attachment_view.delete_message": {
+    "value": "Bill is entry se har device par hat jaayega.",
+    "description": "Confirmation dialog body when deleting a bill image: warns the bill will be removed everywhere (tombstone syncs to all devices)."
+  },
+  "expenses.attachment_view.deleted": {
+    "value": "Bill hata diya",
+    "description": "Snackbar after a bill image was deleted from the viewer."
+  },
+  "expenses.home.no_results_title": {
+    "value": "Koi matching party nahi",
+    "description": "Empty-state title on the Expenses tab when the search box filters out every party."
+  },
+  "expenses.home.no_results_message": {
+    "value": "Spelling check karein, ya unhe nayi party ke roop mein add karein.",
+    "description": "Empty-state guidance on the Expenses tab when a search has no matches."
+  },
+  "expenses.share_target.label": {
+    "value": "Invoice banayein",
+    "description": "System share-sheet target label (activity-alias): sharing an image/PDF to Samaroh starts an expense entry with the file attached."
+  },
+  "expenses.share_target.pick_party_title": {
+    "value": "Yeh invoice kiske liye hai?",
+    "description": "Title of the party picker shown after a file is shared to the Create invoice target."
+  },
+  "expenses.share_target.signed_out": {
+    "value": "Invoice banane ke liye sign in karke apna business kholein.",
+    "description": "Graceful message when a file is shared to Create invoice while nobody is signed in."
+  },
+  "expenses.share_target.no_permission": {
+    "value": "Aapko entries add karne ki permission nahi hai.",
+    "description": "Graceful message when the sharing member lacks the expenses.create permission."
+  },
+  "expenses.share_target.empty": {
+    "value": "Abhi koi party nahi. Pehle Kharche tab se party add karein.",
+    "description": "Party picker empty state when the business has no parties to attach the shared invoice to."
+  },
+  "expenses.summary.period_label": {
+    "value": "Summary ka period",
+    "description": "Accessible name of the summary period switch (segmented control) in the totals card at the top of the Expenses home screen."
+  },
+  "expenses.summary.period_month": {
+    "value": "Is mahine",
+    "description": "Summary period switch option: totals over the current calendar month (the default)."
+  },
+  "expenses.summary.period_year": {
+    "value": "Is saal",
+    "description": "Summary period switch option: totals over the current calendar year."
+  },
+  "expenses.summary.period_all": {
+    "value": "Ab tak ka sab",
+    "description": "Summary period switch option: totals over every entry regardless of date."
+  },
+  "expenses.ledger.event_chip": {
+    "value": "Event: {label}",
+    "description": "Small chip on an expense entry that was recorded against a booking (expenses.booking_id). {label} = customer first name · localized event type, e.g. \"Priya · Wedding\". Tapping opens the booking card (requires booking.view). DEPRECATED (contract rev 2, 2026-10-13): replaced by expenses.ledger.show_event — the event party name already carries event type · date · customer. Kept so rev-1 builds compile; removed one shared release after both apps drop it."
+  },
+  "expenses.entry.booking_notes_default": {
+    "value": "{eventType} · {dates}",
+    "description": "Default notes text pre-filled when recording an expense from a booking card (user may edit/clear). {eventType} = localized event-type label (no emoji); {dates} = the booking date or date range formatted exactly like the booking card."
+  },
+  "expenses.entry.party_create_forbidden": {
+    "value": "Aap kharcha record kar sakte hain par party add nahi kar sakte. Owner se pehle {name} add karwayein.",
+    "description": "Blocking message when a member with expenses.create but without expenses.manage_parties records an expense from a booking whose customer has no party yet (the party would have to be created). {name} = the booking customer name. Nothing is saved."
+  },
+  "expenses.ledger.show_event": {
+    "value": "Event dikhayein",
+    "description": "Small chip / text button on an expense row with expenses.booking_id (and once in the party ledger header of an event party, parties.booking_id): opens the linked booking card. Rendered only when the member holds booking.view and the booking resolves locally. Replaces expenses.ledger.event_chip (rev 2). See docs/expense-against-event.md §3."
+  }
+}

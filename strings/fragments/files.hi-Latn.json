@@ -1,0 +1,434 @@
+{
+  "files.nav.tab": {
+    "value": "Files",
+    "description": "Navigation tab label for the Files module (Drive-backed file storage). Also the Menu-tab row label when the module overflows the bottom bar (design: docs/files-tab-design.md §UX)."
+  },
+  "files.nav.more_section": {
+    "value": "Aur",
+    "description": "Section header at the top of the Menu tab listing modules that did not fit the bottom bar (bar cap = 4 modules + Menu). Shown only when at least one module overflowed."
+  },
+  "files.home.title": {
+    "value": "Files",
+    "description": "Top app bar title of the Files screen at the top level."
+  },
+  "files.home.root_label": {
+    "value": "Saari files",
+    "description": "Breadcrumb label for the top level (folder_id NULL); first crumb on every folder screen."
+  },
+  "files.home.search_placeholder": {
+    "value": "Files aur folders search karein",
+    "description": "Placeholder of the Files search field. Search is GLOBAL across the business (all folders the member can access), case-insensitive name substring."
+  },
+  "files.home.empty_title": {
+    "value": "Abhi koi file nahi",
+    "description": "Empty-state title when the top level has no folders and no files."
+  },
+  "files.home.empty_message": {
+    "value": "Shuru karne ke liye files upload karein ya folder banayein.",
+    "description": "Empty-state body under files.home.empty_title (shown to members who can upload or manage folders; viewers see the title only)."
+  },
+  "files.folder.empty_title": {
+    "value": "Yeh folder khali hai",
+    "description": "Empty-state title inside a folder with no subfolders and no files."
+  },
+  "files.search.empty": {
+    "value": "Koi matching file ya folder nahi",
+    "description": "Empty-state text when a Files search returns no results."
+  },
+  "files.search.result_path": {
+    "value": "{path} mein",
+    "description": "Subtitle under a search result: the folder path it lives in. {path} = 'All files › Contracts › 2026' style breadcrumb string."
+  },
+  "files.breadcrumb.separator": {
+    "value": "›",
+    "description": "Separator glyph between breadcrumb crumbs (kept in the catalog so both apps render the same path string, incl. in files.search.result_path)."
+  },
+  "files.breadcrumb.up": {
+    "value": "Ek level upar",
+    "description": "Accessibility label of the back/up affordance that navigates to the parent folder."
+  },
+  "files.view.grid": {
+    "value": "Grid view",
+    "description": "Toggle action / a11y label: switch the listing to a thumbnail grid."
+  },
+  "files.view.list": {
+    "value": "List view",
+    "description": "Toggle action / a11y label: switch the listing to a detail list."
+  },
+  "files.action.upload": {
+    "value": "Upload karein",
+    "description": "Primary action (FAB / toolbar button): pick one or more files to upload into the current folder. Hidden without files.upload."
+  },
+  "files.action.new_folder": {
+    "value": "Naya folder",
+    "description": "Action: create a subfolder in the current folder. Hidden without files.manage_folders (which inherits files.upload when unset)."
+  },
+  "files.action.rename_folder": {
+    "value": "Folder ka naam badlein",
+    "description": "Folder kebab / long-press action. Hidden without files.manage_folders."
+  },
+  "files.action.delete_folder": {
+    "value": "Folder delete karein",
+    "description": "Folder kebab / long-press action: tombstone the folder and everything inside. Hidden without files.delete."
+  },
+  "files.action.delete_file": {
+    "value": "File delete karein",
+    "description": "File kebab / long-press / viewer action: tombstone the file (best-effort Drive delete). Hidden without files.delete."
+  },
+  "files.action.open": {
+    "value": "Kholein",
+    "description": "File action: open the file (images in the in-app viewer; everything else in Google Drive's viewer in the browser)."
+  },
+  "files.action.open_in_drive": {
+    "value": "Google Drive mein kholein",
+    "description": "File action: open the Drive viewer page for this file in the browser / a custom tab."
+  },
+  "files.action.download": {
+    "value": "Download karein",
+    "description": "File action: save a copy to the device (Android: Download/Samaroh via MediaStore; web: browser download)."
+  },
+  "files.action.copy_link": {
+    "value": "Link copy karein",
+    "description": "File action: copy the anyone-with-link Drive URL to the clipboard."
+  },
+  "files.action.link_copied": {
+    "value": "Link copy ho gaya",
+    "description": "Snackbar after files.action.copy_link."
+  },
+  "files.action.manage_access": {
+    "value": "Access manage karein",
+    "description": "Folder kebab action (OWNER only): open the restricted-folder allow-list editor."
+  },
+  "files.action.more": {
+    "value": "{name} ke options",
+    "description": "Accessibility label of the per-item kebab (more options) button on a file or folder row/tile; {name} = file or folder name."
+  },
+  "files.folder.name_label": {
+    "value": "Folder ka naam",
+    "description": "Text field label in the new-folder / rename-folder dialog."
+  },
+  "files.folder.name_required": {
+    "value": "Folder ka naam likhein",
+    "description": "Validation error when the folder name is blank."
+  },
+  "files.folder.name_invalid": {
+    "value": "Folder ke naam mein / nahi ho sakta aur 120 characters se zyada nahi ho sakta",
+    "description": "Validation error mirroring the server CHECK on folders.name (no slash, 1–120 chars)."
+  },
+  "files.folder.duplicate": {
+    "value": "Is naam ka folder yahan pehle se hai",
+    "description": "Validation error: another LIVE folder in the same parent has this name (case-insensitive) — mirrors uq_folders_biz_parent_name."
+  },
+  "files.folder.created": {
+    "value": "Folder ban gaya",
+    "description": "Snackbar after a folder is created."
+  },
+  "files.folder.renamed": {
+    "value": "Folder ka naam badal gaya",
+    "description": "Snackbar after a folder is renamed."
+  },
+  "files.folder.delete_confirm_title": {
+    "value": "Yeh folder delete karein?",
+    "description": "Confirmation dialog title before tombstoning a folder."
+  },
+  "files.folder.delete_confirm_message": {
+    "value": "{count, plural, one {Folder aur uske andar ka # item har member ke liye hat jaayega.} other {Folder aur uske andar ke # items har member ke liye hat jaayenge.}}",
+    "description": "Confirmation body before deleting a NON-empty folder; {count} = live subfolders + files underneath (recursive, ≥1). Empty folders use files.folder.delete_confirm_message_empty."
+  },
+  "files.folder.delete_confirm_message_empty": {
+    "value": "Folder har member ke liye hat jaayega.",
+    "description": "Confirmation body before deleting an EMPTY folder (count = 0; ICU has no exact-zero branch on Android)."
+  },
+  "files.folder.deleted": {
+    "value": "Folder delete ho gaya",
+    "description": "Snackbar after a folder tombstone."
+  },
+  "files.folder.icon_a11y": {
+    "value": "Folder",
+    "description": "Accessibility description of the folder icon in grid/list rows."
+  },
+  "files.folder.item_count": {
+    "value": "{count, plural, one {# item} other {# items}}",
+    "description": "Secondary line of a folder row: number of live direct children (subfolders + files), ≥1. Empty folders use files.folder.item_count_empty."
+  },
+  "files.folder.item_count_empty": {
+    "value": "Khali",
+    "description": "Secondary line of a folder row with no live children (count = 0; ICU has no exact-zero branch on Android)."
+  },
+  "files.file.delete_confirm_title": {
+    "value": "Yeh file delete karein?",
+    "description": "Confirmation dialog title before tombstoning a file."
+  },
+  "files.file.delete_confirm_message": {
+    "value": "Yeh har member ke liye hat jaayegi. Yeh wapas nahi ho sakta.",
+    "description": "Confirmation body before deleting a file."
+  },
+  "files.file.deleted": {
+    "value": "File delete ho gayi",
+    "description": "Snackbar after a file tombstone."
+  },
+  "files.file.pending_label": {
+    "value": "Upload ho rahi hai…",
+    "description": "Badge on a locally staged file whose Drive upload has not finished yet (Android outbox; the row is not on the server until it does)."
+  },
+  "files.file.added_by": {
+    "value": "{name} ne add kiya",
+    "description": "Detail line: display name of the member who uploaded the file."
+  },
+  "files.file.thumbnail_a11y": {
+    "value": "{name} ka preview",
+    "description": "Accessibility description of an image/PDF thumbnail; {name} = file name."
+  },
+  "files.file.open_failed": {
+    "value": "File nahi khul saki. Internet check karke phir try karein.",
+    "description": "Error snackbar when opening/downloading a file fails (network, or Drive withheld the file)."
+  },
+  "files.file.download_done": {
+    "value": "Download/Samaroh mein save ho gayi",
+    "description": "Android snackbar after files.action.download copies the file into public Downloads."
+  },
+  "files.file.size_kb": {
+    "value": "{size} KB",
+    "description": "File size label under 1 MB; {size} = locale-formatted number (no decimals)."
+  },
+  "files.file.size_mb": {
+    "value": "{size} MB",
+    "description": "File size label at or above 1 MB; {size} = locale-formatted number with one decimal."
+  },
+  "files.upload.too_large": {
+    "value": "{name} 25 MB se badi hai, isliye skip ho gayi",
+    "description": "Error when a picked file exceeds the 25 MiB cap (mirrors the server CHECK on files.size_bytes); {name} = file name."
+  },
+  "files.upload.too_many": {
+    "value": "Ek baar mein zyada se zyada {max} files upload kar sakte hain",
+    "description": "Error when more than {max} (=20) files are picked or shared in one go."
+  },
+  "files.upload.in_progress": {
+    "value": "{total} mein se {done} upload ho rahi…",
+    "description": "Progress label while a batch uploads; {done}/{total} counts."
+  },
+  "files.upload.done": {
+    "value": "{count, plural, one {# file upload ho gayi} other {# files upload ho gayi}}",
+    "description": "Snackbar after a batch finishes (web: immediately; Android: after the Drive upload + row push)."
+  },
+  "files.upload.queued": {
+    "value": "{count, plural, one {# file online hone par upload hogi} other {# files online hone par upload hongi}}",
+    "description": "Android snackbar when files were staged offline (outbox); they upload on the next connected sync."
+  },
+  "files.upload.failed": {
+    "value": "{name} upload nahi ho saki. Internet check karke phir try karein.",
+    "description": "Error when a single file's Drive upload fails; {name} = file name."
+  },
+  "files.upload.pending_unlinked": {
+    "value": "Isi phone par ruki hai - Drive mein save karne ke liye Settings mein Google account link karein",
+    "description": "Android hint on staged files while no Google account is linked (uploads stay local until the user links)."
+  },
+  "files.upload.link_google_title": {
+    "value": "Google Drive connect karein",
+    "description": "Title of the link-Google prompt shown when an unlinked user taps Upload."
+  },
+  "files.upload.link_google_message": {
+    "value": "Files aapki Google Drive mein save hoti hain aur team ke saath share hoti hain. Upload karne ke liye apna Google account connect karein.",
+    "description": "Body of the link-Google prompt (Android: Credential Manager link flow; web: Google consent popup)."
+  },
+  "files.upload.link_google_connect": {
+    "value": "Connect karein",
+    "description": "Confirm button of the link-Google prompt."
+  },
+  "files.upload.link_google_later": {
+    "value": "Abhi nahi",
+    "description": "Dismiss button of the link-Google prompt."
+  },
+  "files.upload.link_failed": {
+    "value": "Google connect nahi ho saka. Phir try karein.",
+    "description": "Error snackbar when the Google link/consent flow fails or is cancelled."
+  },
+  "files.upload.not_configured": {
+    "value": "Is site par uploads abhi set up nahi hain. Files add karne ke liye mobile app use karein.",
+    "description": "Web-only: shown when the deployment has no Google web client id configured (NEXT_PUBLIC_GOOGLE_WEB_CLIENT_ID)."
+  },
+  "files.upload.guest_hint": {
+    "value": "Files Google Drive mein save karne ke liye sign in karein.",
+    "description": "Web guest mode: shown in place of the upload action (guest has no Google account to upload with)."
+  },
+  "files.upload.drop_hint": {
+    "value": "Upload karne ke liye files yahan drop karein",
+    "description": "Web-only overlay text while dragging files over the folder view."
+  },
+  "files.access.restricted_badge": {
+    "value": "Restricted",
+    "description": "Badge/chip on a restricted folder (folders.restricted = true)."
+  },
+  "files.access.title": {
+    "value": "Yeh folder kaun khol sakta hai",
+    "description": "Title of the OWNER-only folder access editor."
+  },
+  "files.access.everyone": {
+    "value": "Files access wale sab",
+    "description": "Access editor option: folder is not restricted (any member with files.view sees it)."
+  },
+  "files.access.only_selected": {
+    "value": "Sirf chune hue members",
+    "description": "Access editor option: folder is restricted to the members ticked below (folder_access rows)."
+  },
+  "files.access.subfolders_note": {
+    "value": "Subfolders is folder ka access follow karte hain.",
+    "description": "Helper text in the access editor: restrictions apply to the whole subtree."
+  },
+  "files.access.owner_always": {
+    "value": "Aapke (owner ke) paas hamesha access hai.",
+    "description": "Helper text in the access editor."
+  },
+  "files.access.no_members": {
+    "value": "Abhi koi member nahi. Pehle Members screen se members add karein.",
+    "description": "Access editor empty state when the business has no non-owner members."
+  },
+  "files.access.saved": {
+    "value": "Access update ho gaya",
+    "description": "Snackbar after saving the access editor."
+  },
+  "files.access.no_access": {
+    "value": "Aapke paas is folder ka access nahi hai.",
+    "description": "Shown when a deep link / stale local row points at a folder the member can no longer open."
+  },
+  "files.permission.group": {
+    "value": "Files",
+    "description": "Permission matrix group header for the files module (rendered like auth.permissions.group_booking)."
+  },
+  "files.permission.action_view": {
+    "value": "Files dekhein",
+    "description": "Permission toggle for files.view: open the Files tab, browse folders, search, open/download files."
+  },
+  "files.permission.action_upload": {
+    "value": "Files upload karein",
+    "description": "Permission toggle for files.upload: add files (and, unless files.manage_folders is set off explicitly, create folders)."
+  },
+  "files.permission.action_manage_folders": {
+    "value": "Folders banayein aur naam badlein",
+    "description": "Permission toggle for files.manage_folders. ABSENT = inherits files.upload — clients normalize exactly like the DB: coalesce(manage_folders, upload, false). Set false explicitly to let a member upload without changing the folder structure."
+  },
+  "files.permission.action_delete": {
+    "value": "Files aur folders delete karein",
+    "description": "Permission toggle for files.delete: remove files and folders for every member (tombstone + best-effort Drive delete)."
+  },
+  "files.share_target.label": {
+    "value": "Samaroh mein save karein",
+    "description": "System share-sheet label of the app's single share target (images, PDFs, any file; single or multiple)."
+  },
+  "files.share_target.chooser_title": {
+    "value": "Aap kya karna chahte hain?",
+    "description": "Title of the chooser dialog shown after a share: create invoice / set item photo / save to Files."
+  },
+  "files.share_target.option_invoice_subtitle": {
+    "value": "Kisi kharche ki entry mein bill ke roop mein lagayein",
+    "description": "Subtitle of the 'Create invoice' chooser row (title reuses expenses.share_target.label). Single image or PDF only; hidden without expenses.create."
+  },
+  "files.share_target.option_inventory": {
+    "value": "Item ki photo banayein",
+    "description": "Chooser row: use the shared image as an inventory master item's photo. Single image only; hidden without inventory.manage_master_items."
+  },
+  "files.share_target.option_inventory_subtitle": {
+    "value": "Yeh picture kisi inventory item ke liye use karein",
+    "description": "Subtitle of files.share_target.option_inventory."
+  },
+  "files.share_target.option_files": {
+    "value": "Files mein save karein",
+    "description": "Chooser row: upload the shared file(s) into the Files module. Any type, single or multiple; hidden without files.upload."
+  },
+  "files.share_target.option_files_subtitle": {
+    "value": "Apne business ke file storage mein rakhein",
+    "description": "Subtitle of files.share_target.option_files."
+  },
+  "files.share_target.pick_folder_title": {
+    "value": "Kahan save karein?",
+    "description": "Title of the folder picker shown after choosing Save to Files (top level preselected)."
+  },
+  "files.share_target.pick_item_title": {
+    "value": "Yeh photo kis item ki hai?",
+    "description": "Title of the master-item type-ahead picker shown after choosing Set as item photo."
+  },
+  "files.share_target.saved": {
+    "value": "{count, plural, one {# file Files mein save ho gayi} other {# files Files mein save ho gayi}}",
+    "description": "Snackbar after a share-sheet save into Files is staged/uploaded."
+  },
+  "files.share_target.signed_out": {
+    "value": "Files save karne ke liye sign in karke apna business kholein.",
+    "description": "Chooser message when the device has no signed-in session / active business."
+  },
+  "files.share_target.no_options": {
+    "value": "Is file par kisi bhi action ki permission aapko nahi hai.",
+    "description": "Chooser message when every row is permission-hidden for this member and file type."
+  },
+  "files.share_target.unsupported": {
+    "value": "Is type ki file yahan use nahi ho sakti.",
+    "description": "Chooser message when a share carries no usable stream (no MIME / unreadable content URI)."
+  },
+  "files.action.rename_file": {
+    "value": "File ka naam badlein",
+    "description": "File kebab / long-press action: change the display name (and best-effort the Drive file name). Hidden unless the member holds files.delete OR uploaded this file and holds files.upload — exactly the server's files UPDATE policy."
+  },
+  "files.action.move": {
+    "value": "Move karein…",
+    "description": "File / folder kebab / long-press action: choose another folder as the new location (lazy folder picker). Files: hidden unless files.delete OR (own upload ∧ files.upload); folders: hidden without files.manage_folders."
+  },
+  "files.file.name_label": {
+    "value": "File ka naam",
+    "description": "Text field label in the rename-file dialog (prefilled with the current name incl. extension)."
+  },
+  "files.file.name_required": {
+    "value": "File ka naam likhein",
+    "description": "Validation error when the file name is blank."
+  },
+  "files.file.name_invalid": {
+    "value": "File ke naam mein / nahi ho sakta aur 255 characters se zyada nahi ho sakta",
+    "description": "Validation error mirroring the server CHECK on files.name (no slash, 1–255 chars)."
+  },
+  "files.file.renamed": {
+    "value": "File ka naam badal gaya",
+    "description": "Snackbar after a file is renamed."
+  },
+  "files.file.no_viewer_app": {
+    "value": "Is phone mein koi app is type ki file nahi khol sakta",
+    "description": "Android snackbar when the phone has no app able to display a tapped non-image file (e.g. no PDF viewer installed); the file was downloaded fine."
+  },
+  "files.move.title": {
+    "value": "Kahan move karein?",
+    "description": "Title of the folder picker shown after files.action.move (the item's current folder is preselected)."
+  },
+  "files.move.confirm": {
+    "value": "Move karein",
+    "description": "Confirm button of the move folder picker."
+  },
+  "files.move.done": {
+    "value": "{folder} mein move ho gaya",
+    "description": "Snackbar after a file or folder was moved; {folder} = destination folder name (files.home.root_label at the top level)."
+  },
+  "files.move.same_folder": {
+    "value": "Yeh pehle se isi folder mein hai",
+    "description": "Move picker inline error when the chosen destination is the item's current location."
+  },
+  "files.move.into_self": {
+    "value": "Folder apne andar ya apne subfolder mein move nahi ho sakta",
+    "description": "Move picker inline error (cycle guard) when a folder's destination is itself or a descendant."
+  },
+  "files.move.too_deep": {
+    "value": "Yahan move karne se folder depth limit cross ho jaayegi",
+    "description": "Move picker inline error when the destination depth plus the moved folder's own subtree height would exceed the 10-level cap (design D13)."
+  },
+  "files.picker.expand": {
+    "value": "{name} ke subfolders dikhayein",
+    "description": "Accessibility label of the expand chevron on a folder-picker row that has subfolders (lazy tree); {name} = folder name."
+  },
+  "files.picker.collapse": {
+    "value": "{name} ke subfolders chhupayein",
+    "description": "Accessibility label of the collapse chevron on an expanded folder-picker row; {name} = folder name."
+  },
+  "files.move.selected_hint": {
+    "value": "Move yahan hoga: {path}",
+    "description": "Helper line under the folder list of the move picker (web; Android may reuse). {path} = the selected destination's breadcrumb path built like files.search.result_path (e.g. 'All files › Contracts')."
+  },
+  "files.move.duplicate_folder": {
+    "value": "Destination mein is naam ka folder pehle se hai",
+    "description": "Move picker inline error: a LIVE folder in the chosen destination already carries the moved folder's name (case-insensitive) — mirrors uq_folders_biz_parent_name (the server would answer 23505). Rename first."
+  }
+}

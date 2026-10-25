@@ -9,10 +9,15 @@
 //   - gen-android emits translatable="false" in values/ only (plus formatted="false"
 //     when the value carries a literal %); the key is absent from values-<locale>/
 //   - gen-web copies the en value into every locale's messages file
+// plus the Latin-script locale (hi-Latn = Hinglish) contract:
+//   - a hi-Latn value containing Devanagari is a hard error, unless it is identical to the
+//     canonical value (locale-invariant own-script language names)
+//   - gen-android writes a BCP-47 tag to values-b+hi+Latn/ (not values-hi-Latn/)
+//   - gen-web writes hi-Latn.json
 // Pure Node, no dependencies. Runs each tool as a subprocess against a temp fixture
 // catalog via the SAMAROH_STRINGS_DIR override. Exit 1 on any failure.
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -149,6 +154,54 @@ const GOOD = {
     r.stderr,
   );
   rmSync(dir, { recursive: true, force: true });
+}
+
+// --- Latin-script locale (hi-Latn) -------------------------------------------------
+
+const TRI = {
+  en: { 'menu.about.title': entry('About'), 'settings.language.name_hi': entry('हिन्दी') },
+  hi: { 'menu.about.title': entry('परिचय'), 'settings.language.name_hi': entry('हिन्दी') },
+  'hi-Latn': { 'menu.about.title': entry('App ke baare mein'), 'settings.language.name_hi': entry('हिन्दी') },
+};
+
+{
+  const dir = fixture(TRI);
+  const r = run('scripts/validate-catalogs.mjs', dir);
+  check(
+    r.status === 0 && r.stdout.includes('3 locales'),
+    'validator accepts a third locale hi-Latn with an own-script name identical to en',
+    r.stderr + r.stdout,
+  );
+  rmSync(dir, { recursive: true, force: true });
+}
+
+{
+  const dir = fixture({ ...TRI, 'hi-Latn': { ...TRI['hi-Latn'], 'menu.about.title': entry('परिचय') } });
+  const r = run('scripts/validate-catalogs.mjs', dir);
+  check(
+    r.status !== 0 && r.stderr.includes('Devanagari'),
+    'validator rejects Devanagari in a hi-Latn value that differs from en',
+    r.stderr,
+  );
+  rmSync(dir, { recursive: true, force: true });
+}
+
+{
+  const dir = fixture(TRI);
+  const out = mkdtempSync(join(tmpdir(), 'samaroh-res-'));
+  const r = run('codegen/gen-android.mjs', dir, [out]);
+  check(r.status === 0, 'gen-android succeeds with hi-Latn', r.stderr);
+  if (r.status === 0) {
+    const latn = readFileSync(join(out, 'values-b+hi+Latn', 'strings.xml'), 'utf8');
+    check(latn.includes('App ke baare mein'), 'gen-android writes hi-Latn to values-b+hi+Latn/ (BCP-47 qualifier)', latn);
+    check(!existsSync(join(out, 'values-hi-Latn')), 'gen-android does not create an invalid values-hi-Latn/ dir');
+  }
+  const msg = mkdtempSync(join(tmpdir(), 'samaroh-msg-'));
+  const w = run('codegen/gen-web.mjs', dir, [msg]);
+  check(w.status === 0 && existsSync(join(msg, 'hi-Latn.json')), 'gen-web writes hi-Latn.json', w.stderr);
+  rmSync(dir, { recursive: true, force: true });
+  rmSync(out, { recursive: true, force: true });
+  rmSync(msg, { recursive: true, force: true });
 }
 
 // --- gen-android -------------------------------------------------------------------

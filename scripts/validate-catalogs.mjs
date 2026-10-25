@@ -16,14 +16,20 @@
 //   6. no raw Android positional syntax (%1$s, %2$d …) in translatable values — authors
 //      must use ICU {name} placeholders (gen-android converts them); a raw positional
 //      works on Android by accident but renders literally on the web (next-intl)
+//   7. a Latin-script locale (tag ending in -Latn, e.g. hi-Latn = Hinglish) must not contain
+//      Devanagari — unless the value is identical to the canonical one (locale-invariant
+//      own-script language names such as "हिन्दी" in the language picker)
 import {
   CANONICAL_LOCALE,
   discoverLocales,
   extractPlaceholders,
+  isLatinScriptTag,
   isNonTranslatable,
   loadCatalog,
   parseIcuPlural,
 } from '../codegen/lib.mjs';
+
+const DEVANAGARI_RE = /[\u0900-\u097F]/;
 
 const KEY_RE = /^[a-z][a-z0-9_]*(\.[a-z][a-z0-9_]*)+$/;
 
@@ -88,6 +94,16 @@ for (const locale of locales) {
     if (!keys.has(k)) fail(`key "${k}" missing in ${locale}`);
   }
   for (const k of keys) if (!canonicalKeys.has(k)) fail(`key "${k}" in ${locale} does not exist in ${CANONICAL_LOCALE}`);
+}
+
+// 7: Latin-script locales carry Roman-script text only
+for (const locale of locales) {
+  if (!isLatinScriptTag(locale)) continue;
+  for (const [key, entry] of Object.entries(catalogs[locale])) {
+    if (!DEVANAGARI_RE.test(entry.value)) continue;
+    if (catalogs[CANONICAL_LOCALE][key]?.value === entry.value) continue; // own-script name, locale-invariant
+    fail(`[${locale}] key "${key}" contains Devanagari in a Latin-script locale — write it in Roman script`);
+  }
 }
 
 // 4 + 5: placeholder and plural parity

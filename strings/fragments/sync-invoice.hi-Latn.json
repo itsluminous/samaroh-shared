@@ -1,0 +1,146 @@
+{
+  "sync.notification.channel_name": {
+    "value": "Sync",
+    "description": "Notification channel name for the background sync engine (conflict alerts and the expedited-sync progress notification)."
+  },
+  "sync.notification.channel_description": {
+    "value": "Doosre devices se sync hue changes ke alerts.",
+    "description": "Notification channel description shown in the system notification settings."
+  },
+  "sync.notification.syncing": {
+    "value": "Sync ho raha hai…",
+    "description": "Text of the low-importance progress notification shown while an expedited sync runs as a foreground task on older Android versions."
+  },
+  "sync.notification.conflict_title": {
+    "value": "Doosre device par badla gaya",
+    "description": "Title of the conflict notification fired when a pulled remote change wins over a local pending edit."
+  },
+  "sync.notification.conflict_rebased": {
+    "value": "'{title}' doosre device par badla gaya - {fields} mein aapka edit us change ke upar phir se laga diya gaya.",
+    "description": "Conflict notification body when the local pending edit was rebased on top of a newer remote row and re-queued. {title} is the record name (customer/party/item), {fields} the comma-joined changed field names."
+  },
+  "sync.notification.conflict_dropped": {
+    "value": "'{title}' doosre device par badla gaya - {fields} mein aapka edit override ho gaya.",
+    "description": "Conflict notification body when the local pending operation lost to a newer remote change and was discarded. {title} is the record name, {fields} the comma-joined overridden field names."
+  },
+  "invoice.title": {
+    "value": "Invoice",
+    "description": "Localized 'Invoice' document title in the PDF header band and the text receipt."
+  },
+  "invoice.number_label": {
+    "value": "Invoice no.",
+    "description": "Label preceding the immutable invoice number ({prefix}-{YYYY}-{counter}) on the PDF and text receipt."
+  },
+  "invoice.issue_date_label": {
+    "value": "Date",
+    "description": "Label for the invoice issue date in the PDF header band and the text receipt."
+  },
+  "invoice.billed_to": {
+    "value": "Bill kiske naam",
+    "description": "Bold label above the customer name/phone block on the invoice."
+  },
+  "invoice.event_label": {
+    "value": "Event",
+    "description": "Label for the event block (event type and dates) on the invoice and text receipt."
+  },
+  "invoice.total_amount": {
+    "value": "Total amount",
+    "description": "Amounts-block row label for the booking's total amount."
+  },
+  "invoice.security_deposit": {
+    "value": "Security deposit",
+    "description": "Amounts-block row label for the refundable security deposit; the row appears only when the deposit is greater than zero."
+  },
+  "invoice.payment_history": {
+    "value": "Payment history",
+    "description": "Section title above the itemized payments table."
+  },
+  "invoice.table.date": {
+    "value": "Date",
+    "description": "Payments-table column header: date the payment was made."
+  },
+  "invoice.table.method": {
+    "value": "Method",
+    "description": "Payments-table column header: payment method (cash/UPI/etc.)."
+  },
+  "invoice.table.notes": {
+    "value": "Notes",
+    "description": "Payments-table column header: free-text note on the payment."
+  },
+  "invoice.table.amount": {
+    "value": "Amount",
+    "description": "Payments-table column header: payment amount (right-aligned)."
+  },
+  "invoice.total_paid": {
+    "value": "Total paid",
+    "description": "Bold footer row of the payments table showing the sum of all payments."
+  },
+  "invoice.balance_due": {
+    "value": "Baaki amount",
+    "description": "Label in the tonal balance band: total amount minus total paid, computed at render time."
+  },
+  "invoice.fully_paid": {
+    "value": "Poora paid",
+    "description": "Note shown next to a zero balance due (rendered in green)."
+  },
+  "invoice.no_payments": {
+    "value": "Abhi koi payment record nahi hui",
+    "description": "Placeholder row shown in the payment history when the booking has no payments."
+  },
+  "invoice.footer": {
+    "value": "Samaroh se banaya gaya",
+    "description": "Centered grey footer line on the PDF and the last line of the text receipt."
+  },
+  "invoice.method.cash": {
+    "value": "Cash",
+    "description": "Localized payment-method label for 'cash' in the payments table."
+  },
+  "invoice.method.upi": {
+    "value": "UPI",
+    "description": "Localized payment-method label for 'upi' in the payments table (kept as the UPI brand acronym in every locale)."
+  },
+  "invoice.method.bank_transfer": {
+    "value": "Bank transfer",
+    "description": "Localized payment-method label for 'bank_transfer' in the payments table."
+  },
+  "invoice.method.cheque": {
+    "value": "Cheque",
+    "description": "Localized payment-method label for 'cheque' in the payments table."
+  },
+  "invoice.method.other": {
+    "value": "Other",
+    "description": "Localized payment-method label for 'other' in the payments table."
+  },
+  "sync.signed_out.banner": {
+    "value": "Aap sign out ho gaye the. Sync phir se chalu karne ke liye sign in karein — pending changes apne aap sync ho jaayenge.",
+    "description": "App-wide banner under the offline banner while a previously signed-in device has lost its session (ADR-089): the sync engine never pushes or pulls without a user session, so nothing syncs until the user signs in again."
+  },
+  "sync.signed_out.action_sign_in": {
+    "value": "Sign in karein",
+    "description": "Action button on the signed-out banner (app shell and Sync status screen): opens the sign-in screen. Pending changes sync automatically after a successful sign-in as the same account."
+  },
+  "sync.signed_out.icon": {
+    "value": "Sign out hain — sign in ke liye tap karein",
+    "description": "Long-press explanation of the app-bar cloud icon in its signed-out state (ADR-089): tapping opens the Sync status screen with the sign-in banner."
+  },
+  "sync.signed_out.status_title": {
+    "value": "Sign out hain — aapke changes sign-in ka wait kar rahe hain",
+    "description": "Sync status screen banner title while the device has lost its session: queued changes are held locally, nothing is pushed or pulled."
+  },
+  "sync.signed_out.status_message": {
+    "value": "Sign out rehte kuch bhi sync nahi hota. Same account se sign in karein, neeche ka sab apne aap sync ho jaayega.",
+    "description": "Sync status screen banner body in the signed-out state (ADR-089)."
+  },
+  "sync.no_account.status_title": {
+    "value": "Sign in nahi hai — changes isi device par rahenge",
+    "description": "Sync status screen banner title in offline/no-account mode with queued changes: the user never signed in on this device, so the queue cannot be pushed until they do."
+  },
+  "sync.waiting_for_sign_in.pending": {
+    "value": "{count, plural, one {# change sign-in ka wait kar raha hai} other {# changes sign-in ka wait kar rahe hain}}",
+    "description": "Sync status screen heading replacing settings.sync.pending while there is no user session (ADR-089): the count of queued local changes that will push once the user signs in."
+  },
+  "invoice.notes_title": {
+    "value": "Notes",
+    "description": "Invoice PDF / text receipt: title of the Notes section that prints bookings.notes verbatim (section printed only when the booking has notes)."
+  }
+}

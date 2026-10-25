@@ -19,7 +19,27 @@ export const CANONICAL_LOCALE = 'en';
  */
 export const isNonTranslatable = (entry) => entry.translatable === false;
 
+// BCP-47 language tag: 2-letter language, optional script/region subtag (e.g. "hi-Latn").
 const LOCALE_PATTERN = '[a-z]{2}(?:-[A-Za-z]+)?';
+
+/**
+ * Android resource-directory qualifier for a catalog locale tag. A bare language ("hi")
+ * is the classic `values-hi`; any tag with a subtag ("hi-Latn") has no two-letter form
+ * and must use the BCP-47 `b+` syntax: `values-b+hi+Latn` (API 24+; the app's minSdk is
+ * higher). `Locale.forLanguageTag("hi-Latn")` / `LocaleListCompat.forLanguageTags` resolve
+ * to the same directory, and AGP's generateLocaleConfig advertises it to the per-app
+ * language picker.
+ */
+export function androidValuesQualifier(locale) {
+  return locale.includes('-') ? `b+${locale.split('-').join('+')}` : locale;
+}
+
+/**
+ * True when the locale tag carries the Latin script subtag (e.g. "hi-Latn"): its values
+ * are Roman-script and must not contain Devanagari (except locale-invariant own-script
+ * names that are identical in the canonical catalog).
+ */
+export const isLatinScriptTag = (locale) => /-Latn$/.test(locale);
 const FRAGMENT_FILE_RE = new RegExp(`^([a-z][a-z0-9_-]*)\\.(${LOCALE_PATTERN})\\.json$`);
 
 /** List strings/fragments/ entries, tolerating a missing directory. Dotfiles (.gitkeep) are ignored. */

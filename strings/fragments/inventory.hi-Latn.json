@@ -1,0 +1,358 @@
+{
+  "inventory.list.title": {
+    "value": "Abhi ka Stock",
+    "description": "Top-bar title of the Inventory tab's stock screen listing every item with quantity and FIFO value."
+  },
+  "inventory.list.search_placeholder": {
+    "value": "Items search karein",
+    "description": "Placeholder of the search box that filters the current-inventory list by item name."
+  },
+  "inventory.list.quantity_with_unit": {
+    "value": "{quantity} {unit}",
+    "description": "Stock amount on a list row. {quantity} is the numeric stock, {unit} is the localized unit label (e.g. Pieces, Kg)."
+  },
+  "inventory.list.last_updated": {
+    "value": "Update {date}",
+    "description": "Last-transaction date on a current-inventory row. {date} is a locale-formatted date."
+  },
+  "inventory.list.empty_title": {
+    "value": "Abhi koi item nahi",
+    "description": "Title of the empty state on the current-inventory screen when the business has no master items."
+  },
+  "inventory.list.empty_message": {
+    "value": "Item list mein items add karein, phir stock yahan dekhne ke liye ek transaction record karein.",
+    "description": "Body of the empty state on the current-inventory screen guiding the user to the item list."
+  },
+  "inventory.list.no_results": {
+    "value": "Aapki search se koi item match nahi karta.",
+    "description": "Shown instead of the list when the search query filters out every item."
+  },
+  "inventory.toggle.masterlist": {
+    "value": "Item list",
+    "description": "Explanation/label of the top-bar icon that switches from the stock screen to the item (master) list screen."
+  },
+  "inventory.toggle.stock": {
+    "value": "Abhi ka stock",
+    "description": "Explanation/label of the top-bar icon that switches from the item list back to the stock screen."
+  },
+  "inventory.fab.record_transaction": {
+    "value": "Transaction record karein",
+    "description": "Explanation/content description of the + floating button on the stock screen that opens the record-transaction dialog."
+  },
+  "inventory.image.expanded": {
+    "value": "Item ki photo",
+    "description": "Content description of the enlarged item photo shown after tapping a row's thumbnail; also names the close affordance context."
+  },
+  "inventory.txn.title": {
+    "value": "Transaction record karein",
+    "description": "Title of the dialog for recording an add/remove inventory transaction."
+  },
+  "inventory.txn.item_label": {
+    "value": "Item",
+    "description": "Label of the type-ahead item picker in the record-transaction dialog."
+  },
+  "inventory.txn.type_add": {
+    "value": "Add",
+    "description": "Toggle option: transaction adds stock (a purchase/in movement)."
+  },
+  "inventory.txn.type_remove": {
+    "value": "Nikaalein",
+    "description": "Toggle option: transaction removes stock (consumed FIFO from the oldest lots)."
+  },
+  "inventory.txn.quantity_label": {
+    "value": "Quantity",
+    "description": "Label of the required quantity input in the record-transaction dialog."
+  },
+  "inventory.txn.unit_price_label": {
+    "value": "Unit price",
+    "description": "Label of the per-unit price input (rupees), required for Add transactions. Removes derive cost from FIFO lots."
+  },
+  "inventory.txn.notes_label": {
+    "value": "Notes",
+    "description": "Label of the optional notes input in the record-transaction dialog."
+  },
+  "inventory.txn.stock_available": {
+    "value": "Stock mein: {quantity} {unit}",
+    "description": "Helper line under the item picker showing current stock of the selected item. {quantity} numeric, {unit} localized unit."
+  },
+  "inventory.txn.error_item_required": {
+    "value": "Suggestions se ek item chunein.",
+    "description": "Validation error when saving a transaction without picking an item from the type-ahead list."
+  },
+  "inventory.txn.error_quantity_invalid": {
+    "value": "Zero se zyada quantity likhein.",
+    "description": "Validation error for a missing, zero or non-numeric quantity."
+  },
+  "inventory.txn.error_price_invalid": {
+    "value": "Sahi unit price likhein.",
+    "description": "Validation error for a missing or non-numeric unit price on an Add transaction."
+  },
+  "inventory.txn.error_insufficient_stock": {
+    "value": "Itna stock nahi hai - sirf {quantity} {unit} available hai.",
+    "description": "Validation error when a Remove asks for more than the current stock. {quantity} is the available stock, {unit} its localized unit."
+  },
+  "inventory.masterlist.title": {
+    "value": "Item List",
+    "description": "Top-bar title of the master-item management screen."
+  },
+  "inventory.masterlist.add_title": {
+    "value": "Item add karein",
+    "description": "Title of the dialog for creating a new master item; also the FAB explanation on the item list screen."
+  },
+  "inventory.masterlist.edit_title": {
+    "value": "Item edit karein",
+    "description": "Title of the dialog when editing an existing master item."
+  },
+  "inventory.masterlist.name_label": {
+    "value": "Naam",
+    "description": "Label of the required item-name input in the item editor dialog."
+  },
+  "inventory.masterlist.unit_label": {
+    "value": "Unit",
+    "description": "Label of the unit dropdown in the item editor dialog."
+  },
+  "inventory.masterlist.unit_pieces": {
+    "value": "Pieces",
+    "description": "Unit dropdown option for countable pieces (stored as wire value 'pcs')."
+  },
+  "inventory.masterlist.unit_quantity": {
+    "value": "Quantity",
+    "description": "Unit dropdown option for generic quantity (stored as wire value 'qty')."
+  },
+  "inventory.masterlist.unit_kg": {
+    "value": "Kg",
+    "description": "Unit dropdown option for kilograms (stored as wire value 'kg')."
+  },
+  "inventory.masterlist.unit_litre": {
+    "value": "Litre",
+    "description": "Unit dropdown option for litres (stored as wire value 'litre')."
+  },
+  "inventory.masterlist.unit_custom": {
+    "value": "Custom",
+    "description": "Unit dropdown option that reveals a free-text field for the user's own unit."
+  },
+  "inventory.masterlist.custom_unit_label": {
+    "value": "Custom unit",
+    "description": "Label of the free-text unit input shown when Custom is picked in the unit dropdown."
+  },
+  "inventory.masterlist.unit_group_count": {
+    "value": "Ginti",
+    "description": "Group header in the unit dropdown for countable units (pieces, sets, boxes…)."
+  },
+  "inventory.masterlist.unit_group_weight": {
+    "value": "Weight",
+    "description": "Group header in the unit dropdown for weight units (kg, g, mg, tons)."
+  },
+  "inventory.masterlist.unit_group_liquid": {
+    "value": "Liquid",
+    "description": "Group header in the unit dropdown for liquid-volume units (litres, ml, cups)."
+  },
+  "inventory.masterlist.unit_group_distance": {
+    "value": "Lambai",
+    "description": "Group header in the unit dropdown for length units (m, cm, mm, km, ft, in)."
+  },
+  "inventory.masterlist.unit_sets": {
+    "value": "Sets",
+    "description": "Unit dropdown option for sets (stored as wire value 'sets')."
+  },
+  "inventory.masterlist.unit_units": {
+    "value": "Units",
+    "description": "Unit dropdown option for generic units (stored as wire value 'units')."
+  },
+  "inventory.masterlist.unit_items": {
+    "value": "Items",
+    "description": "Unit dropdown option for items (stored as wire value 'items')."
+  },
+  "inventory.masterlist.unit_boxes": {
+    "value": "Boxes",
+    "description": "Unit dropdown option for boxes (stored as wire value 'boxes')."
+  },
+  "inventory.masterlist.unit_packets": {
+    "value": "Packets",
+    "description": "Unit dropdown option for packets (stored as wire value 'packets')."
+  },
+  "inventory.masterlist.unit_grams": {
+    "value": "Gram (g)",
+    "description": "Unit dropdown option for grams (stored as wire value 'g')."
+  },
+  "inventory.masterlist.unit_milligrams": {
+    "value": "Milligram (mg)",
+    "description": "Unit dropdown option for milligrams (stored as wire value 'mg')."
+  },
+  "inventory.masterlist.unit_tons": {
+    "value": "Ton",
+    "description": "Unit dropdown option for tons (stored as wire value 'ton')."
+  },
+  "inventory.masterlist.unit_millilitres": {
+    "value": "Millilitre (ml)",
+    "description": "Unit dropdown option for millilitres (stored as wire value 'ml')."
+  },
+  "inventory.masterlist.unit_cups": {
+    "value": "Cups",
+    "description": "Unit dropdown option for cups (stored as wire value 'cup')."
+  },
+  "inventory.masterlist.unit_meters": {
+    "value": "Meter (m)",
+    "description": "Unit dropdown option for meters (stored as wire value 'm')."
+  },
+  "inventory.masterlist.unit_centimeters": {
+    "value": "Centimeter (cm)",
+    "description": "Unit dropdown option for centimeters (stored as wire value 'cm')."
+  },
+  "inventory.masterlist.unit_millimeters": {
+    "value": "Millimeter (mm)",
+    "description": "Unit dropdown option for millimeters (stored as wire value 'mm')."
+  },
+  "inventory.masterlist.unit_kilometers": {
+    "value": "Kilometer (km)",
+    "description": "Unit dropdown option for kilometers (stored as wire value 'km')."
+  },
+  "inventory.masterlist.unit_feet": {
+    "value": "Feet (ft)",
+    "description": "Unit dropdown option for feet (stored as wire value 'ft')."
+  },
+  "inventory.masterlist.unit_inches": {
+    "value": "Inch (in)",
+    "description": "Unit dropdown option for inches (stored as wire value 'in')."
+  },
+  "inventory.masterlist.photo_pick": {
+    "value": "Photo chunein",
+    "description": "Button that opens the system photo picker in the item editor. The picked image is cropped square and compressed."
+  },
+  "inventory.masterlist.photo_remove": {
+    "value": "Photo hatayein",
+    "description": "Button that clears the currently selected item photo in the item editor."
+  },
+  "inventory.masterlist.similar_items_hint": {
+    "value": "Kya aapka matlab inmein se koi tha?",
+    "description": "Hint shown above the fuzzy duplicate-suggestion chips while typing a new item name."
+  },
+  "inventory.masterlist.error_name_required": {
+    "value": "Naam likhein.",
+    "description": "Validation error when saving a master item with a blank name."
+  },
+  "inventory.masterlist.error_unit_required": {
+    "value": "Unit chunein.",
+    "description": "Validation error when the Custom unit option is picked but the free-text unit is blank."
+  },
+  "inventory.masterlist.error_duplicate_name": {
+    "value": "Is naam ka item pehle se hai.",
+    "description": "Validation error when saving a master item whose name exactly matches another item (names are unique per business)."
+  },
+  "inventory.masterlist.delete_confirm_title": {
+    "value": "Item delete karein?",
+    "description": "Title of the confirmation dialog before deleting a master item."
+  },
+  "inventory.masterlist.delete_confirm_message": {
+    "value": "{name} item list se hat jaayega.",
+    "description": "Body of the delete confirmation dialog. {name} is the item's name."
+  },
+  "inventory.masterlist.delete_blocked": {
+    "value": "Is item ki transactions hain, isliye delete nahi ho sakta.",
+    "description": "Shown when deletion is refused because inventory transactions exist for the item (the can-delete rule)."
+  },
+  "inventory.masterlist.empty_title": {
+    "value": "Item list khali hai",
+    "description": "Title of the empty state on the item list screen when no master items exist."
+  },
+  "inventory.masterlist.empty_message": {
+    "value": "Shuru karne ke liye photo aur unit ke saath ek item add karein.",
+    "description": "Body of the empty state on the item list screen."
+  },
+  "inventory.masterlist.no_results_message": {
+    "value": "Koi aur naam try karein, ya naye item ke roop mein add karein.",
+    "description": "Body of the empty state on the item list screen when the search query filters out every item (the title is inventory.list.no_results)."
+  },
+  "inventory.txn.saved_add": {
+    "value": "Stock add ho gaya.",
+    "description": "Snackbar confirmation after an Add transaction is recorded."
+  },
+  "inventory.txn.saved_remove": {
+    "value": "Stock nikaal diya. Total cost: {amount}",
+    "description": "Snackbar confirmation after a Remove transaction. {amount} is the FIFO cost of the removed stock, formatted as rupees."
+  },
+  "inventory.txn.total_preview": {
+    "value": "Total price: {amount}",
+    "description": "Live total shown in the Add form once quantity and unit price both parse. {amount} is quantity × unit price, formatted as rupees."
+  },
+  "inventory.txn.option_available": {
+    "value": "Available: {quantity} {unit}",
+    "description": "Availability note under each item suggestion in Remove mode. {quantity} is the current stock, {unit} its localized unit label."
+  },
+  "inventory.detail.back": {
+    "value": "Wapas",
+    "description": "Explanation/content description of the back arrow on the item detail screen."
+  },
+  "inventory.detail.total_value": {
+    "value": "Total value",
+    "description": "Label of the FIFO total stock value shown in the item detail header."
+  },
+  "inventory.detail.transactions_title": {
+    "value": "Transaction history",
+    "description": "Section heading above the transaction list on the item detail screen."
+  },
+  "inventory.detail.showing_count": {
+    "value": "{total} mein se {shown} transactions dikh rahi hain",
+    "description": "Pagination status under the transaction list. {shown} is the number currently visible, {total} the item's full transaction count."
+  },
+  "inventory.detail.load_more": {
+    "value": "Aur dikhayein",
+    "description": "Button that reveals the next page of transactions on the item detail screen."
+  },
+  "inventory.detail.empty": {
+    "value": "Is item ki abhi koi transaction nahi.",
+    "description": "Empty state of the transaction list on the item detail screen."
+  },
+  "inventory.detail.qty_at_price": {
+    "value": "{quantity} {unit} @ {price}",
+    "description": "Per-transaction line on the item detail screen: quantity, localized unit and per-unit price (rupees)."
+  },
+  "inventory.masterlist.similar_chip": {
+    "value": "{name} ({percent}%)",
+    "description": "Label of a fuzzy duplicate-suggestion chip. {name} is the existing item's name, {percent} the similarity percentage."
+  },
+  "inventory.detail.more_options": {
+    "value": "Aur options",
+    "description": "Accessible label / long-press explanation for the item detail screen's overflow (three dots) menu."
+  },
+  "inventory.detail.edit_item": {
+    "value": "Item edit karein",
+    "description": "Overflow menu entry on the item detail screen that opens the edit-item dialog."
+  },
+  "inventory.detail.delete_item": {
+    "value": "Item delete karein",
+    "description": "Overflow menu entry on the item detail screen that starts the delete-item flow."
+  },
+  "inventory.txn.menu": {
+    "value": "Transaction ke options",
+    "description": "Long-press explanation / content description of the three-dots overflow menu on an inventory transaction row."
+  },
+  "inventory.txn.edit_title": {
+    "value": "Transaction edit karein",
+    "description": "Title of the dialog that edits an existing inventory transaction (quantity, price, date, notes)."
+  },
+  "inventory.txn.date_label": {
+    "value": "Date",
+    "description": "Label of the transaction-date field in the edit-transaction dialog."
+  },
+  "inventory.txn.delete_confirm_title": {
+    "value": "Yeh transaction delete karein?",
+    "description": "Title of the confirmation dialog before deleting an inventory transaction."
+  },
+  "inventory.txn.delete_confirm_message": {
+    "value": "Transaction hat jaayegi aur item ka stock phir se calculate hoga.",
+    "description": "Body of the delete-transaction confirmation dialog."
+  },
+  "inventory.txn.error_history_negative": {
+    "value": "Yeh change save nahi ho sakta: history mein kisi point par item ka stock zero se neeche chala jaayega.",
+    "description": "Error shown when editing or deleting a transaction would make the cumulative stock negative at any point in the item's history."
+  },
+  "inventory.txn.updated": {
+    "value": "Transaction update ho gayi.",
+    "description": "Snackbar confirmation after an inventory transaction edit is saved."
+  },
+  "inventory.txn.deleted": {
+    "value": "Transaction delete ho gayi.",
+    "description": "Snackbar confirmation after an inventory transaction is deleted."
+  }
+}
