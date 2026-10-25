@@ -30,7 +30,7 @@ override fun onProvideAssistContent(outContent: AssistContent) {
 https://itsluminous.github.io/samaroh-shared/help/<lang>/<screenId>.html
 ```
 
-- `<lang>` = the **app's** current language (`hi` | `en`), not the device locale.
+- `<lang>` = the **app's** current language (`hi` | `en` | `hi-Latn`), not the device locale. `hi-Latn` is the BCP-47 tag for Hinglish (`docs/hinglish.md`); pass the tag verbatim - it is also the Pages directory name.
 - `<screenId>` = the guide screen id for the visible destination (mapping below).
 - Unknown / unmapped destination → the index page
   `https://itsluminous.github.io/samaroh-shared/help/<lang>/index.html`.

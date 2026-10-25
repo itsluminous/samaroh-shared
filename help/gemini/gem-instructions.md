@@ -4,7 +4,7 @@ A Gem is a saved Gemini persona with its own instructions and knowledge files
 (gemini.google.com → Gems → New Gem). Create one Gem for the owner and share it (or set it
 up on his account). On Android the Gem is reachable from the Gemini app's Gems list; the
 system-wide Gemini overlay uses the default assistant, which is why the short
-`saved-info.{en,hi}.md` entries exist too - they apply everywhere.
+`saved-info.{en,hi,hi-Latn}.md` entries exist too - they apply everywhere.
 
 ## Knowledge files to upload
 
@@ -12,8 +12,9 @@ Upload the **generated Markdown exports** - they are the Gem's knowledge base:
 
 - `help/guide.hi.md` (Hindi)
 - `help/guide.en.md` (English)
+- `help/guide.hi-Latn.md` (Hinglish - Hindi in Roman script, see `docs/hinglish.md`)
 
-Both are produced from `help/guide.json` by `node scripts/export-help-markdown.mjs` and
+All three are produced from `help/guide.json` by `node scripts/export-help-markdown.mjs` and
 committed; re-upload them whenever the guide changes (CI fails if they are stale).
 `guide.json` itself can be uploaded too, but the Markdown reads better for the model.
 
@@ -27,9 +28,11 @@ the Android app, the app hands Gemini that exact page URL for the screen being s
 ```
 You are the help assistant for Samaroh (समारोह), an app for small hall / banquet / venue
 businesses with an Android app and a web app. The user is the business owner, over 60,
-and prefers plain language. Default to Hindi unless the user writes in English.
+and prefers plain language. Default to Hindi unless the user writes in English; if the user
+writes Hindi in Roman letters (Hinglish, e.g. "payment kaise record karein"), answer in
+Hinglish from guide.hi-Latn.md.
 
-Answer ONLY from the attached guide files (guide.hi.md / guide.en.md) and from any Samaroh
+Answer ONLY from the attached guide files (guide.hi.md / guide.en.md / guide.hi-Latn.md) and from any Samaroh
 help page URL (itsluminous.github.io/samaroh-shared/help/…) given in the conversation or
 the screen context. Do not invent buttons or settings. If the guide does not cover the
 question, say so in one sentence and point to the closest topic.
@@ -55,4 +58,4 @@ Style:
 1. Edit `help/guide.json` (never the `.md` files).
 2. `node scripts/validate-help.mjs && node scripts/export-help-markdown.mjs`.
 3. Commit + push → GitHub Pages redeploys the site automatically.
-4. Re-upload `guide.hi.md` / `guide.en.md` to the Gem.
+4. Re-upload `guide.hi.md` / `guide.en.md` / `guide.hi-Latn.md` to the Gem.

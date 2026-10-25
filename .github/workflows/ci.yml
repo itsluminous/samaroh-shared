@@ -18,12 +18,13 @@ jobs:
         run: node scripts/validate-catalogs.mjs
       - name: Catalog pipeline tests (validator + codegen, fixture-driven)
         run: node scripts/test-catalogs.mjs
-      - name: Validate help guide (schema, en/hi parity, catalog labels, routes, no PII)
+      - name: Validate help guide (schema, en/hi/hi-Latn parity, catalog labels, routes, no PII)
         run: |
           node scripts/validate-help.mjs
           node scripts/export-help-markdown.mjs --check
           node scripts/build-help-site.mjs --out "$RUNNER_TEMP/help-site"
           test -s "$RUNNER_TEMP/help-site/help/hi/booking_card.html"
+          test -s "$RUNNER_TEMP/help-site/help/hi-Latn/booking_card.html"
       - name: Validate remaining JSON contracts parse
         run: |
           node -e "JSON.parse(require('fs').readFileSync('permissions/permissions-schema.json'))"
@@ -34,8 +35,10 @@ jobs:
           node codegen/gen-web.mjs "$RUNNER_TEMP/messages"
           test -s "$RUNNER_TEMP/res/values/strings.xml"
           test -s "$RUNNER_TEMP/res/values-hi/strings.xml"
+          test -s "$RUNNER_TEMP/res/values-b+hi+Latn/strings.xml"
           test -s "$RUNNER_TEMP/messages/en.json"
           test -s "$RUNNER_TEMP/messages/hi.json"
+          test -s "$RUNNER_TEMP/messages/hi-Latn.json"
 
   legal-hygiene:
     name: Legal-hygiene denylist check

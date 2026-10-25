@@ -553,10 +553,10 @@ Menu, then Settings. Language and theme, business profile (name, address, logo),
 
 Online version: https://itsluminous.github.io/samaroh-shared/help/en/settings.html
 
-### Change the language (English / Hindi)
+### Change the language (English / Hindi / Hinglish)
 
 1. Open Menu, then Settings, then Language.
-2. Tap English or हिन्दी. On the phone you can also choose Use device language.
+2. Tap English, हिन्दी or Hinglish. On the phone you can also choose Use device language.
 
 ### Light or dark look
 

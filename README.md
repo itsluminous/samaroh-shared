@@ -9,7 +9,7 @@ Both app repos consume this repo as a **git submodule** mounted at `shared/`.
 ## Layout
 
 ```
-strings/                  canonical string catalog (en + hi) + key conventions
+strings/                  canonical string catalog (en + hi + hi-Latn Hinglish) + key conventions
   catalog.<locale>.json   base catalog (shared/common keys)
   fragments/              per-namespace fragment catalogs, merged by codegen
 codegen/                  catalog → platform resource generators (pure Node, no deps)
@@ -30,8 +30,9 @@ docs/                     shared decision notes (e.g. event-type presets model;
                           files-tab-design.md = the FILES contract incl. the app-shell
                           nav model: bottom bar = modules only, Menu behind the title-bar
                           kebab right of the sync indicator; ui-conventions.md =
-                          cross-platform presentation rules, e.g. metadata lines)
-help/                     THE user guide (guide.json, en+hi) consumed by the Android Help
+                          cross-platform presentation rules, e.g. metadata lines;
+                          hinglish.md = the hi-Latn locale decision + style guide)
+help/                     THE user guide (guide.json, en+hi+hi-Latn) consumed by the Android Help
                           screen, web /help, the public GitHub Pages help site and Gemini
                           (help/README.md = schema + help-site decision; help/gemini/ =
                           Saved-info + Gem setup; docs/assistant-context.md = Android
@@ -41,24 +42,25 @@ scripts/                  CI validators + operational SQL (see below)
 
 ## String catalog & codegen
 
-String keys are added **only here**, always to every locale
+String keys are added **only here**, always to every locale — `en`, `hi` (Devanagari) and
+`hi-Latn` (Hinglish: Hindi in Roman script, `docs/hinglish.md`)
 (see `strings/README.md` for key, placeholder and plural conventions). The catalog is
 split into a small base catalog plus **per-namespace fragment files**
-(`strings/fragments/<namespace>.{en,hi}.json` — booking, designsystem, expenses,
+(`strings/fragments/<namespace>.{en,hi,hi-Latn}.json` — booking, designsystem, expenses,
 files, inventory, menu, notes, onboarding, reports, sync-invoice, and the web-track pairs
 web-auth, web-booking, web-expinv, web-files, web-menu, web-perms).
 Fragments exist so parallel feature work merges additively: each feature owns its own
 fragment pair and never touches another feature's file. Codegen and the validator merge
-base + all fragments into one catalog (currently **1077 keys × 2 locales**).
+base + all fragments into one catalog (currently **1097 keys × 3 locales**).
 
 App repos never hand-edit generated resources — they are git-ignored and regenerated at
 build time:
 
 ```bash
-# Android resources: values/strings.xml + values-hi/strings.xml
+# Android resources: values/strings.xml + values-hi/strings.xml + values-b+hi+Latn/strings.xml
 node codegen/gen-android.mjs <android-module>/src/main/res
 
-# Web messages for the i18n runtime: en.json + hi.json
+# Web messages for the i18n runtime: en.json + hi.json + hi-Latn.json
 node codegen/gen-web.mjs <web-app>/messages
 ```
 
@@ -171,19 +173,19 @@ and writes from this shape.
 ## User guide & public help site
 
 `help/guide.json` is the single source for every "how do I…" in both apps: screens → tasks →
-numbered steps in en + hi, naming buttons exactly as the string catalog does (`keys` on each
+numbered steps in en + hi + hi-Latn, naming buttons exactly as the string catalog does (`keys` on each
 step are validated against the catalog). `scripts/export-help-markdown.mjs` writes
-`help/guide.{en,hi}.md` (Gemini Gem knowledge files); `.github/workflows/pages.yml` publishes
+`help/guide.{en,hi,hi-Latn}.md` (Gemini Gem knowledge files); `.github/workflows/pages.yml` publishes
 a static site to **https://itsluminous.github.io/samaroh-shared/help/** (one page per screen
 per language) on every push to `main`. See `help/README.md`.
 
 ## Validation
 
 ```bash
-node scripts/validate-catalogs.mjs   # catalog shape, key parity, placeholder parity (base + fragments)
+node scripts/validate-catalogs.mjs   # catalog shape, key parity (en/hi/hi-Latn), placeholder parity, no Devanagari in hi-Latn
 node scripts/test-catalogs.mjs       # fixture-driven validator + codegen tests
-node scripts/validate-help.mjs       # help guide: schema, en/hi parity, catalog labels, routes, no PII
-node scripts/export-help-markdown.mjs --check   # guide.{en,hi}.md are in sync with guide.json
+node scripts/validate-help.mjs       # help guide: schema, en/hi/hi-Latn parity, catalog labels, routes, no PII
+node scripts/export-help-markdown.mjs --check   # guide.{en,hi,hi-Latn}.md are in sync with guide.json
 bash scripts/legal-check.sh          # repo-wide denylist scan (legal hygiene)
 ```
 

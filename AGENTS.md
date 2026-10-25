@@ -7,11 +7,11 @@ event types consumed by `samaroh-android` and `samaroh-web` as a `shared/` git s
 ## Commands
 
 ```bash
-node scripts/validate-catalogs.mjs    # catalog shape, key parity (en↔hi), placeholder parity
+node scripts/validate-catalogs.mjs    # catalog shape, key parity (en↔hi↔hi-Latn), placeholder parity
 node scripts/test-catalogs.mjs        # fixture-driven validator + codegen tests
 bash scripts/legal-check.sh           # legal-hygiene denylist scan (base64-embedded list)
-node scripts/validate-help.mjs        # help/guide.json: schema, en/hi parity, catalog labels, routes, no PII
-node scripts/export-help-markdown.mjs # regenerate help/guide.{en,hi}.md after editing guide.json (--check in CI)
+node scripts/validate-help.mjs        # help/guide.json: schema, en/hi/hi-Latn parity, catalog labels, routes, no PII
+node scripts/export-help-markdown.mjs # regenerate help/guide.{en,hi,hi-Latn}.md after editing guide.json (--check in CI)
 
 # codegen smoke (what the app repos run at build time):
 node codegen/gen-android.mjs /tmp/res-out
@@ -26,11 +26,14 @@ generators, and applies `supabase/migrations/` + `seed.sql` to a scratch Postgre
 1. **Legal hygiene — never name third-party reference products** in strings, docs,
    comments or commit messages. Allowed third-party names: Google, Supabase, WhatsApp
    (share target), OSS attributions. `scripts/legal-check.sh` is CI-blocking.
-2. **Key parity is absolute** for translatable entries: every key exists in both `en` and
-   `hi` (base catalog and every fragment pair). The one exception: entries marked
-   `"translatable": false` (data-like values — URIs, technical identifiers) live **only**
-   in `en`; a `hi` entry for one is a hard error. See `strings/README.md`. The validator,
-   `scripts/test-catalogs.mjs` and both app builds fail otherwise.
+2. **Key parity is absolute** for translatable entries: every key exists in all three
+   locales `en`, `hi` and `hi-Latn` (base catalog and every fragment triple). The one
+   exception: entries marked `"translatable": false` (data-like values — URIs, technical
+   identifiers) live **only** in `en`; a `hi` / `hi-Latn` entry for one is a hard error. See
+   `strings/README.md`. The validator, `scripts/test-catalogs.mjs` and both app builds fail
+   otherwise. `hi-Latn` is **Hinglish** (Hindi grammar in Roman script, English nouns, polite
+   `aap` register, NO Devanagari) — write it fresh from the English using the terminology
+   table in `docs/hinglish.md`; never romanise the `hi` string.
 3. **Schema changes are additive migrations only**: never edit an existing
    `supabase/migrations/00N_*.sql`; add the next-numbered file. Contract-level changes
    (schema, invoice layout, permissions shape, key-namespace structure) also require an
@@ -44,13 +47,13 @@ generators, and applies `supabase/migrations/` + `seed.sql` to a scratch Postgre
 ## Conventions
 
 - **User guide is single-source**: every how-to lives in `help/guide.json` (schema in
-  `help/README.md`). Button names in steps must be the catalog labels and list their `keys`;
+  `help/README.md`; every text in `en`, `hi` and `hi-Latn`). Button names in steps must be the catalog labels and list their `keys`;
   never invent UI - read the feature code first. Edit `guide.json`, never the generated
   `help/guide.*.md`. The public help site (GitHub Pages) and the Android assistant context
   (`docs/assistant-context.md`) are built from it; screen ids are public URLs - never rename.
 
 - **Fragments per namespace**: new feature strings go in
-  `strings/fragments/<namespace>.{en,hi}.json` — one fragment pair per feature namespace
+  `strings/fragments/<namespace>.{en,hi,hi-Latn}.json` — one fragment triple per feature namespace
   (e.g. `booking`, `web-auth`). This keeps parallel feature agents merge-conflict-free;
   never add feature keys to another feature's fragment or to the base catalog.
 - **Descriptions matter**: every entry carries a `description` used by translators and

@@ -3,7 +3,7 @@
 // Pure Node, no dependencies. These files are the Gemini Gem "knowledge" upload
 // (help/gemini/gem-instructions.md) and a human-readable mirror of the guide.
 //
-//   node scripts/export-help-markdown.mjs            # writes help/guide.en.md + help/guide.hi.md
+//   node scripts/export-help-markdown.mjs            # writes help/guide.<lang>.md for every guide language
 //   node scripts/export-help-markdown.mjs --check    # exit 1 if the committed files are stale
 //   node scripts/export-help-markdown.mjs --out DIR  # write elsewhere (used by the Pages build)
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
@@ -42,6 +42,17 @@ const UI = {
     platformOnly: { android: 'सिर्फ़ फ़ोन ऐप में', web: 'सिर्फ़ वेब पर' },
     stepPlatform: { android: 'फ़ोन', web: 'वेब' },
     online: 'ऑनलाइन संस्करण',
+  },
+  'hi-Latn': {
+    title: 'Samaroh - User guide',
+    intro:
+      'Samaroh app (Android aur web) mein roz ke kaam kaise karein. Buttons ke naam bilkul waise hi likhe hain jaise app mein dikhte hain. help/guide.json se banaya gaya - haath se na badlein.',
+    contents: 'Vishay-soochi',
+    tasks: 'Kaam',
+    permission: 'Permission chahiye',
+    platformOnly: { android: 'Sirf phone app mein', web: 'Sirf web par' },
+    stepPlatform: { android: 'phone', web: 'web' },
+    online: 'Online version',
   },
 };
 

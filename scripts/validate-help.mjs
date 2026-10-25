@@ -7,8 +7,10 @@
 //      id/title/summary/deepLink/tasks[]; tasks with id/title/deepLink/steps[]; steps with
 //      en + hi text (optional keys[], platforms[]); optional permission on screen/task
 //   2. ids: stable snake_case, unique screen ids, unique task ids within a screen
-//   3. en/hi parity: every localized field has a non-empty value in every language; Hindi
-//      fields contain Devanagari (a copy-pasted English string is a hard error)
+//   3. language parity: every localized field has a non-empty value in every language; Hindi
+//      fields contain Devanagari (a copy-pasted English string is a hard error); Latin-script
+//      languages (hi-Latn = Hinglish) contain NO Devanagari apart from the own-script catalog
+//      labels a step names in `keys` (e.g. the हिन्दी option in the language picker)
 //   4. catalog keys: every `keys` entry exists in the canonical catalog; for keys without
 //      ICU placeholders the step text in EACH language must contain that locale's catalog
 //      value verbatim (so guide wording cannot drift from the real button labels)
@@ -21,7 +23,7 @@
 import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { loadCatalog, discoverLocales, isNonTranslatable, CANONICAL_LOCALE } from '../codegen/lib.mjs';
+import { loadCatalog, discoverLocales, isLatinScriptTag, isNonTranslatable, CANONICAL_LOCALE } from '../codegen/lib.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const GUIDE_PATH = process.env.SAMAROH_GUIDE_PATH || join(ROOT, 'help', 'guide.json');
@@ -120,6 +122,18 @@ function checkLocalized(obj, where) {
   for (const l of Object.keys(obj)) if (!langs.includes(l) && !['keys', 'platforms'].includes(l)) fail(`${where}: unexpected language "${l}"`);
   if (typeof obj.hi === 'string' && obj.hi.trim() !== '' && !DEVANAGARI_RE.test(obj.hi)) {
     fail(`${where}: "hi" contains no Devanagari - looks untranslated: ${JSON.stringify(obj.hi)}`);
+  }
+  for (const l of langs) {
+    if (!isLatinScriptTag(l) || typeof obj[l] !== 'string') continue;
+    // Own-script catalog labels (the हिन्दी picker option) are the only Devanagari allowed.
+    let text = obj[l];
+    for (const k of obj.keys || []) {
+      const label = canonical[k]?.value;
+      if (label) text = text.split(label).join('');
+    }
+    if (DEVANAGARI_RE.test(text)) {
+      fail(`${where}: "${l}" is a Latin-script language but contains Devanagari: ${JSON.stringify(obj[l])}`);
+    }
   }
 }
 

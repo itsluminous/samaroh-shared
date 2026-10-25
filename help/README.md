@@ -8,11 +8,11 @@ Everything a user (and Gemini) needs to know about *how to do a task* in Samaroh
 | Android in-app Help screen | reads `guide.json` from the `shared/` submodule at build time |
 | Web `/help` route | same, via the `shared/` submodule |
 | Public help site (GitHub Pages) | `.github/workflows/pages.yml` → `scripts/build-help-site.mjs` |
-| Gemini (Saved info + Gem knowledge, and per-screen context from Android) | `help/gemini/*`, `help/guide.{en,hi}.md`, `docs/assistant-context.md` |
+| Gemini (Saved info + Gem knowledge, and per-screen context from Android) | `help/gemini/*`, `help/guide.{en,hi,hi-Latn}.md`, `docs/assistant-context.md` |
 
 Rules: button names are written **exactly as the string catalog spells them** and every step
 that names a button lists the catalog keys it used (`keys`), so the validator can refuse
-wording that drifts from the real UI. Plain language, real Hindi, no customer data.
+wording that drifts from the real UI. Plain language, real Hindi, real Hinglish (`docs/hinglish.md`), no customer data.
 
 ## Files
 
@@ -21,8 +21,10 @@ help/guide.json          THE guide (schema below)
 help/routes.json         allowed deepLink ids → Android route / web path
 help/guide.en.md         generated: node scripts/export-help-markdown.mjs  (Gem knowledge file)
 help/guide.hi.md         generated, same
+help/guide.hi-Latn.md    generated, same (Hinglish)
 help/gemini/saved-info.en.md   paste-ready Gemini "Saved info" entries (English)
 help/gemini/saved-info.hi.md   same, Hindi
+help/gemini/saved-info.hi-Latn.md   same, Hinglish
 help/gemini/gem-instructions.md  how to set up the "Samaroh helper" Gem
 ```
 
@@ -34,7 +36,7 @@ Scripts: `scripts/validate-help.mjs` (CI-blocking), `scripts/export-help-markdow
 ```jsonc
 {
   "version": 1,
-  "languages": ["en", "hi"],              // must include en + hi; every text has both
+  "languages": ["en", "hi", "hi-Latn"],   // must include en + hi; every text has every listed language
   "site": {
     "baseUrl": "https://itsluminous.github.io/samaroh-shared/help/",   // https, trailing /
     "pagePattern": "{baseUrl}{lang}/{screenId}.html",
@@ -44,8 +46,8 @@ Scripts: `scripts/validate-help.mjs` (CI-blocking), `scripts/export-help-markdow
     {
       "id": "booking_card",                 // stable snake_case; NEVER rename (it is a public URL
                                             // and the Android/web screen→help mapping key)
-      "title":   { "en": "…", "hi": "…" },
-      "summary": { "en": "…", "hi": "…" },  // 1-3 plain sentences: what this screen is
+      "title":   { "en": "…", "hi": "…", "hi-Latn": "…" },
+      "summary": { "en": "…", "hi": "…", "hi-Latn": "…" },  // 1-3 plain sentences: what this screen is
       "deepLink": "booking/card",           // an id from help/routes.json
       "permission": "booking.view",         // optional: <section>.<capability> from
                                             // permissions/permissions-schema.json
@@ -53,7 +55,7 @@ Scripts: `scripts/validate-help.mjs` (CI-blocking), `scripts/export-help-markdow
       "tasks": [
         {
           "id": "record_payment",           // snake_case, unique within the screen
-          "title": { "en": "…", "hi": "…" },
+          "title": { "en": "…", "hi": "…", "hi-Latn": "…" },
           "deepLink": "booking/card",       // where the app should land to start the task
           "permission": "booking.record_payment",   // optional gate
           "platforms": ["android"],         // optional; omit = both
@@ -61,8 +63,9 @@ Scripts: `scripts/validate-help.mjs` (CI-blocking), `scripts/export-help-markdow
             {
               "en": "Tap Record payment (on the phone: the rupee ₹ icon …).",
               "hi": "भुगतान दर्ज करें दबाएँ (फ़ोन पर: रुपये ₹ का चिह्न …)।",
+              "hi-Latn": "Payment record karein tap karein (phone par: rupee ₹ icon …).",
               "keys": ["booking.card.action_record_payment"],   // optional: catalog keys whose
-                                            // labels appear verbatim in BOTH texts (validated)
+                                            // labels appear verbatim in EVERY language's text (validated)
               "platforms": ["android"]      // optional: step applies only on these platforms
             }
           ]
@@ -76,6 +79,11 @@ Scripts: `scripts/validate-help.mjs` (CI-blocking), `scripts/export-help-markdow
 Step ordering **is** the numbering. A step restricted with `platforms` is shown only on that
 platform (the site and the Markdown export tag it "phone" / "web"); every platform a task
 targets must keep at least one applicable step.
+
+Adding a language = add it to `languages`, give every title/summary/step a value, add UI
+strings to `scripts/export-help-markdown.mjs` and `scripts/build-help-site.mjs`, and add a
+`help/gemini/saved-info.<lang>.md`. `hi-Latn` (Hinglish) was added this way on 2026-10-25
+(`docs/hinglish.md`).
 
 ### Stable screen ids (current)
 
@@ -100,7 +108,8 @@ the parent list screen.
 
 1. shape + `version: 1`; languages include `en` and `hi` and have catalogs
 2. ids snake_case, unique
-3. en/hi parity on every text; Hindi text must contain Devanagari
+3. language parity on every text; Hindi text must contain Devanagari; a Latin-script
+   language (`hi-Latn`) must not, except inside an own-script catalog label named in `keys`
 4. `keys` exist in the canonical catalog, are translatable, and - for labels without ICU
    placeholders - appear verbatim in the step text of **each** language
 5. every `deepLink` is in `routes.json`; `platforms` ⊆ {android, web} and compatible with the route
@@ -126,6 +135,7 @@ unauthenticated visitors. A `/help` route there would be fragile for an assistan
 **Decision.** Host the help site from **this** repo on **GitHub Pages**:
 
 - stable, public, no auth, no cookies: `https://itsluminous.github.io/samaroh-shared/help/<lang>/<screenId>.html`
+  (`<lang>` = `en`, `hi` or `hi-Latn`; every page links to the same page in the other languages)
 - built on every push to `main` by `.github/workflows/pages.yml` from `guide.json` - the same
   file the apps bundle, so the site can never say something different from the in-app Help
 - pure static HTML with JSON-LD (`WebPage` + `HowTo`) so Gemini gets structured steps
@@ -151,4 +161,7 @@ setting.
   `platforms`.
 - Hindi: everyday words (बाकी, मिल चुका, दबाएँ), not formal Sanskritised Hindi; keep English
   technical words the UI keeps (UPI, PDF, WhatsApp, Google Drive).
+- Hinglish (`hi-Latn`): written fresh from the English, never romanised from `hi`; polite
+  `aap` register (`tap karein`, `dabakar rakhein`), English nouns the owner says in English,
+  no Devanagari. Terminology table and fixed spellings: `docs/hinglish.md`.
 - Never put customer names, phone numbers or amounts in examples; the validator rejects them.

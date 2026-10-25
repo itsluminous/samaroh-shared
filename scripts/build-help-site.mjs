@@ -6,7 +6,8 @@
 // Output layout (served by GitHub Pages at guide.site.baseUrl, see help/README.md):
 //   index.html                    → redirects to hi/index.html (owner's default language)
 //   help/index.html               → same redirect
-//   help/<lang>/index.html        → list of screens
+//   help/<lang>/index.html        → list of screens (lang = en, hi, hi-Latn …; every page links
+//                                   to the same page in each other language)
 //   help/<lang>/<screenId>.html   → one page per screen (stable URL; Android AssistContent
 //                                   sends it as the web URI, see docs/assistant-context.md)
 //   help/guide.json, help/routes.json, help/guide.<lang>.md  → machine-readable copies
@@ -24,6 +25,7 @@ const OUT = outIdx >= 0 ? args[outIdx + 1] : join(ROOT, 'build', 'help-site');
 
 const guide = JSON.parse(readFileSync(GUIDE_PATH, 'utf8'));
 const DEFAULT_LANG = guide.languages.includes('hi') ? 'hi' : guide.languages[0];
+
 const BASE = guide.site.baseUrl; // https://…/help/
 
 const UI = {
@@ -35,8 +37,7 @@ const UI = {
     permission: 'Needs permission',
     platformOnly: { android: 'Phone app only', web: 'Web only' },
     stepPlatform: { android: 'phone', web: 'web' },
-    otherLang: 'हिन्दी में पढ़ें',
-    otherLangCode: 'hi',
+    langName: 'English',
     search: 'Search help',
     noResults: 'Nothing found. Try another word.',
     back: 'Back to all topics',
@@ -52,8 +53,7 @@ const UI = {
     permission: 'अनुमति चाहिए',
     platformOnly: { android: 'सिर्फ़ फ़ोन ऐप में', web: 'सिर्फ़ वेब पर' },
     stepPlatform: { android: 'फ़ोन', web: 'वेब' },
-    otherLang: 'Read in English',
-    otherLangCode: 'en',
+    langName: 'हिन्दी',
     search: 'सहायता में खोजें',
     noResults: 'कुछ नहीं मिला। कोई और शब्द आज़माएँ।',
     back: 'सभी विषयों पर वापस',
@@ -61,7 +61,26 @@ const UI = {
     tip: 'सुझाव: फ़ोन पर किसी भी चिह्न बटन को दबाकर रखें, उसका नाम दिख जाएगा।',
     footer: 'samaroh-shared/help/guide.json से बनाया गया',
   },
+  'hi-Latn': {
+    siteTitle: 'Samaroh help',
+    tagline: 'Samaroh app mein kaam kaise karein - ek-ek step.',
+    allTopics: 'Saare topics',
+    tasks: 'Is screen par kaam',
+    permission: 'Permission chahiye',
+    platformOnly: { android: 'Sirf phone app mein', web: 'Sirf web par' },
+    stepPlatform: { android: 'phone', web: 'web' },
+    langName: 'Hinglish',
+    search: 'Help mein search karein',
+    noResults: 'Kuch nahi mila. Koi aur word try karein.',
+    back: 'Saare topics par wapas',
+    openInApp: 'App screen',
+    tip: 'Tip: phone par kisi bhi icon button ko dabakar rakhein, uska naam dikh jaayega.',
+    footer: 'samaroh-shared/help/guide.json se banaya gaya',
+  },
 };
+
+/** Every guide language except `lang`, for the language switcher + hreflang alternates. */
+const otherLangs = (lang) => guide.languages.filter((l) => l !== lang);
 
 const esc = (s) =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -88,8 +107,14 @@ input[type=search]{width:100%;font-size:1.05rem;padding:12px 14px;border-radius:
 footer{margin:40px 0 20px;color:var(--muted);font-size:.85rem;text-align:center}
 `;
 
-function page({ lang, title, description, body, canonical, altUrl, jsonLd }) {
+function page({ lang, title, description, body, canonical, altUrlFor, jsonLd }) {
   const ui = UI[lang];
+  const alternates = otherLangs(lang)
+    .map((l) => `<link rel="alternate" hreflang="${l}" href="${altUrlFor(l)}">`)
+    .join('\n');
+  const switcher = otherLangs(lang)
+    .map((l) => `<a href="${altUrlFor(l)}" hreflang="${l}" lang="${l}">${esc(UI[l].langName)}</a>`)
+    .join('');
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -98,7 +123,7 @@ function page({ lang, title, description, body, canonical, altUrl, jsonLd }) {
 <title>${esc(title)} - ${esc(ui.siteTitle)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${canonical}">
-<link rel="alternate" hreflang="${ui.otherLangCode}" href="${altUrl}">
+${alternates}
 <meta name="robots" content="index,follow">
 <style>${CSS}</style>
 <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
@@ -106,7 +131,7 @@ function page({ lang, title, description, body, canonical, altUrl, jsonLd }) {
 <body>
 <header>
   <a class="brand" href="${BASE}${lang}/index.html">${esc(ui.siteTitle)}</a>
-  <nav><a href="${BASE}${lang}/index.html">${esc(ui.allTopics)}</a><a href="${altUrl}">${esc(ui.otherLang)}</a></nav>
+  <nav><a href="${BASE}${lang}/index.html">${esc(ui.allTopics)}</a>${switcher}</nav>
 </header>
 <main>
 ${body}
@@ -120,7 +145,7 @@ ${body}
 function screenPage(lang, screen) {
   const ui = UI[lang];
   const canonical = `${BASE}${lang}/${screen.id}.html`;
-  const altUrl = `${BASE}${ui.otherLangCode}/${screen.id}.html`;
+  const altUrlFor = (l) => `${BASE}${l}/${screen.id}.html`;
   const parts = [];
   parts.push(`<p><a href="${BASE}${lang}/index.html">‹ ${esc(ui.back)}</a></p>`);
   parts.push(
@@ -158,13 +183,13 @@ function screenPage(lang, screen) {
         .map((s, i) => ({ '@type': 'HowToStep', position: i + 1, text: s[lang] })),
     })),
   };
-  return page({ lang, title: screen.title[lang], description: screen.summary[lang], body: parts.join('\n'), canonical, altUrl, jsonLd });
+  return page({ lang, title: screen.title[lang], description: screen.summary[lang], body: parts.join('\n'), canonical, altUrlFor, jsonLd });
 }
 
 function indexPage(lang) {
   const ui = UI[lang];
   const canonical = `${BASE}${lang}/index.html`;
-  const altUrl = `${BASE}${ui.otherLangCode}/index.html`;
+  const altUrlFor = (l) => `${BASE}${l}/index.html`;
   const parts = [];
   parts.push(`<h1>${esc(ui.siteTitle)}</h1><p class="summary">${esc(ui.tagline)}</p>`);
   parts.push(`<input type="search" id="q" placeholder="${esc(ui.search)}" aria-label="${esc(ui.search)}" autocomplete="off">`);
@@ -191,13 +216,19 @@ q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),n=0;lin
     inLanguage: lang,
     url: canonical,
   };
-  return page({ lang, title: ui.allTopics, description: ui.tagline, body: parts.join('\n'), canonical, altUrl, jsonLd });
+  return page({ lang, title: ui.allTopics, description: ui.tagline, body: parts.join('\n'), canonical, altUrlFor, jsonLd });
 }
 
 function redirect(to) {
   return `<!doctype html><html><head><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=${to}"><link rel="canonical" href="${to}"><title>Samaroh help</title></head><body><a href="${to}">${to}</a></body></html>\n`;
 }
 
+for (const lang of guide.languages) {
+  if (!UI[lang]) {
+    console.error(`build-help-site: no UI strings for guide language "${lang}" - add an entry to UI`);
+    process.exit(1);
+  }
+}
 mkdirSync(join(OUT, 'help'), { recursive: true });
 writeFileSync(join(OUT, '.nojekyll'), '');
 writeFileSync(join(OUT, 'index.html'), redirect(`${BASE}${DEFAULT_LANG}/index.html`));
