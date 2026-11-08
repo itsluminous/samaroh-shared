@@ -754,5 +754,37 @@
   "settings.sync.discarded": {
     "value": "बदलाव हटा दिया गया",
     "description": "Snackbar confirmation after a failed sync item was discarded from the Sync status screen."
+  },
+  "settings.reminders.pre_event_title": {
+    "value": "आयोजन शुरू होने से पहले",
+    "description": "Reminder settings: section title for the pre-event reminder (fired a lead time before a booking's start time)."
+  },
+  "settings.reminders.pre_event_toggle": {
+    "value": "शुरू होने के समय से पहले याद दिलाएँ",
+    "description": "Reminder settings: switch row label that turns the pre-event reminder on or off (per device)."
+  },
+  "settings.reminders.pre_event_toggle_desc": {
+    "value": "सिर्फ़ उन बुकिंग के लिए जिनमें शुरू होने का समय भरा है। लगन या तिलक जैसे सूचक दिन भी शामिल हैं।",
+    "description": "Reminder settings: supporting line under the pre-event switch. Bookings without a start time never get this reminder; marker event types do."
+  },
+  "settings.reminders.pre_event_lead_title": {
+    "value": "कितना पहले",
+    "description": "Reminder settings: label above the pre-event lead-time chips (15 min … 3 h, Custom)."
+  },
+  "settings.reminders.pre_event_lead_minutes": {
+    "value": "{count, plural, one {# मिनट पहले} other {# मिनट पहले}}",
+    "description": "Reminder settings: one pre-event lead-time chip in minutes. {count} is the number of minutes before the start time."
+  },
+  "settings.reminders.pre_event_lead_hours": {
+    "value": "{count, plural, one {# घंटा पहले} other {# घंटे पहले}}",
+    "description": "Reminder settings: one pre-event lead-time chip in whole hours. {count} is the number of hours before the start time."
+  },
+  "settings.reminders.pre_event_custom_minutes_label": {
+    "value": "कितने मिनट पहले",
+    "description": "Reminder settings: input label in the custom pre-event lead-time dialog (whole minutes, 1–1440)."
+  },
+  "settings.reminders.pre_event_inexact_hint": {
+    "value": "सटीक अलार्म बंद हैं - यह रिमाइंडर कुछ मिनट देर से आ सकता है। ठीक करने के लिए अनुमतियाँ में ‘अनुमति दें’ दबाएँ।",
+    "description": "Reminder settings: warning line under the pre-event section shown while the pre-event reminder is on but Android 12+ exact alarms are not allowed; the Permissions section below offers the fix."
   }
 }

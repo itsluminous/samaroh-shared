@@ -594,6 +594,13 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/settings.ht
 1. Open Menu, then Settings, then Booking reminders.
 2. Choose when to be reminded about upcoming events and pending payments, and the Reminder sound. Allow notifications if the phone asks.
 
+### Get a reminder 1 hour before an event starts *(Phone app only)*
+
+1. Open Menu, then Settings, then Booking reminders. Under Before the event starts, keep Remind before the start time switched on. It only works for bookings that have a start time; marker days like Lagan or Tilak are included.
+2. Under How long before, pick 15 minutes, 30 minutes, 1 hour (the usual choice), 2 hours or 3 hours - or Custom… to type the minutes yourself.
+3. If the phone asks Remind at the exact minute?, tap Allow and switch on Alarms & reminders for Samaroh. Without it the reminder can arrive a few minutes late - a hint under this section says so until it is allowed.
+4. The reminder shows the event and its start time. Tap it to open that booking's card, swipe it away to dismiss it, or tap Snooze to be reminded again a little later.
+
 ### Check that changes have synced
 
 1. Tap the cloud icon at the top of the screen, or open Menu, then Settings, then Sync status.

@@ -594,6 +594,13 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/settin
 1. Menu, phir Settings, phir Booking reminders kholein.
 2. Chunein ki aane wale events aur baaki payments ke baare mein kab yaad dilaya jaaye, aur Reminder ki aawaz. Phone pooche to notifications allow karein.
 
+### Event ke 1 ghante pehle reminder paayein *(Sirf phone app mein)*
+
+1. Menu, phir Settings, phir Booking reminders kholein. Event shuru hone se pehle ke neeche Start time se pehle yaad dilayein on rakhein. Yeh sirf un bookings par kaam karta hai jinmein start time bhara hai; Lagan ya Tilak jaise marker din bhi shaamil hain.
+2. Kitna pehle ke neeche 15 minute, 30 minute, 1 ghanta (aam taur par yahi), 2 ghante ya 3 ghante chunein - ya minute khud likhne ke liye Custom… tap karein.
+3. Agar phone Sahi minute par yaad dilayein? pooche to Allow karein tap karein aur Samaroh ke liye Alarms & reminders on karein. Iske bina reminder kuch minute late aa sakta hai - allow hone tak is section ke neeche ek hint yahi batata hai.
+4. Reminder mein event aur uska start time dikhta hai. Booking card kholne ke liye us par tap karein, hatane ke liye swipe karein, ya thodi der baad phir yaad dilane ke liye Snooze tap karein.
+
 ### Check karein ki changes sync hue
 
 1. Screen ke upar cloud icon tap karein, ya Menu, phir Settings, phir Sync status kholein.

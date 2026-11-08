@@ -658,5 +658,17 @@
   "booking.card.expenses_total": {
     "value": "Total expenses",
     "description": "Footer line of the \"Expenses history\" section on the booking card: sum of the listed linked expenses (paid − received). Informational only — never subtracted from the booking Due. Masked per expenses.view_amounts."
+  },
+  "booking.reminder.pre_event_starts_at": {
+    "value": "Starts at {time}",
+    "description": "Body of the pre-event reminder (notification and full-screen popup) fired a configurable lead time before a booking's start time. {time} is the localized start time, e.g. 5:30 PM."
+  },
+  "booking.reminder.exact_alarm_title": {
+    "value": "Remind at the exact minute?",
+    "description": "Title of the contextual exact-alarm permission dialog shown when the pre-event reminder is on but Android 12+ exact alarms are not allowed for the app."
+  },
+  "booking.reminder.exact_alarm_body": {
+    "value": "Exact alarms let Samaroh remind you at the right minute before an event starts. Without them the reminder may arrive a few minutes late. Tap Allow to open the system setting.",
+    "description": "Body of the contextual exact-alarm permission dialog; the Allow button deep-links to the system's exact-alarm screen (ACTION_REQUEST_SCHEDULE_EXACT_ALARM). Without the grant the reminder falls back to an inexact alarm."
   }
 }

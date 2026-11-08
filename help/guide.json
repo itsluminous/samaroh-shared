@@ -897,6 +897,18 @@
           ]
         },
         {
+          "id": "pre_event_reminder",
+          "title": { "en": "Get a reminder 1 hour before an event starts", "hi": "आयोजन शुरू होने से 1 घंटा पहले रिमाइंडर पाएँ", "hi-Latn": "Event ke 1 ghante pehle reminder paayein" },
+          "deepLink": "menu/settings/reminders",
+          "platforms": ["android"],
+          "steps": [
+            { "en": "Open Menu, then Settings, then Booking reminders. Under Before the event starts, keep Remind before the start time switched on. It only works for bookings that have a start time; marker days like Lagan or Tilak are included.", "hi": "मेनू, फिर सेटिंग्स, फिर बुकिंग रिमाइंडर खोलें। आयोजन शुरू होने से पहले के नीचे शुरू होने के समय से पहले याद दिलाएँ चालू रखें। यह सिर्फ़ उन बुकिंग पर काम करता है जिनमें शुरू होने का समय भरा है; लगन या तिलक जैसे सूचक दिन भी शामिल हैं।", "hi-Latn": "Menu, phir Settings, phir Booking reminders kholein. Event shuru hone se pehle ke neeche Start time se pehle yaad dilayein on rakhein. Yeh sirf un bookings par kaam karta hai jinmein start time bhara hai; Lagan ya Tilak jaise marker din bhi shaamil hain.", "keys": ["settings.reminders.title", "settings.reminders.pre_event_title", "settings.reminders.pre_event_toggle"] },
+            { "en": "Under How long before, pick 15 minutes, 30 minutes, 1 hour (the usual choice), 2 hours or 3 hours - or Custom… to type the minutes yourself.", "hi": "कितना पहले के नीचे 15 मिनट, 30 मिनट, 1 घंटा (आम तौर पर यही), 2 घंटे या 3 घंटे चुनें - या मिनट खुद लिखने के लिए अपनी पसंद… दबाएँ।", "hi-Latn": "Kitna pehle ke neeche 15 minute, 30 minute, 1 ghanta (aam taur par yahi), 2 ghante ya 3 ghante chunein - ya minute khud likhne ke liye Custom… tap karein.", "keys": ["settings.reminders.pre_event_lead_title", "settings.reminders.pre_event_lead_minutes", "settings.reminders.pre_event_lead_hours", "settings.reminders.custom"] },
+            { "en": "If the phone asks Remind at the exact minute?, tap Allow and switch on Alarms & reminders for Samaroh. Without it the reminder can arrive a few minutes late - a hint under this section says so until it is allowed.", "hi": "अगर फ़ोन सही मिनट पर याद दिलाएँ? पूछे तो अनुमति दें दबाएँ और समारोह के लिए अलार्म और रिमाइंडर चालू करें। इसके बिना रिमाइंडर कुछ मिनट देर से आ सकता है - अनुमति मिलने तक इस हिस्से के नीचे एक संकेत यही बताता है।", "hi-Latn": "Agar phone Sahi minute par yaad dilayein? pooche to Allow karein tap karein aur Samaroh ke liye Alarms & reminders on karein. Iske bina reminder kuch minute late aa sakta hai - allow hone tak is section ke neeche ek hint yahi batata hai.", "keys": ["booking.reminder.exact_alarm_title", "settings.reminders.permission_fix"] },
+            { "en": "The reminder shows the event and its start time. Tap it to open that booking's card, swipe it away to dismiss it, or tap Snooze to be reminded again a little later.", "hi": "रिमाइंडर में आयोजन और उसका शुरू होने का समय दिखता है। बुकिंग कार्ड खोलने के लिए उसे दबाएँ, हटाने के लिए खिसकाएँ, या थोड़ी देर बाद फिर याद दिलाने के लिए स्नूज़ दबाएँ।", "hi-Latn": "Reminder mein event aur uska start time dikhta hai. Booking card kholne ke liye us par tap karein, hatane ke liye swipe karein, ya thodi der baad phir yaad dilane ke liye Snooze tap karein.", "keys": ["booking.reminder.pre_event_starts_at", "booking.reminder.snooze"] }
+          ]
+        },
+        {
           "id": "sync_status",
           "title": { "en": "Check that changes have synced", "hi": "देखें कि बदलाव सिंक हुए या नहीं", "hi-Latn": "Check karein ki changes sync hue" },
           "deepLink": "menu/settings/sync",

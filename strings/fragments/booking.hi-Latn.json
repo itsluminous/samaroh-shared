@@ -658,5 +658,17 @@
   "booking.card.expenses_total": {
     "value": "Total kharcha",
     "description": "Footer line of the \"Expenses history\" section on the booking card: sum of the listed linked expenses (paid − received). Informational only — never subtracted from the booking Due. Masked per expenses.view_amounts."
+  },
+  "booking.reminder.pre_event_starts_at": {
+    "value": "{time} baje shuru hoga",
+    "description": "Body of the pre-event reminder (notification and full-screen popup) fired a configurable lead time before a booking's start time. {time} is the localized start time, e.g. 5:30 PM."
+  },
+  "booking.reminder.exact_alarm_title": {
+    "value": "Sahi minute par yaad dilayein?",
+    "description": "Title of the contextual exact-alarm permission dialog shown when the pre-event reminder is on but Android 12+ exact alarms are not allowed for the app."
+  },
+  "booking.reminder.exact_alarm_body": {
+    "value": "Exact alarms se Samaroh event shuru hone se pehle bilkul sahi minute par yaad dila paata hai. Inke bina reminder kuch minute late aa sakta hai. System setting kholne ke liye Allow karein tap karein.",
+    "description": "Body of the contextual exact-alarm permission dialog; the Allow button deep-links to the system's exact-alarm screen (ACTION_REQUEST_SCHEDULE_EXACT_ALARM). Without the grant the reminder falls back to an inexact alarm."
   }
 }
