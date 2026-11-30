@@ -5,7 +5,7 @@
   },
   "files.nav.more_section": {
     "value": "और",
-    "description": "Section header at the top of the Menu tab listing modules that did not fit the bottom bar (bar cap = 4 modules + Menu). Shown only when at least one module overflowed."
+    "description": "Section header at the top of the Menu listing modules that are not in the bottom bar/rail: modules past the bar cap (5), or the sole module when the member can view exactly one (then there is no bar or rail, docs/files-tab-design.md D15). Shown only when that list is non-empty."
   },
   "files.home.title": {
     "value": "फ़ाइलें",

@@ -10,7 +10,7 @@ I use the Samaroh app (Android app and web app) to run my hall/venue business: b
 
 ---
 
-Samaroh basics: the bottom bar has Booking, Expenses, Inventory, Notes and Files. The Menu (Settings, Reports, Members, About) opens from the three-dots button at the top right. On the phone many buttons are icons - pressing and holding an icon shows its name.
+Samaroh basics: the bottom bar has Booking, Expenses, Inventory, Notes and Files (no bar when a member can use only one section). The Menu (Settings, Reports, Members, About) opens from the three-dots button at the top right. On the phone many buttons are icons - pressing and holding an icon shows its name.
 
 ---
 

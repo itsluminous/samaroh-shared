@@ -29,7 +29,7 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/index.
 
 ## App mein ghoomna-phirna
 
-Neeche ki bar mein main sections hain: Booking, Kharche, Inventory, Notes aur Files. Menu (settings, reports, members) upar right ke teen-dot button se khulta hai. Doosre business par jaane ke liye upar left mein business ka naam tap karein. Phone par bahut se buttons sirf icon hain - kisi bhi icon ko dabakar rakhein, uska naam dikh jaata hai.
+Neeche ki bar mein main sections hain: Booking, Kharche, Inventory, Notes aur Files (sirf ek section ki permission ho to bar nahin dikhti). Menu (settings, reports, members) upar right ke teen-dot button se khulta hai. Doosre business par jaane ke liye upar left mein business ka naam tap karein. Phone par bahut se buttons sirf icon hain - kisi bhi icon ko dabakar rakhein, uska naam dikh jaata hai.
 
 Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/app_shell.html
 
@@ -38,6 +38,8 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/app_sh
 1. Screen ke neeche ki bar dekhein.
 2. Calendar ke liye Booking, paise ke ledger ke liye Kharche, stock ke liye Inventory, notes ke liye Notes, ya documents ke liye Files tap karein.
 3. Sirf woh sections dikhte hain jinki permission aapke paas hai. Koi section na dikhe to owner se poochein.
+4. Agar aap sirf ek hi section use kar sakte hain, to bar dikhti hi nahin: app seedha usi section par khulta hai, aur Menu ab bhi upar right ka teen-dot button hai.
+5. Web par, tab Menu mein sabse upar Aur ke neeche aapka section dikhta hai - wapas jaane ke liye us par tap karein. *(web)*
 
 ### Menu kholein (settings, reports, members)
 

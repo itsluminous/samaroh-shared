@@ -29,7 +29,7 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/index.html
 
 ## Getting around the app
 
-The bottom bar has the main sections: Booking, Expenses, Inventory, Notes and Files. The Menu (settings, reports, members) opens from the three-dots button at the top right. Tap the business name at the top left to switch to another business. On the phone, many buttons are only icons - press and hold any icon and its name pops up.
+The bottom bar has the main sections: Booking, Expenses, Inventory, Notes and Files (with access to only one section there is no bar). The Menu (settings, reports, members) opens from the three-dots button at the top right. Tap the business name at the top left to switch to another business. On the phone, many buttons are only icons - press and hold any icon and its name pops up.
 
 Online version: https://itsluminous.github.io/samaroh-shared/help/en/app_shell.html
 
@@ -38,6 +38,8 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/app_shell.h
 1. Look at the bar at the bottom of the screen.
 2. Tap Booking for the calendar, Expenses for the money ledger, Inventory for stock, Notes for notes, or Files for documents.
 3. Only the sections you have permission for appear. If one is missing, ask the owner.
+4. If you can use only one section, there is no bar at all: the app opens straight on that section, and the Menu is still the three-dots button at the top right.
+5. On the web, the Menu then shows your section under More at the top - tap it to go back. *(web)*
 
 ### Open the Menu (settings, reports, members)
 

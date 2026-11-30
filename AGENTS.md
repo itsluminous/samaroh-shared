@@ -60,7 +60,8 @@ generators, and applies `supabase/migrations/` + `seed.sql` to a scratch Postgre
   the app repos' catalog-usage audits.
 - **App-shell nav model is a cross-platform contract**: `docs/files-tab-design.md` D15 /
   §6 "Navigation" (revised 2026-09-29) — bottom bar = the member's visible modules only
-  (Booking, Expenses, Inventory, Notes, Files; cap 5), the Menu opens from a title-bar
+  (Booking, Expenses, Inventory, Notes, Files; cap 5) and no bar/rail at all with fewer than
+  two (amended 2026-11-30), the Menu opens from a title-bar
   kebab placed right of the sync indicator (`common.nav.menu`), sign-out lives only on the
   Menu identity row. Change it there first; both app repos then follow with an ADR.
 - **Presentation rules shared by both apps** (e.g. metadata lines = small + monospace +

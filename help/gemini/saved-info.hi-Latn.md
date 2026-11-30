@@ -10,7 +10,7 @@ Main Samaroh app (Android app aur web app) se apna hall/venue business chalata h
 
 ---
 
-Samaroh basics: neeche ki bar mein Booking, Kharche, Inventory, Notes aur Files hain. Menu (Settings, Reports, Members, About) upar right ke teen-dot button se khulta hai. Phone par bahut se buttons icon hain - icon ko dabakar rakhne se uska naam dikhta hai.
+Samaroh basics: neeche ki bar mein Booking, Kharche, Inventory, Notes aur Files hain (sirf ek section ki permission ho to bar nahin dikhti). Menu (Settings, Reports, Members, About) upar right ke teen-dot button se khulta hai. Phone par bahut se buttons icon hain - icon ko dabakar rakhne se uska naam dikhta hai.
 
 ---
 
