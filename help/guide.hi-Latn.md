@@ -69,8 +69,9 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/app_sh
 
 1. Upar left mein business ka naam tap karein. Business badlein list khulti hai.
 2. List mein woh saare business hain jinke aap owner hain ya jinmein aap member hain. Jo abhi khula hai us par Current likha hota hai.
-3. Jo business chahiye us par tap karein. App use khol deta hai, aur bookings, kharche aur stock ab usi business ke dikhte hain.
-4. Doosre business ke jo changes abhi sync hone baaki hain, woh bane rehte hain. Internet hone par woh apne aap upload ho jaate hain.
+3. Jo invitations aapne abhi accept nahi kiye, woh Naya business banayein ke upar Invitations mein dikhte hain. Woh business apne account mein jodkar kholne ke liye Accept karke join karein tap karein. *(web)*
+4. Jo business chahiye us par tap karein. App use khol deta hai, aur bookings, kharche aur stock ab usi business ke dikhte hain.
+5. Doosre business ke jo changes abhi sync hone baaki hain, woh bane rehte hain. Internet hone par woh apne aap upload ho jaate hain.
 
 ### Ek aur business banayein
 
@@ -697,6 +698,7 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/sign_i
 ### Sign in ke baad business chunein
 
 1. Agar aapke account mein do ya zyada aise business hain jinhe aap khol sakte hain, to sign in ke baad Business chunein dikhta hai.
-2. Jo business abhi kholna hai us par tap karein.
-3. Iski jagah naya shuru karna ho to list ke aakhir mein Naya business banayein tap karein.
-4. Agli baar app wahi business kholta hai jo aapne aakhri baar use kiya tha. Doosra kholna ho to upar left mein business ka naam tap karein.
+2. Agar kisi ne aapko doosre business mein invite kiya hai, to sign in ke baad pehle Aapke invitations dikhta hai. Use jodne ke liye Accept karke join karein tap karein, ya aage badhne ke liye Abhi nahi tap karein; invitation Business badlein mein bana rehta hai. *(web)*
+3. Jo business abhi kholna hai us par tap karein.
+4. Iski jagah naya shuru karna ho to list ke aakhir mein Naya business banayein tap karein.
+5. Agli baar app wahi business kholta hai jo aapne aakhri baar use kiya tha. Doosra kholna ho to upar left mein business ka naam tap karein.

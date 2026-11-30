@@ -50,5 +50,17 @@
   "business.switcher.unavailable": {
     "value": "यह व्यवसाय अब इस डिवाइस पर नहीं खुल सकता।",
     "description": "Short message (snackbar) when the business picked in the business switcher, or the one just created from it, cannot be opened: the account can no longer use it on this device (membership revoked or pending, or the business was removed). Nothing changed; the business open before stays open."
+  },
+  "business.invites.title": {
+    "value": "निमंत्रण",
+    "description": "Section header listing invitations to other businesses that this account has not accepted yet: in the business switcher (between the businesses and Create new business) and on Choose a business. Each row shows the business name, onboarding.join.invited_as and the onboarding.join.accept button."
+  },
+  "business.invites.sign_in_subtitle": {
+    "value": "स्वीकार करें और वह व्यवसाय आपके खाते में जुड़ जाएगा। आप बाद में ऊपर व्यवसाय के नाम से भी स्वीकार कर सकते हैं।",
+    "description": "Helper text under onboarding.join.title on the step shown right after sign-in when an account that already has a business also has pending invitations."
+  },
+  "business.invites.not_now": {
+    "value": "अभी नहीं",
+    "description": "Button on the after-sign-in invitations step (account already has a business): skip accepting and continue to the app. The invitations stay pending and remain in the business switcher."
   }
 }

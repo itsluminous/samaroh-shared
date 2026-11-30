@@ -69,8 +69,9 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/app_shell.h
 
 1. At the top left, tap the business name. The Switch business list opens.
 2. The list shows every business your account owns or has joined. The one open now is marked Current.
-3. Tap the business you want. The app opens it, and bookings, expenses and stock now show for that business.
-4. Changes in the other business that are still waiting to sync are kept. They upload on their own when you are online.
+3. Invitations you have not accepted yet are listed under Invitations, above Create new business. Tap Accept & join to add that business to your account and open it. *(web)*
+4. Tap the business you want. The app opens it, and bookings, expenses and stock now show for that business.
+5. Changes in the other business that are still waiting to sync are kept. They upload on their own when you are online.
 
 ### Create another business
 
@@ -697,6 +698,7 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/sign_in.htm
 ### Choose a business after signing in
 
 1. If your account has two or more businesses you can open, Choose a business appears after you sign in.
-2. Tap the business you want to open now.
-3. To start a new one instead, tap Create new business at the end of the list.
-4. Next time, the app opens the business you used last. To open a different one, tap the business name at the top left.
+2. If someone invited you to another business, Your invitations appears first after you sign in. Tap Accept & join to add it, or Not now to go on; the invitation stays in Switch business. *(web)*
+3. Tap the business you want to open now.
+4. To start a new one instead, tap Create new business at the end of the list.
+5. Next time, the app opens the business you used last. To open a different one, tap the business name at the top left.
