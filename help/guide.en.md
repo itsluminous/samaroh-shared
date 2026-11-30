@@ -39,7 +39,8 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/app_shell.h
 2. Tap Booking for the calendar, Expenses for the money ledger, Inventory for stock, Notes for notes, or Files for documents.
 3. Only the sections you have permission for appear. If one is missing, ask the owner.
 4. If you can use only one section, there is no bar at all: the app opens straight on that section, and the Menu is still the three-dots button at the top right.
-5. On the web, the Menu then shows your section under More at the top - tap it to go back. *(web)*
+5. On the web, the Menu then shows your section at the top, under the heading More - tap it to go back. *(web)*
+6. On the phone, tap the back arrow (Close) at the top left of the Menu to go back to your section. *(phone)*
 
 ### Open the Menu (settings, reports, members)
 

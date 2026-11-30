@@ -39,7 +39,8 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/app_sh
 2. Calendar ke liye Booking, paise ke ledger ke liye Kharche, stock ke liye Inventory, notes ke liye Notes, ya documents ke liye Files tap karein.
 3. Sirf woh sections dikhte hain jinki permission aapke paas hai. Koi section na dikhe to owner se poochein.
 4. Agar aap sirf ek hi section use kar sakte hain, to bar dikhti hi nahin: app seedha usi section par khulta hai, aur Menu ab bhi upar right ka teen-dot button hai.
-5. Web par, tab Menu mein sabse upar Aur ke neeche aapka section dikhta hai - wapas jaane ke liye us par tap karein. *(web)*
+5. Web par, tab Menu mein sabse upar ‘Aur’ heading ke neeche aapka section dikhta hai - wapas jaane ke liye us par tap karein. *(web)*
+6. Phone par, apne section par wapas jaane ke liye Menu mein upar left ka back arrow (Band karein) tap karein. *(phone)*
 
 ### Menu kholein (settings, reports, members)
 
