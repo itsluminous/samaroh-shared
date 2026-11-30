@@ -42,5 +42,13 @@
   "business.list.load_error": {
     "value": "Couldn't load your businesses. Check your connection and try again.",
     "description": "Error shown on the first-sign-in business list and in the business switcher when the list of the account's businesses could not be loaded. Shown with a retry button (common.action.retry)."
+  },
+  "business.booking_edit_refused": {
+    "value": "This booking can't be saved because its business is no longer open to you on this device.",
+    "description": "Shown on the booking edit form when Save is refused because the booking's own business is not one the account can use on this device (membership revoked or pending, or the business was removed), so the edit is never saved into a different business."
+  },
+  "business.switcher.unavailable": {
+    "value": "That business can't be opened on this device any more.",
+    "description": "Short message (snackbar) when the business picked in the business switcher, or the one just created from it, cannot be opened: the account can no longer use it on this device (membership revoked or pending, or the business was removed). Nothing changed; the business open before stays open."
   }
 }

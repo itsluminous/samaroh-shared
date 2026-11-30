@@ -42,5 +42,13 @@
   "business.list.load_error": {
     "value": "आपके व्यवसाय लोड नहीं हो सके। अपना कनेक्शन जाँचें और फिर से कोशिश करें।",
     "description": "Error shown on the first-sign-in business list and in the business switcher when the list of the account's businesses could not be loaded. Shown with a retry button (common.action.retry)."
+  },
+  "business.booking_edit_refused": {
+    "value": "यह बुकिंग सेव नहीं हो सकती, क्योंकि इसका व्यवसाय अब इस डिवाइस पर आपके लिए खुला नहीं है।",
+    "description": "Shown on the booking edit form when Save is refused because the booking's own business is not one the account can use on this device (membership revoked or pending, or the business was removed), so the edit is never saved into a different business."
+  },
+  "business.switcher.unavailable": {
+    "value": "यह व्यवसाय अब इस डिवाइस पर नहीं खुल सकता।",
+    "description": "Short message (snackbar) when the business picked in the business switcher, or the one just created from it, cannot be opened: the account can no longer use it on this device (membership revoked or pending, or the business was removed). Nothing changed; the business open before stays open."
   }
 }
