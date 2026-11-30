@@ -1,0 +1,46 @@
+{
+  "business.switcher.open": {
+    "value": "{business}, व्यवसाय बदलें",
+    "description": "Accessibility name (Android contentDescription / web aria-label) of the business-name button in the top bar that opens the business switcher. {business} = the current business name, spoken first so the visible text stays part of the name."
+  },
+  "business.switcher.title": {
+    "value": "व्यवसाय बदलें",
+    "description": "Title of the business switcher (Android bottom sheet, web dialog / phone-width drawer) opened by tapping the business name in the top bar."
+  },
+  "business.switcher.current": {
+    "value": "अभी खुला",
+    "description": "Marker for the business that is open now, in the switcher list (a visual badge). Do not also read it as the row's accessibility state when the row's second line already shows business.switcher.role_current, or it is announced twice; expose the state natively instead (Android selected semantics, web aria-current)."
+  },
+  "business.switcher.role_current": {
+    "value": "{role} · अभी खुला",
+    "description": "Visible second line of the current business's row in the switcher. {role} = the row's role label (menu.members.owner_badge or business.role.member); the rest marks it as the business open now (same word as business.switcher.current). Other rows show the role label alone."
+  },
+  "business.switcher.create": {
+    "value": "नया व्यवसाय बनाएँ",
+    "description": "Last row of the business switcher (pinned footer, always last) and of the first-sign-in business list; opens the create-business form. Also the top-bar title of the create-business page reached from the switcher."
+  },
+  "business.switcher.create_needs_account": {
+    "value": "दूसरा व्यवसाय बनाने के लिए साइन इन करें।",
+    "description": "Shown when someone using the app without an account (web guest mode, or any other account-less mode) taps Create new business: a new business needs an account, so this asks them to sign in first."
+  },
+  "business.switcher.switched": {
+    "value": "अब {business} खुला है",
+    "description": "Short confirmation (snackbar / toast) after switching to another business. {business} = the business name now open."
+  },
+  "business.role.member": {
+    "value": "सदस्य",
+    "description": "Second line of a row in the business switcher and the first-sign-in business list: the account is a member of this business, not its owner (owners use menu.members.owner_badge)."
+  },
+  "business.picker.title": {
+    "value": "व्यवसाय चुनें",
+    "description": "Title of the page shown right after sign-in when the account has two or more businesses, asking which one to open."
+  },
+  "business.picker.subtitle": {
+    "value": "ऊपर व्यवसाय का नाम दबाकर आप कभी भी व्यवसाय बदल सकते हैं।",
+    "description": "Helper text under business.picker.title on the first-sign-in page: the choice can be changed later from the business name in the top bar."
+  },
+  "business.list.load_error": {
+    "value": "आपके व्यवसाय लोड नहीं हो सके। अपना कनेक्शन जाँचें और फिर से कोशिश करें।",
+    "description": "Error shown on the first-sign-in business list and in the business switcher when the list of the account's businesses could not be loaded. Shown with a retry button (common.action.retry)."
+  }
+}

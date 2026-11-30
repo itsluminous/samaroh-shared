@@ -29,7 +29,7 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/index.
 
 ## App mein ghoomna-phirna
 
-Neeche ki bar mein main sections hain: Booking, Kharche, Inventory, Notes aur Files. Menu (settings, reports, members) upar right ke teen-dot button se khulta hai. Phone par bahut se buttons sirf icon hain - kisi bhi icon ko dabakar rakhein, uska naam dikh jaata hai.
+Neeche ki bar mein main sections hain: Booking, Kharche, Inventory, Notes aur Files. Menu (settings, reports, members) upar right ke teen-dot button se khulta hai. Doosre business par jaane ke liye upar left mein business ka naam tap karein. Phone par bahut se buttons sirf icon hain - kisi bhi icon ko dabakar rakhein, uska naam dikh jaata hai.
 
 Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/app_shell.html
 
@@ -60,6 +60,21 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/app_sh
 
 1. Bina internet bhi aap bookings, payments aur kharche add karte reh sakte hain. Ek banner dikhta hai: Offline - changes baad mein sync honge.
 2. Internet wapas aane par sab apne aap upload ho jaata hai. Check karne ke liye Menu, phir Settings, phir Sync status kholein.
+
+### Doosre business par jaayein
+
+1. Upar left mein business ka naam tap karein. Business badlein list khulti hai.
+2. List mein woh saare business hain jinke aap owner hain ya jinmein aap member hain. Jo abhi khula hai us par Current likha hota hai.
+3. Jo business chahiye us par tap karein. App use khol deta hai, aur bookings, kharche aur stock ab usi business ke dikhte hain.
+4. Doosre business ke jo changes abhi sync hone baaki hain, woh bane rehte hain. Internet hone par woh apne aap upload ho jaate hain.
+
+### Ek aur business banayein
+
+1. Business badlein kholne ke liye upar left mein business ka naam tap karein.
+2. Naya business banayein tap karein. Yeh hamesha list ki aakhri row hoti hai.
+3. Guest mode mein pehle sign in karne ko kaha jaata hai, kyunki naye business ke liye account chahiye. *(web)*
+4. Business ka naam aur Owner ka naam bharein, phir Business banayein tap karein.
+5. Naya business khul jaata hai aur aap uske owner hain. Aapke baaki business Business badlein list mein bane rehte hain.
 
 <a id="booking_calendar"></a>
 
@@ -674,3 +689,10 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/sign_i
 1. USI email se sign in karein jise owner ne invite kiya hai.
 2. Aap kaise shuru karna chahte hain? par Business join karein tap karein, phir invitation ke bagal Accept karke join karein.
 3. Invitation nahi dikh raha? Owner se Members mein apna email add karwayein, phir Phir se check karein tap karein.
+
+### Sign in ke baad business chunein
+
+1. Agar aapke account mein do ya zyada aise business hain jinhe aap khol sakte hain, to sign in ke baad Business chunein dikhta hai.
+2. Jo business abhi kholna hai us par tap karein.
+3. Iski jagah naya shuru karna ho to list ke aakhir mein Naya business banayein tap karein.
+4. Agli baar app wahi business kholta hai jo aapne aakhri baar use kiya tha. Doosra kholna ho to upar left mein business ka naam tap karein.

@@ -29,7 +29,7 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/index.html
 
 ## Getting around the app
 
-The bottom bar has the main sections: Booking, Expenses, Inventory, Notes and Files. The Menu (settings, reports, members) opens from the three-dots button at the top right. On the phone, many buttons are only icons - press and hold any icon and its name pops up.
+The bottom bar has the main sections: Booking, Expenses, Inventory, Notes and Files. The Menu (settings, reports, members) opens from the three-dots button at the top right. Tap the business name at the top left to switch to another business. On the phone, many buttons are only icons - press and hold any icon and its name pops up.
 
 Online version: https://itsluminous.github.io/samaroh-shared/help/en/app_shell.html
 
@@ -60,6 +60,21 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/app_shell.h
 
 1. You can keep adding bookings, payments and expenses without internet. A banner says Offline - changes will sync.
 2. When internet returns, everything uploads on its own. To check, open Menu, then Settings, then Sync status.
+
+### Switch to another business
+
+1. At the top left, tap the business name. The Switch business list opens.
+2. The list shows every business your account owns or has joined. The one open now is marked Current.
+3. Tap the business you want. The app opens it, and bookings, expenses and stock now show for that business.
+4. Changes in the other business that are still waiting to sync are kept. They upload on their own when you are online.
+
+### Create another business
+
+1. At the top left, tap the business name to open Switch business.
+2. Tap Create new business. It is always the last row of the list.
+3. In guest mode you are asked to sign in first, because a new business needs an account. *(web)*
+4. Fill in Business name and Owner name, then tap Create business.
+5. The new business opens and you are its owner. Your other businesses stay in the Switch business list.
 
 <a id="booking_calendar"></a>
 
@@ -674,3 +689,10 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/sign_in.htm
 1. Sign in with the SAME email the owner invited.
 2. On How would you like to start? tap Join a business, then Accept & join next to the invitation.
 3. No invitation shown? Ask the owner to add your email under Members, then tap Check again.
+
+### Choose a business after signing in
+
+1. If your account has two or more businesses you can open, Choose a business appears after you sign in.
+2. Tap the business you want to open now.
+3. To start a new one instead, tap Create new business at the end of the list.
+4. Next time, the app opens the business you used last. To open a different one, tap the business name at the top left.

@@ -74,6 +74,7 @@ Module namespaces and their owners:
 | `common.*` | shared vocabulary (actions, states, nav) - integrator-owned |
 | `app.*` | app shell (placeholders, top-level chrome) |
 | `booking.*`, `expenses.*`, `inventory.*`, `notes.*`, `files.*` | the respective feature |
+| `business.*` | multi-business: the top-bar business switcher, the first-sign-in business picker and their role labels (lives in `fragments/business`) |
 | `onboarding.*`, `auth.*`, `sync.*`, `invoice.*`, `menu.*`, `settings.*`, `reports.*` | the respective feature/core module |
 | `guest.*` | web guest mode (lives in `fragments/web-auth`) |
 
@@ -102,6 +103,7 @@ owns exactly **one fragment namespace file pair** under `strings/fragments/`:
 ```
 # every pair below also has a third file, <namespace>.hi-Latn.json (Hinglish)
 fragments/booking.en.json       fragments/booking.hi.json      # bookings (incl. calendar a11y)
+fragments/business.en.json      fragments/business.hi.json     # multi-business switcher + first-sign-in picker
 fragments/designsystem.en.json  fragments/designsystem.hi.json # shared UI components (viewer, cropper)
 fragments/expenses.en.json      fragments/expenses.hi.json     # expenses
 fragments/files.en.json         fragments/files.hi.json        # files (Drive-indexed file storage, share-sheet chooser)
