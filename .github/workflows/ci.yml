@@ -61,3 +61,10 @@ jobs:
         run: |
           supabase db start
           supabase db reset --local
+      - name: Run SQL tests against the scratch database
+        working-directory: supabase
+        run: |
+          shopt -s nullglob
+          for f in tests/*.sql; do
+            psql "postgresql://postgres:postgres@127.0.0.1:54322/postgres" -v ON_ERROR_STOP=1 -f "$f"
+          done
