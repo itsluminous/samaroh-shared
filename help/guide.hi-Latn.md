@@ -29,7 +29,7 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/index.
 
 ## App mein ghoomna-phirna
 
-Neeche ki bar mein main sections hain: Booking, Kharche, Inventory, Notes aur Files (sirf ek section ki permission ho to bar nahin dikhti). Menu (settings, reports, members) upar right ke teen-dot button se khulta hai. Doosre business par jaane ke liye upar left mein business ka naam tap karein. Phone par bahut se buttons sirf icon hain - kisi bhi icon ko dabakar rakhein, uska naam dikh jaata hai.
+Neeche ki bar mein main sections hain: Booking, Kharche, Inventory, Notes aur Files (sirf ek section ki permission ho to bar nahin dikhti). Menu (settings, reports, members, help) upar right ke teen-dot button se khulta hai. Doosre business par jaane ke liye upar left mein business ka naam tap karein. Phone par bahut se buttons sirf icon hain - kisi bhi icon ko dabakar rakhein, uska naam dikh jaata hai.
 
 Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/app_shell.html
 
@@ -42,10 +42,10 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/app_sh
 5. Web par, tab Menu mein sabse upar ‘Aur’ heading ke neeche aapka section dikhta hai - wapas jaane ke liye us par tap karein. *(web)*
 6. Phone par, apne section par wapas jaane ke liye Menu mein upar left ka back arrow (Band karein) tap karein. *(phone)*
 
-### Menu kholein (settings, reports, members)
+### Menu kholein (settings, reports, members, help)
 
 1. Screen ke upar right mein, cloud sync icon ke bagal mein, Menu naam ka teen-dot button tap karein.
-2. Menu mein Settings, Reports, Members aur About hain.
+2. Menu mein Settings, Reports, Members, Help aur About hain.
 
 ### Pata karein ki koi icon button kya karta hai *(Sirf phone app mein)*
 
@@ -54,10 +54,11 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/app_sh
 
 ### Jis screen par hain uski help lein
 
-1. Upar right mein, teen-dot button ke bagal mein, Is screen ki help naam ka question-mark icon tap karein.
-2. Guide isi screen ke section par khulta hai. Steps dekhne ke liye kisi kaam par tap karein.
-3. Kisi kaam ke neeche Mujhe dikhayein tap karein, app aapko us screen par le jaata hai jahan se woh kaam shuru hota hai.
-4. Poora guide aap kabhi bhi Menu, phir Help se khol sakte hain, aur Help mein search karein box se usmein search kar sakte hain.
+1. Screen ke upar right mein, cloud sync icon ke bagal mein, Menu naam ka teen-dot button tap karein.
+2. Computer par, jahan sections ki list left mein ho, iske bajaye us list ki aakhri row Menu par tap karein. *(web)*
+3. Help par tap karein. Guide usi screen ke section par khulta hai jis par aap the. Steps dekhne ke liye kisi kaam par tap karein.
+4. Kisi kaam ke neeche Mujhe dikhayein tap karein, app aapko us screen par le jaata hai jahan se woh kaam shuru hota hai.
+5. Agar Menu kisi doosri screen se nahin khola gaya, to Help guide ki shuruaat se khulta hai. Usmein kabhi bhi Help mein search karein box se search karein.
 
 ### Bina internet kaam karein
 

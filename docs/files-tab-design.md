@@ -239,9 +239,19 @@ member's visible modules in order — Booking, Expenses, Inventory, Notes, Files
 nothing else; Files sits in the slot the Menu used to occupy. Title bar, left → right:
 business name, sync indicator, **Menu kebab** (`MoreVert`, label `common.nav.menu`). The
 kebab opens the existing Menu screen (search, identity row, Settings, Reports, Members
-[owner], About). Android pushes the Menu graph over the current tab (back arrow on the Menu
+[owner], Help, About). **Help lives in the Menu (amended 2026-11-30, owner: "move the help
+icon to be inside three dot menu"):** no title-bar help button on either platform; the Menu's
+Help row opens the guide at the section of the screen the Menu was opened from (Android: the
+screen `CurrentScreenTracker` reported when the kebab was tapped; web: the kebab / rail Menu
+link carries `?from=<screenId>` and the Help row turns it into `/menu/help?hl=<screenId>`),
+and at the top of the guide when there is none. One platform difference: inside the Menu,
+Android hides the kebab and keeps the kebab's screen for the whole Menu visit; a web Menu
+subpage (no back arrow to the Menu home) reports itself (`/menu/settings` → `settings`). `<link rel="help">` (web) and the Android
+assistant context are unchanged. Android pushes the Menu graph over the current tab (back arrow on the Menu
 home, kebab hidden while inside the Menu, no bar tab highlighted, bar tap pops back); web
-links to `/menu` (kebab tinted + `aria-current` there, bottom bar nothing selected).
+links to `/menu` (`/menu?from=<screenId>` since the 2026-11-30 Help amendment; on the Menu
+home itself the link stays `/menu` and a plain click does not navigate; kebab tinted +
+`aria-current` there, bottom bar nothing selected).
 A member with no viewable module gets no bar and lands on the Menu (Android
 `NavPermissions.startDestination`, web `firstVisibleSection` → `/menu`). Web desktop (md+):
 left rail with every visible module + Menu last; no kebab. **Single module (amended

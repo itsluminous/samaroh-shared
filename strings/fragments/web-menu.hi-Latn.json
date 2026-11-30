@@ -125,7 +125,7 @@
   },
   "menu.help.for_this_screen": {
     "value": "Is screen ki help",
-    "description": "Title bar (web): accessible name / tooltip of the ? icon that opens the Help page scrolled to the current screen's section."
+    "description": "UNUSED since 2026-11-30 (help moved into the Menu: the Menu's Help row opens the section of the screen the Menu was opened from; no title-bar help icon on either app). Kept for catalog stability; do not render."
   },
   "menu.help.open_online": {
     "value": "Online guide kholein",

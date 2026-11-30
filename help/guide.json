@@ -11,9 +11,9 @@
       "id": "app_shell",
       "title": { "en": "Getting around the app", "hi": "ऐप में इधर-उधर जाना", "hi-Latn": "App mein ghoomna-phirna" },
       "summary": {
-        "en": "The bottom bar has the main sections: Booking, Expenses, Inventory, Notes and Files (with access to only one section there is no bar). The Menu (settings, reports, members) opens from the three-dots button at the top right. Tap the business name at the top left to switch to another business. On the phone, many buttons are only icons - press and hold any icon and its name pops up.",
-        "hi": "नीचे की पट्टी में मुख्य भाग हैं: बुकिंग, खर्च, सामान, नोट्स और फ़ाइलें (सिर्फ़ एक भाग की अनुमति हो तो पट्टी नहीं दिखती)। मेनू (सेटिंग्स, रिपोर्ट, सदस्य) ऊपर दाईं ओर तीन बिंदु वाले बटन से खुलता है। दूसरे व्यवसाय पर जाने के लिए ऊपर बाईं ओर व्यवसाय का नाम दबाएँ। फ़ोन पर कई बटन सिर्फ़ चिह्न हैं - किसी भी चिह्न को दबाकर रखें, उसका नाम दिख जाएगा।",
-        "hi-Latn": "Neeche ki bar mein main sections hain: Booking, Kharche, Inventory, Notes aur Files (sirf ek section ki permission ho to bar nahin dikhti). Menu (settings, reports, members) upar right ke teen-dot button se khulta hai. Doosre business par jaane ke liye upar left mein business ka naam tap karein. Phone par bahut se buttons sirf icon hain - kisi bhi icon ko dabakar rakhein, uska naam dikh jaata hai."
+        "en": "The bottom bar has the main sections: Booking, Expenses, Inventory, Notes and Files (with access to only one section there is no bar). The Menu (settings, reports, members, help) opens from the three-dots button at the top right. Tap the business name at the top left to switch to another business. On the phone, many buttons are only icons - press and hold any icon and its name pops up.",
+        "hi": "नीचे की पट्टी में मुख्य भाग हैं: बुकिंग, खर्च, सामान, नोट्स और फ़ाइलें (सिर्फ़ एक भाग की अनुमति हो तो पट्टी नहीं दिखती)। मेनू (सेटिंग्स, रिपोर्ट, सदस्य, मदद) ऊपर दाईं ओर तीन बिंदु वाले बटन से खुलता है। दूसरे व्यवसाय पर जाने के लिए ऊपर बाईं ओर व्यवसाय का नाम दबाएँ। फ़ोन पर कई बटन सिर्फ़ चिह्न हैं - किसी भी चिह्न को दबाकर रखें, उसका नाम दिख जाएगा।",
+        "hi-Latn": "Neeche ki bar mein main sections hain: Booking, Kharche, Inventory, Notes aur Files (sirf ek section ki permission ho to bar nahin dikhti). Menu (settings, reports, members, help) upar right ke teen-dot button se khulta hai. Doosre business par jaane ke liye upar left mein business ka naam tap karein. Phone par bahut se buttons sirf icon hain - kisi bhi icon ko dabakar rakhein, uska naam dikh jaata hai."
       },
       "deepLink": "booking/calendar",
       "platforms": ["android", "web"],
@@ -33,11 +33,11 @@
         },
         {
           "id": "open_menu",
-          "title": { "en": "Open the Menu (settings, reports, members)", "hi": "मेनू खोलें (सेटिंग्स, रिपोर्ट, सदस्य)", "hi-Latn": "Menu kholein (settings, reports, members)" },
+          "title": { "en": "Open the Menu (settings, reports, members, help)", "hi": "मेनू खोलें (सेटिंग्स, रिपोर्ट, सदस्य, मदद)", "hi-Latn": "Menu kholein (settings, reports, members, help)" },
           "deepLink": "menu/home",
           "steps": [
             { "en": "At the top right of the screen, next to the cloud sync icon, tap the three-dots button called Menu.", "hi": "स्क्रीन के ऊपर दाईं ओर, बादल (सिंक) चिह्न के बगल में, तीन बिंदु वाला बटन मेनू दबाएँ।", "hi-Latn": "Screen ke upar right mein, cloud sync icon ke bagal mein, Menu naam ka teen-dot button tap karein.", "keys": ["common.nav.menu"] },
-            { "en": "The Menu lists Settings, Reports, Members and About.", "hi": "मेनू में सेटिंग्स, रिपोर्ट, सदस्य और ऐप के बारे में दिखते हैं।", "hi-Latn": "Menu mein Settings, Reports, Members aur About hain.", "keys": ["menu.section.settings", "menu.section.reports", "menu.section.members", "menu.section.about"] }
+            { "en": "The Menu lists Settings, Reports, Members, Help and About.", "hi": "मेनू में सेटिंग्स, रिपोर्ट, सदस्य, मदद और ऐप के बारे में दिखते हैं।", "hi-Latn": "Menu mein Settings, Reports, Members, Help aur About hain.", "keys": ["menu.section.settings", "menu.section.reports", "menu.section.members", "common.menu.help", "menu.section.about"] }
           ]
         },
         {
@@ -55,10 +55,11 @@
           "title": { "en": "Get help for the screen you are on", "hi": "जिस स्क्रीन पर हैं उसकी मदद पाएँ", "hi-Latn": "Jis screen par hain uski help lein" },
           "deepLink": "menu/home",
           "steps": [
-            { "en": "At the top right, next to the three-dots button, tap the question-mark icon called Help for this screen.", "hi": "ऊपर दाईं ओर, तीन बिंदु वाले बटन के बगल में, प्रश्नचिह्न वाला चिह्न इस स्क्रीन की मदद दबाएँ।", "hi-Latn": "Upar right mein, teen-dot button ke bagal mein, Is screen ki help naam ka question-mark icon tap karein.", "keys": ["menu.help.for_this_screen"] },
-            { "en": "The guide opens at the section for this screen. Tap a task to see its steps.", "hi": "गाइड इसी स्क्रीन के भाग पर खुलती है। कदम देखने के लिए किसी काम को दबाएँ।", "hi-Latn": "Guide isi screen ke section par khulta hai. Steps dekhne ke liye kisi kaam par tap karein." },
+            { "en": "At the top right of the screen, next to the cloud sync icon, tap the three-dots button called Menu.", "hi": "स्क्रीन के ऊपर दाईं ओर, बादल (सिंक) चिह्न के बगल में, तीन बिंदु वाला बटन मेनू दबाएँ।", "hi-Latn": "Screen ke upar right mein, cloud sync icon ke bagal mein, Menu naam ka teen-dot button tap karein.", "keys": ["common.nav.menu"] },
+            { "en": "On a computer with the list of sections on the left, tap Menu, the last item of that list, instead.", "hi": "कंप्यूटर पर, जहाँ भागों की सूची बाईं ओर हो, इसकी जगह उस सूची की आखिरी पंक्ति मेनू दबाएँ।", "hi-Latn": "Computer par, jahan sections ki list left mein ho, iske bajaye us list ki aakhri row Menu par tap karein.", "keys": ["common.nav.menu"], "platforms": ["web"] },
+            { "en": "Tap Help. The guide opens at the section for the screen you were on. Tap a task to see its steps.", "hi": "मदद दबाएँ। गाइड उसी स्क्रीन के भाग पर खुलती है जिस पर आप थे। कदम देखने के लिए किसी काम को दबाएँ।", "hi-Latn": "Help par tap karein. Guide usi screen ke section par khulta hai jis par aap the. Steps dekhne ke liye kisi kaam par tap karein.", "keys": ["common.menu.help"] },
             { "en": "Tap Show me under a task and the app takes you to the screen where it starts.", "hi": "किसी काम के नीचे मुझे दिखाएँ दबाएँ, ऐप आपको उस स्क्रीन पर ले जाता है जहाँ से वह शुरू होता है।", "hi-Latn": "Kisi kaam ke neeche Mujhe dikhayein tap karein, app aapko us screen par le jaata hai jahan se woh kaam shuru hota hai.", "keys": ["menu.help.show_me"] },
-            { "en": "You can also open the full guide any time from Menu, then Help, and search it with the Search help box.", "hi": "पूरी गाइड कभी भी मेनू, फिर मदद से खोलें और उसे मदद में खोजें बॉक्स से खोजें।", "hi-Latn": "Poora guide aap kabhi bhi Menu, phir Help se khol sakte hain, aur Help mein search karein box se usmein search kar sakte hain.", "keys": ["common.menu.help", "menu.help.search_placeholder"] }
+            { "en": "If the Menu was not opened from another screen, Help starts at the top of the guide. Search it any time with the Search help box.", "hi": "अगर मेनू किसी दूसरी स्क्रीन से नहीं खोला गया, तो मदद गाइड की शुरुआत से खुलती है। उसे कभी भी मदद में खोजें बॉक्स से खोजें।", "hi-Latn": "Agar Menu kisi doosri screen se nahin khola gaya, to Help guide ki shuruaat se khulta hai. Usmein kabhi bhi Help mein search karein box se search karein.", "keys": ["menu.help.search_placeholder"] }
           ]
         },
         {

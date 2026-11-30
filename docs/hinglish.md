@@ -109,6 +109,6 @@ Use these consistently in catalogs and the guide (the validator cannot check voc
 | signed in / signed out | **Sign in hain / Sign out hain** | actions `Sign in karein` / `Sign out karein` |
 | synced / pending | **Sync ho gaya / Pending** | `Sync ka wait` for queued items |
 | offline | **Offline** | `Offline - changes baad mein sync honge` |
-| Help / Show me / Help for this screen | **Help / Mujhe dikhayein / Is screen ki help** | |
+| Help / Show me / Help for this screen | **Help / Mujhe dikhayein / Is screen ki help** | "Help for this screen" unused since 2026-11-30 (help moved into the Menu) |
 | more options (kebab) | **Aur options** | |
 | wedding / engagement | **Shaadi / Engagement** | other event types keep their names (Tilak, Lagan, Muh Dikhayi, Birthday …) |

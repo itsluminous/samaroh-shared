@@ -29,7 +29,7 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/index.html
 
 ## Getting around the app
 
-The bottom bar has the main sections: Booking, Expenses, Inventory, Notes and Files (with access to only one section there is no bar). The Menu (settings, reports, members) opens from the three-dots button at the top right. Tap the business name at the top left to switch to another business. On the phone, many buttons are only icons - press and hold any icon and its name pops up.
+The bottom bar has the main sections: Booking, Expenses, Inventory, Notes and Files (with access to only one section there is no bar). The Menu (settings, reports, members, help) opens from the three-dots button at the top right. Tap the business name at the top left to switch to another business. On the phone, many buttons are only icons - press and hold any icon and its name pops up.
 
 Online version: https://itsluminous.github.io/samaroh-shared/help/en/app_shell.html
 
@@ -42,10 +42,10 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/app_shell.h
 5. On the web, the Menu then shows your section at the top, under the heading More - tap it to go back. *(web)*
 6. On the phone, tap the back arrow (Close) at the top left of the Menu to go back to your section. *(phone)*
 
-### Open the Menu (settings, reports, members)
+### Open the Menu (settings, reports, members, help)
 
 1. At the top right of the screen, next to the cloud sync icon, tap the three-dots button called Menu.
-2. The Menu lists Settings, Reports, Members and About.
+2. The Menu lists Settings, Reports, Members, Help and About.
 
 ### Find out what an icon button does *(Phone app only)*
 
@@ -54,10 +54,11 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/app_shell.h
 
 ### Get help for the screen you are on
 
-1. At the top right, next to the three-dots button, tap the question-mark icon called Help for this screen.
-2. The guide opens at the section for this screen. Tap a task to see its steps.
-3. Tap Show me under a task and the app takes you to the screen where it starts.
-4. You can also open the full guide any time from Menu, then Help, and search it with the Search help box.
+1. At the top right of the screen, next to the cloud sync icon, tap the three-dots button called Menu.
+2. On a computer with the list of sections on the left, tap Menu, the last item of that list, instead. *(web)*
+3. Tap Help. The guide opens at the section for the screen you were on. Tap a task to see its steps.
+4. Tap Show me under a task and the app takes you to the screen where it starts.
+5. If the Menu was not opened from another screen, Help starts at the top of the guide. Search it any time with the Search help box.
 
 ### Work without internet
 
