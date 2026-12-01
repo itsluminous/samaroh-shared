@@ -1,5 +1,5 @@
--- tests/member_consent.sql — checks for 015_member_consent.sql (only the invitee can
--- make a membership active).
+-- tests/member_consent.sql — checks for 015_member_consent.sql and
+-- 016_signup_invite_accept.sql (only the invitee can make a membership active).
 --
 -- Run against a SCRATCH database after every migration and seed.sql, as a role that
 -- can SET ROLE authenticated / service_role and write auth.users (postgres on a local
@@ -321,11 +321,18 @@ reset role;
 select pg_temp.expect('T21 service role (no uid) is unrestricted',
   current_setting('t.result') = 'ok:1' and pg_temp.status_of('c2000000-0000-0000-0000-000000000022') = 'active');
 
--- T22 signup with an invited email still auto-activates (002 trigger; not changed by 015)
+-- T22 sign-up with an invited email links the invitation but does not accept it (016)
 insert into auth.users (id, email) values ('c0000000-0000-0000-0000-0000000000a5', 'nobody@consent.test');
-select pg_temp.expect('T22 signup with an invited email still auto-activates (unchanged)',
-  pg_temp.status_of('c2000000-0000-0000-0000-000000000021') = 'active'
+select pg_temp.expect('T22 sign-up with an invited email links the invitation, status stays invited (016)',
+  pg_temp.status_of('c2000000-0000-0000-0000-000000000021') = 'invited'
   and pg_temp.user_of('c2000000-0000-0000-0000-000000000021') = 'c0000000-0000-0000-0000-0000000000a5');
+select pg_temp.act_as('c0000000-0000-0000-0000-0000000000a5', 'nobody@consent.test');
+set local role authenticated;
+select pg_temp.try($q$ update business_members set user_id = 'c0000000-0000-0000-0000-0000000000a5', status = 'active'
+  where id = 'c2000000-0000-0000-0000-000000000021' and status = 'invited' $q$);
+reset role;
+select pg_temp.expect('T22b the new account accepts the invitation itself',
+  current_setting('t.result') = 'ok:1' and pg_temp.status_of('c2000000-0000-0000-0000-000000000021') = 'active');
 
 -- T26 businesses.owner_user_id cannot be handed to another account
 select pg_temp.act_as('c0000000-0000-0000-0000-0000000000a1', 'owner@consent.test');
