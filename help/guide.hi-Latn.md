@@ -639,8 +639,8 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/member
 1. Menu, phir Members kholein, phir Member add karein tap karein.
 2. Unka Email (jisse woh sign in karenge) aur Display name likhein.
 3. Permissions ke neeche tick karein ki woh kya kar sakte hain - jaise Booking: dekhna aur payment record karna, par delete nahi.
-4. Add karein tap karein. Member us email se sign in karne tak Invited dikhta hai, phir Active. *(phone)*
-5. Save karein tap karein. Member us email se sign in karne tak Invited dikhta hai, phir Active. *(web)*
+4. Add karein tap karein. Member tab tak Invited dikhta hai jab tak woh us email se sign in karke Accept karke join karein tap nahi karte, phir Active. *(phone)*
+5. Save karein tap karein. Member tab tak Invited dikhta hai jab tak woh us email se sign in karke Accept karke join karein tap nahi karte, phir Active. *(web)*
 
 ### Member kya kar sakta hai badlein
 
@@ -650,7 +650,7 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/member
 ### Member ka access hatayein (ya wapas dein)
 
 1. Member par tap karein, phir Access hatayein tap karein aur confirm karein. Unka access turant chala jaata hai.
-2. Baad mein access wapas dene ke liye member par tap karein aur Access wapas dein tap karein.
+2. Baad mein access wapas dene ke liye member par tap karein aur Access wapas dein tap karein. Unhe invitation phir se milta hai aur Accept karke join karein tap karne tak woh Invited dikhte hain. *(web)*
 
 <a id="reports"></a>
 
@@ -689,11 +689,12 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/sign_i
 2. Ya Google se continue karein tap karein aur apna Google account chunein. *(phone)*
 3. Abhi account nahi hai to Naye hain? Account banayein tap karein, phir Account banayein.
 
-### Jis business mein invite hue hain woh join karein *(Sirf phone app mein)*
+### Jis business mein invite hue hain woh join karein
 
 1. USI email se sign in karein jise owner ne invite kiya hai.
-2. Aap kaise shuru karna chahte hain? par Business join karein tap karein, phir invitation ke bagal Accept karke join karein.
-3. Invitation nahi dikh raha? Owner se Members mein apna email add karwayein, phir Phir se check karein tap karein.
+2. Aap kaise shuru karna chahte hain? par Business join karein tap karein, phir invitation ke bagal Accept karke join karein. *(phone)*
+3. Sign in ke baad Aapke invitations dikhta hai. Invitation ke bagal Accept karke join karein tap karein. *(web)*
+4. Invitation nahi dikh raha? Owner se Members mein apna email add karwayein, phir Phir se check karein tap karein.
 
 ### Sign in ke baad business chunein
 

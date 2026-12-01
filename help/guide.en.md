@@ -639,8 +639,8 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/members.htm
 1. Open Menu, then Members, then tap Add member.
 2. Type their Email (the one they will sign in with) and a Display name.
 3. Under Permissions tick what they may do - for example Booking: view and record payment, but not delete.
-4. Tap Add. The member shows as Invited until they sign in with that email, then Active. *(phone)*
-5. Tap Save. The member shows as Invited until they sign in with that email, then Active. *(web)*
+4. Tap Add. The member shows as Invited until they sign in with that email and tap Accept & join, then Active. *(phone)*
+5. Tap Save. The member shows as Invited until they sign in with that email and tap Accept & join, then Active. *(web)*
 
 ### Change what a member can do
 
@@ -650,7 +650,7 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/members.htm
 ### Remove a member's access (or give it back)
 
 1. Tap the member, then tap Revoke access and confirm. They lose access right away.
-2. To give access back later, tap the member and tap Restore access.
+2. To give access back later, tap the member and tap Restore access. They get the invitation again and show as Invited until they tap Accept & join. *(web)*
 
 <a id="reports"></a>
 
@@ -689,11 +689,12 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/sign_in.htm
 2. Or tap Continue with Google and pick your Google account. *(phone)*
 3. If you have no account yet, tap New here? Create an account, then Create account.
 
-### Join the business you were invited to *(Phone app only)*
+### Join the business you were invited to
 
 1. Sign in with the SAME email the owner invited.
-2. On How would you like to start? tap Join a business, then Accept & join next to the invitation.
-3. No invitation shown? Ask the owner to add your email under Members, then tap Check again.
+2. On How would you like to start? tap Join a business, then Accept & join next to the invitation. *(phone)*
+3. After you sign in, Your invitations appears. Tap Accept & join next to the invitation. *(web)*
+4. No invitation shown? Ask the owner to add your email under Members, then tap Check again.
 
 ### Choose a business after signing in
 
