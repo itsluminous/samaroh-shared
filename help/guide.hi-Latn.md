@@ -694,7 +694,8 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/hi-Latn/sign_i
 1. USI email se sign in karein jise owner ne invite kiya hai.
 2. Aap kaise shuru karna chahte hain? par Business join karein tap karein, phir invitation ke bagal Accept karke join karein. *(phone)*
 3. Sign in ke baad Aapke invitations dikhta hai. Invitation ke bagal Accept karke join karein tap karein. *(web)*
-4. Invitation nahi dikh raha? Owner se Members mein apna email add karwayein, phir Phir se check karein tap karein.
+4. Baad mein decide karne ke liye Abhi nahi tap karein. App us business ke bina khulta hai, aur agli baar app kholne par invitation phir se dikhta hai. *(web)*
+5. Invitation nahi dikh raha? Owner se Members mein apna email add karwayein, phir Phir se check karein tap karein.
 
 ### Sign in ke baad business chunein
 

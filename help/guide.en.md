@@ -694,7 +694,8 @@ Online version: https://itsluminous.github.io/samaroh-shared/help/en/sign_in.htm
 1. Sign in with the SAME email the owner invited.
 2. On How would you like to start? tap Join a business, then Accept & join next to the invitation. *(phone)*
 3. After you sign in, Your invitations appears. Tap Accept & join next to the invitation. *(web)*
-4. No invitation shown? Ask the owner to add your email under Members, then tap Check again.
+4. To decide later, tap Not now. The app opens without that business, and the invitation shows again the next time you open the app. *(web)*
+5. No invitation shown? Ask the owner to add your email under Members, then tap Check again.
 
 ### Choose a business after signing in
 

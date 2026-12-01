@@ -61,6 +61,6 @@
   },
   "business.invites.not_now": {
     "value": "Abhi nahi",
-    "description": "Button on the after-sign-in invitations step (account already has a business): skip accepting and continue to the app. The invitations stay pending and remain in the business switcher."
+    "description": "Button on the after-sign-in invitations step: skip accepting and continue to the app. With a business, the invitations stay pending in the business switcher; on the join step of an account with no business yet (web), the app opens without a business and the invitations show again the next time the app is opened."
   }
 }
